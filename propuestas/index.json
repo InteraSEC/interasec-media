@@ -1,6 +1,101 @@
 {
-  "actualizado": "2026-11-27T16:54:42+00:00",
+  "actualizado": "2026-11-28T16:54:31+00:00",
   "items": [
+    {
+      "id": "2026-11-28-pm-1",
+      "creada": "2026-11-28T16:54:31+00:00",
+      "serie": "enganan",
+      "formato": "carrusel",
+      "titulo": "Una tele de 55 pulgadas por 2,99 €: los timos que han circulado este Black Friday",
+      "gancho": "Una tele de 55 pulgadas por 2,99 €. Le ha llegado esta semana. Y es un timo.",
+      "resumen": "Maldita.es ha recopilado (27-11-2026) los engaños de la semana del Black Friday: un correo que suplanta a MediaMarkt con una Smart TV Samsung de 55\" por 2,99 €, una falsa encuesta con el logo de Mercadona que sortea un vale de 200 € (el premio «siempre» sale en la segunda opción y obliga a compartir el enlace por WhatsApp) y un «ticket» falso de Mango por una compra de 15,99 € en Vic que la víctima no hizo, con enlace a una «encuesta de satisfacción». En todos, el remitente o la web no coinciden con el dominio oficial de la marca. Las marcas son víctimas de la suplantación, no autoras. Ángulo nuevo frente al banco: el recibo de una compra que usted no hizo como cebo, y el patrón común de los tres casos.",
+      "datos_clave": [
+        "Recopilación de Maldita.es publicada el 27-11-2026",
+        "MediaMarkt (suplantado): Smart TV Samsung 55\" por 2,99 €; el enlace lleva a un dominio ajeno con aviso de «sitio peligroso»",
+        "Mercadona (suplantado): sorteo de un vale de 200 €, nueve cajas de regalo, el premio «siempre» en la segunda opción; piden compartir el enlace por WhatsApp; la URL no es la oficial",
+        "Mango (suplantado): ticket falso de 15,99 € de una compra en Vic (Barcelona) y enlace a una encuesta; remitentes que no coinciden con el dominio oficial",
+        "Señales comunes: dominio o remitente que no es el de la marca, gangas imposibles, urgencia, petición de compartir el enlace"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Maldita.es – Todos los timos que te han intentado colar este Black Friday 2026",
+          "url": "https://maldita.es/desinfo/20261127/black-friday-timos-2026/",
+          "fecha": "2026-11-27"
+        }
+      ],
+      "diapositivas": [
+        {
+          "titulo": "Una tele de 55\" por 2,99 €",
+          "texto": "Le ha llegado esta semana. Y es un timo. Estos son los tres que más han circulado este Black Friday."
+        },
+        {
+          "titulo": "1. La ganga imposible",
+          "texto": "Un correo «de MediaMarkt» ofrece una Smart TV de 55 pulgadas por 2,99 €. El remitente no es de MediaMarkt y el enlace lleva a una web ajena. Buscan su tarjeta."
+        },
+        {
+          "titulo": "2. La encuesta con premio",
+          "texto": "Una web con el logo de Mercadona sortea un vale de 200 €. Elija una de nueve cajas: el premio sale siempre en la segunda. Y para cobrarlo, debe reenviar el enlace por WhatsApp."
+        },
+        {
+          "titulo": "3. El ticket que usted no pagó",
+          "texto": "Le llega el recibo «de Mango» de una compra de 15,99 € en otra ciudad. Usted no compró nada. El susto busca que pulse el enlace de la «encuesta». No lo haga."
+        },
+        {
+          "titulo": "Lo que tienen en común",
+          "texto": "La dirección del remitente o de la web no es la de la marca. Precios imposibles, prisa y premios que hay que compartir. Las marcas no tienen la culpa: las suplantan."
+        },
+        {
+          "titulo": "Qué hacer",
+          "texto": "No pulse el enlace: escriba usted la dirección de la tienda o use su app. ¿Duda de un cargo? Mire su banca online, no el correo. Si ya metió la tarjeta, llame a su banco enseguida. Dudas: 017, gratuito, de INCIBE."
+        },
+        {
+          "titulo": "¿Su equipo los distinguiría?",
+          "texto": "Estos correos llegan también al buzón de su empresa. ¿Hablamos? Escríbanos por mensaje."
+        }
+      ],
+      "caption": "Una tele de 55 pulgadas por 2,99 €, un vale de 200 € por contestar una encuesta o el ticket de una compra que usted nunca hizo. Son tres de los timos que han circulado esta semana de Black Friday, recopilados por Maldita.es, suplantando a marcas conocidas.\n\nLa pista casi siempre está en la dirección: el remitente o la web no son los de la marca. Ante la duda, no pulse: entre usted en la web o en la app oficial. Si ya ha dado su tarjeta, llame a su banco cuanto antes. Y si tiene dudas, el 017 de INCIBE es gratuito.\n\n¿Hablamos? Escríbanos por mensaje.\n\nFuente: Maldita.es (27-11-2026).\n\n#BlackFriday #Phishing #Estafas #Ciberseguridad #InteraSec #Asturias",
+      "estado": "pendiente"
+    },
+    {
+      "id": "2026-11-28-pm-2",
+      "creada": "2026-11-28T16:54:31+00:00",
+      "serie": "empresa",
+      "formato": "reel",
+      "titulo": "Alguien ha copiado su tienda para el Black Friday: el caso de la falsa web de Calzados Pitillos",
+      "gancho": "Esta tienda tiene su nombre, sus productos y sus fotos. Y no es suya.",
+      "resumen": "Maldita.es ha desmontado (26-11-2026) una tienda falsa que suplanta a Calzados Pitillos en el dominio pitillos-outlet.store, con zapatillas rebajadas de 69,90 € a 39,90 €, cuenta atrás, imágenes que parecen generadas con IA, botones que no funcionan, sin aviso legal y con pago contra reembolso que pide datos personales. La marca oficial está en calzadospitillos.com. Ángulo pyme: no solo las grandes marcas sufren copias; qué puede hacer una tienda local para detectar una web que la imita y avisar a sus clientes.",
+      "datos_clave": [
+        "Verificación de Maldita.es publicada el 26-11-2026 (incluida también en su recopilación del 27-11-2026)",
+        "Dominio falso: pitillos-outlet.store; web oficial: calzadospitillos.com",
+        "Oferta falsa: de 69,90 € a 39,90 €, con cuenta atrás",
+        "Señales: imágenes que parecen hechas con IA, botones que no funcionan, sin aviso legal, contra reembolso con formulario de datos personales"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Maldita.es – Falsa web de Calzados Pitillos con oferta de Black Friday",
+          "url": "https://maldita.es/desinfo/20261126/black-friday-zapatos-zapatillas-oferta/",
+          "fecha": "2026-11-26"
+        },
+        {
+          "titulo": "Maldita.es – Todos los timos que te han intentado colar este Black Friday 2026",
+          "url": "https://maldita.es/desinfo/20261127/black-friday-timos-2026/",
+          "fecha": "2026-11-27"
+        }
+      ],
+      "guion": [
+        "Esta tienda tiene su nombre, sus productos y sus fotos. Y no es suya.",
+        "Le ha pasado esta semana a Calzados Pitillos, una zapatería española.",
+        "Una web falsa, con dominio «outlet», vendía sus zapatillas a mitad de precio.",
+        "Con cuenta atrás, fotos hechas con IA y sin aviso legal.",
+        "Los clientes engañados culpan a la marca.",
+        "Busque su nombre en internet de vez en cuando, con «oferta» u «outlet».",
+        "Si encuentra una copia, denúnciela y avise en sus redes cuál es su web de verdad.",
+        "Y ponga siempre su aviso legal y su dirección real: es lo que la copia no tiene.",
+        "¿Hablamos? Escríbanos por mensaje."
+      ],
+      "caption": "Esta semana, una web falsa copió a Calzados Pitillos para «rebajar» sus zapatillas por Black Friday: dominio parecido, cuenta atrás, fotos que parecen hechas con IA y ni rastro de aviso legal. Lo ha verificado Maldita.es.\n\nNo les pasa solo a las grandes marcas. Si tiene una tienda online:\n✔️ Busque de vez en cuando su marca junto a «oferta», «outlet» o «rebajas».\n✔️ Diga claramente en su web y en sus redes cuál es su dirección oficial.\n✔️ Mantenga visibles su aviso legal, su CIF y su dirección física.\n✔️ Si encuentra una copia, guarde capturas, denúnciela y avise a sus clientes.\n\n¿Hablamos? Escríbanos por mensaje.\n\nFuente: Maldita.es (26-11-2026).\n\n#BlackFriday #TiendaOnline #Pymes #Ciberseguridad #InteraSec #Asturias",
+      "estado": "pendiente"
+    },
     {
       "id": "2026-11-27-pm-1",
       "creada": "2026-11-27T16:54:42+00:00",
