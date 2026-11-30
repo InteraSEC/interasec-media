@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-11-28T16:54:31+00:00",
+  "actualizado": "2026-11-30T16:55:06Z",
   "items": [
+    {
+      "id": "2026-11-30-pm-1",
+      "creada": "2026-11-30T16:55:06Z",
+      "serie": "resulta",
+      "formato": "reel",
+      "titulo": "Resulta que prestar su cuenta «como favor» puede ponerla al servicio de una red de estafas",
+      "gancho": "Le piden prestada su cuenta del banco. Y luego no le dejan devolverla.",
+      "resumen": "La Guardia Civil ha desarticulado en Valencia (operación Hifalcos) una red que estafó más de 150.000 € con el «hijo en apuros», fraude del CEO, vishing y tarjetas robadas. Para mover el dinero captaba a terceros que cedían sus cuentas a cambio de dinero o como «favor»; a quienes querían dejarlo, presuntamente los amenazaban.",
+      "datos_clave": [
+        "Operación Hifalcos, Equipo @ de la Guardia Civil de Valencia (Requena y Valencia), noticia del 28/11/2026",
+        "3 detenidos y 24 investigados",
+        "Más de 83.000 € de perjuicio acreditado a 40 víctimas, y 19.200 € en operaciones que no llegaron a hacerse",
+        "Total defraudado estimado: más de 150.000 €; los afectados podrían superar los 170",
+        "Métodos: «hijo en apuros», fraude del CEO, vishing y carding (robo de datos de tarjetas)",
+        "Captaban a terceros para usar sus cuentas a cambio de dinero; un vecino de Requena cedió su cuenta y sus claves de banca online a un conocido «como favor»",
+        "Quienes intentaban desvincularse eran presuntamente amenazados para seguir cediendo sus cuentas",
+        "Víctimas también en Reino Unido, Italia y Francia"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Guardia Civil: Desarticulada en Valencia una organización criminal por defraudar más de 150.000 euros a través de estafas informáticas",
+          "url": "https://web.guardiacivil.es/es/destacados/noticias/Desarticulada-en-Valencia-una-organizacion-criminal-por-defraudar-mas-de-150.000-euros-a-traves-de-estafas-informaticas/",
+          "fecha": "2026-11-28"
+        }
+      ],
+      "guion": [
+        "Le piden prestada su cuenta del banco. Y luego no le dejan devolverla.",
+        "Pasó en Valencia: la Guardia Civil acaba de desarticular una red que estafó más de 150.000 euros.",
+        "Engañaban con el «hijo en apuros», con falsos jefes pidiendo transferencias y con llamadas suplantando al banco.",
+        "Pero el dinero robado tenía que pasar por algún sitio.",
+        "Por eso buscaban gente que prestara su cuenta: a cambio de dinero, o como un simple favor a un conocido.",
+        "Y a quien quería dejarlo, presuntamente lo amenazaban.",
+        "Además de los 3 detenidos, hay 24 personas investigadas.",
+        "Su cuenta y sus claves son solo suyas. No las preste. Ni a un conocido.",
+        "¿Dudas? Escríbanos por mensaje."
+      ],
+      "caption": "Le piden prestada su cuenta del banco «solo para recibir una transferencia». Parece un favor sin importancia. 🏦\n\nLa Guardia Civil ha desarticulado en Valencia una red que defraudó más de 150.000 € con el «hijo en apuros», el fraude del CEO y llamadas que suplantaban al banco. Para mover el dinero, captaban a personas que cedían sus cuentas a cambio de dinero o como favor a un conocido. A quien quería salirse, presuntamente lo amenazaban. Resultado: 3 detenidos y 24 investigados.\n\n✅ No preste su cuenta ni sus claves de banca online, ni a conocidos.\n✅ Desconfíe de ofertas de «dinero fácil» por recibir y reenviar transferencias.\n✅ Si ya lo ha hecho, hable con su banco y acuda a la Guardia Civil o la Policía.\n\n¿Hablamos? Escríbanos por mensaje.\n\nFuente: Guardia Civil, 28/11/2026.\n\n#InteraSec #Asturias #Ciberseguridad #Estafas #GuardiaCivil #BancaOnline #ResultaQue",
+      "estado": "pendiente"
+    },
     {
       "id": "2026-11-28-pm-1",
       "creada": "2026-11-28T16:54:31+00:00",
