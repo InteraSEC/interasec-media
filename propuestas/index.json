@@ -1,6 +1,152 @@
 {
-  "actualizado": "2026-11-30T16:55:06Z",
+  "actualizado": "2026-12-01T16:55:59Z",
   "items": [
+    {
+      "id": "2026-12-01-pm-1",
+      "creada": "2026-12-01T16:55:59Z",
+      "serie": "empresa",
+      "formato": "reel",
+      "titulo": "¿Su web usa WP Rocket? Un fallo crítico ya se está aprovechando: actualice a la 3.24.2",
+      "gancho": "Su web puede estar instalando programas de un desconocido. Y usted sin enterarse.",
+      "resumen": "WP Rocket, un plugin de caché muy usado en webs WordPress, tenía un fallo (CVE-2026-125812) que permite a un atacante ejecutar código en la web sin usuario ni contraseña. El fabricante publicó la corrección (versión 3.24.2) el 19 de noviembre y confirma intentos de explotación automatizados. Solo afecta si están activadas dos opciones concretas.",
+      "datos_clave": [
+        "CVE-2026-125812: ejecución de código sin autenticación",
+        "Afecta a WP Rocket 3.15 a 3.24.1 si está activada «LazyLoad para imágenes de fondo CSS» o «Alojar Google Fonts localmente»",
+        "Corregido en la versión 3.24.2, publicada el 19-11-2026",
+        "El fabricante cita a Patchstack: intentos de explotación automatizados activos (primer intento registrado el 25-11-2026, según The Hacker News)",
+        "Si no puede actualizar (licencia caducada): desactive esas dos opciones hasta hacerlo",
+        "Actualizar no borra lo que el atacante ya dejó: si estaba expuesto, pida una revisión"
+      ],
+      "fuentes": [
+        {
+          "titulo": "WP Rocket: aviso de seguridad y pasos de mitigación para CVE-2026-125812",
+          "url": "https://wp-rocket.me/docs/wp-rocket-security-advisory-and-mitigation-steps-for-cve-2026-125812/",
+          "fecha": "2026-11-27"
+        },
+        {
+          "titulo": "The Hacker News: Hackers Target Critical WP Rocket Flaw",
+          "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+          "fecha": "2026-12-01"
+        }
+      ],
+      "guion": [
+        "Su web puede estar instalando programas de un desconocido. Y usted sin enterarse.",
+        "Muchas webs hechas con WordPress usan un complemento para ir más rápido: WP Rocket.",
+        "Tenía un fallo grave: permite meter código en la web sin usuario ni contraseña.",
+        "Y ya hay ataques automáticos buscando webs sin actualizar.",
+        "La solución salió el 19 de noviembre: la versión 3.24.2.",
+        "Si no puede actualizar, desactive la carga diferida de fondos CSS y las fuentes alojadas en local.",
+        "Y ojo: actualizar no borra lo que ya hayan dejado dentro.",
+        "Si su web lo usa, pregunte hoy a quien se la mantiene.",
+        "¿No sabe quién la mantiene? Escríbanos."
+      ],
+      "caption": "¿Su web está hecha con WordPress? Pregunte si usa WP Rocket.\n\nEste complemento, muy popular para acelerar webs, tenía un fallo grave (CVE-2026-125812): permite a un atacante ejecutar código en su web sin usuario ni contraseña. El fabricante confirma que ya hay intentos de ataque automatizados.\n\n✅ Actualice a la versión 3.24.2 o posterior.\n✅ Si no puede actualizar, desactive «LazyLoad para imágenes de fondo CSS» y «Alojar Google Fonts localmente».\n✅ Si su web estuvo expuesta, pida una revisión: actualizar no elimina lo que el atacante ya haya dejado.\n\nFuente: aviso de seguridad de WP Rocket (27/11/2026).\n\n¿Hablamos? Escríbanos por mensaje.\n\n#InteraSec #Asturias #WordPress #Ciberseguridad #Pymes #WebSegura",
+      "estado": "pendiente"
+    },
+    {
+      "id": "2026-12-01-pm-2",
+      "creada": "2026-12-01T16:55:59Z",
+      "serie": "resulta",
+      "formato": "reel",
+      "titulo": "Resulta que algunas cajas de TV Android baratas venden su conexión a internet a otros",
+      "gancho": "Esta caja de TV barata trabaja de noche. Para otro.",
+      "resumen": "Investigadores de XLab (QiAnXin) han destapado GreedyRat, una red que usa cajas de TV Android baratas y sin marca para revender en secreto la conexión a internet de sus dueños, entre otros usos. El programa llega preinstalado de fábrica o en actualizaciones de firmware.",
+      "datos_clave": [
+        "Más de 100.000 dispositivos activos al día (estimación conservadora de XLab); más de 450.000 nodos observados el 28-09-2026",
+        "Ingresos estimados de los atacantes: unos 500.000 yuanes al mes",
+        "Modelos con casos confirmados: T95MAX, T95N, MXQ PRO, A95X F3, HK1 RBOX y el proyector hy320",
+        "Vías: preinstalado de origen y por el canal oficial de actualizaciones de firmware",
+        "Usos: reventa de ancho de banda como proxy, fraude de clics en anuncios, ataques DDoS e instalación remota de apps",
+        "Informe publicado el 30-11-2026"
+      ],
+      "fuentes": [
+        {
+          "titulo": "XLab: Greedyrat Turns Android TV Boxes Into a Money-Printing Cloud Phone Farm & Proxyjacking Empire",
+          "url": "https://blog.xlab.qianxin.com/greedyrat-turns-android-tv-boxes-into-a-money-printing-cloud-phone-farm-proxyjacking-empire/",
+          "fecha": "2026-11-30"
+        },
+        {
+          "titulo": "The Hacker News: GreedyRat Botnet Turns Hijacked Android TV Boxes Into Bandwidth Resale Business",
+          "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+          "fecha": "2026-11-30"
+        }
+      ],
+      "guion": [
+        "Esta caja de TV barata trabaja de noche. Para otro.",
+        "Hablamos de las cajas de TV Android baratas y sin marca conocida.",
+        "Unos investigadores han descubierto que algunas vienen infectadas de fábrica.",
+        "O se infectan con una actualización que parece normal.",
+        "Desde su casa o su bar, revenden su conexión a internet a desconocidos.",
+        "Más de 100.000 aparatos así, conectados cada día.",
+        "Su internet va lento y lo que hagan otros sale con su dirección.",
+        "Compre aparatos de marca reconocida y con actualizaciones.",
+        "Si la caja se cuelga sin motivo, desconéctela y consúltenos."
+      ],
+      "caption": "Resulta que algunas cajas de TV Android baratas trabajan para otros… con su conexión a internet.\n\nInvestigadores de XLab han descubierto GreedyRat: una red de más de 100.000 aparatos activos al día (TV box sin marca conocida, como T95MAX, MXQ PRO o HK1 RBOX) que llegan infectados de fábrica o mediante actualizaciones. Los atacantes revenden en secreto el ancho de banda de sus dueños, hacen clics falsos en anuncios y hasta pueden lanzar ataques desde ellos.\n\n💡 Compre aparatos de marca reconocida y con actualizaciones.\n💡 Desconfíe de cajas «que lo tienen todo» por muy poco dinero.\n💡 ¿Tiene una en el bar o en la oficina? Póngala en una red separada de sus equipos de trabajo.\n💡 Si va lenta o se cuelga sin motivo, desconéctela.\n\nFuente: informe de XLab (QiAnXin), 30/11/2026.\n\n¿Hablamos? Escríbanos por mensaje.\n\n#InteraSec #Asturias #Ciberseguridad #ResultaQue #TVBox #Android",
+      "estado": "pendiente"
+    },
+    {
+      "id": "2026-12-01-pm-3",
+      "creada": "2026-12-01T16:55:59Z",
+      "serie": "suyos",
+      "formato": "carrusel",
+      "titulo": "«Trucos gratis» para Roblox que roban las contraseñas de toda la familia",
+      "gancho": "Su hijo busca un truco para su juego. Le piden pegar una línea en el ordenador. Y adiós contraseñas.",
+      "resumen": "JFrog ha encontrado más de 3.500 páginas en Hugging Face, enlazadas a 1.559 repositorios de GitHub, que anuncian trucos y bots para videojuegos como Roblox. En realidad instalan un programa que roba contraseñas guardadas en el navegador, cookies, sesiones de Roblox y Steam y capturas de pantalla. Para engañar, piden copiar un comando y pegarlo en la ventana Ejecutar de Windows (técnica ClickFix) o descargar un ZIP con contraseña.",
+      "datos_clave": [
+        "3.501 espacios en Hugging Face enlazados a 1.559 repositorios de GitHub",
+        "Los repositorios se publicaron en unas 11 horas, el 29 y 30 de noviembre de 2026",
+        "Señuelo analizado: un supuesto truco para Roblox («Peroxide Script GUI»)",
+        "Roba: contraseñas y cookies del navegador, historial, autocompletado, sesiones de Roblox y Steam, portapapeles y capturas de pantalla",
+        "Engaño: pulsar Win+R y pegar un comando, o abrir un ZIP con PIN",
+        "Insignias de «verificado» y «0 virus» falsas",
+        "Informe de JFrog publicado el 01-12-2026"
+      ],
+      "fuentes": [
+        {
+          "titulo": "JFrog Security Research: Game Cheats, Real Theft: Malware Lures Across 3,500+ Hugging Face Spaces",
+          "url": "https://research.jfrog.com/post/hf-spaces-market-cheats-but-serves-malware/",
+          "fecha": "2026-12-01"
+        },
+        {
+          "titulo": "The Hacker News: Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+          "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+          "fecha": "2026-12-01"
+        }
+      ],
+      "diapositivas": [
+        {
+          "titulo": "«Copia esto y pégalo para tener el truco»",
+          "texto": "Si su hijo lee eso en una web de trucos para juegos, puede perder las contraseñas de toda la familia."
+        },
+        {
+          "titulo": "Más de 3.500 páginas trampa",
+          "texto": "Investigadores de JFrog han encontrado más de 3.500 páginas que prometen trucos y bots para juegos como Roblox. Parecen fiables: insignias de «verificado» y «0 virus». Son falsas."
+        },
+        {
+          "titulo": "Cómo engañan",
+          "texto": "Piden pulsar Windows + R, pegar una línea y darle a Intro. O descargar un ZIP con contraseña. En ambos casos, quien abre la puerta es el propio usuario."
+        },
+        {
+          "titulo": "Qué se llevan",
+          "texto": "Las contraseñas guardadas en el navegador, las sesiones abiertas, las cuentas de Roblox y Steam, lo copiado en el portapapeles y capturas de pantalla. Si el ordenador es compartido, también lo de usted."
+        },
+        {
+          "titulo": "Tres reglas en casa",
+          "texto": "1. Nunca pegar comandos que pida una web.\n2. Nada de trucos ni programas de páginas desconocidas.\n3. Cada uno con su usuario en el ordenador, y los niños sin permisos de administrador."
+        },
+        {
+          "titulo": "Si ya lo hizo",
+          "texto": "Desconecte el ordenador de internet. Desde otro dispositivo, cambie las contraseñas importantes (correo y banco primero) y cierre las sesiones abiertas. Puede llamar al 017 de INCIBE."
+        },
+        {
+          "titulo": "Hable con sus hijos",
+          "texto": "Que sepan que pueden contárselo sin miedo a una bronca. Cuanto antes se sepa, menos daño.\n\n¿Hablamos? Escríbanos por mensaje."
+        }
+      ],
+      "caption": "Su hijo busca un truco gratis para su juego… y la web le pide copiar una línea y pegarla en el ordenador. 🚫\n\nInvestigadores de JFrog han descubierto más de 3.500 páginas que anuncian trucos para juegos como Roblox. En realidad instalan un programa que roba las contraseñas guardadas en el navegador, las sesiones abiertas, las cuentas de Roblox y Steam y hasta capturas de pantalla. En un ordenador compartido, eso incluye su correo y su banco.\n\n✅ Nunca pegue comandos que le pida una web.\n✅ Nada de trucos ni programas de páginas desconocidas.\n✅ Un usuario por persona y los niños sin permisos de administrador.\n✅ Si ya pasó: desconecte, cambie contraseñas desde otro dispositivo y llame al 017.\n\nFuente: JFrog Security Research, 01/12/2026.\n\n¿Hablamos? Escríbanos por mensaje.\n\n#InteraSec #Asturias #ProtejaALosSuyos #Roblox #Ciberseguridad #Familia",
+      "estado": "pendiente"
+    },
     {
       "id": "2026-11-30-pm-1",
       "creada": "2026-11-30T16:55:06Z",
