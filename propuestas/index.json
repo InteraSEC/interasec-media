@@ -1,6 +1,98 @@
 {
-  "actualizado": "2026-12-01T16:55:59Z",
+  "actualizado": "2026-12-02T16:59:57+00:00",
   "items": [
+    {
+      "id": "2026-12-02-pm-1",
+      "creada": "2026-12-02T16:59:57+00:00",
+      "serie": "empresa",
+      "formato": "reel",
+      "titulo": "Entraron en un servidor. En 13 minutos ya estaban en tres más",
+      "gancho": "Entraron en un servidor. Trece minutos después, ya tenían tres más.",
+      "resumen": "Microsoft ha publicado (1 dic 2026) el análisis de un ataque a un proveedor de internet en el que, con ayuda de herramientas de IA, los atacantes leyeron las claves guardadas en la configuración de una aplicación web, consultaron datos de abonados y subieron puertas traseras a otros tres servidores en 13 minutos. Lección para pymes: una vez dentro, la velocidad es enorme; lo que frena es no dejar contraseñas en archivos, el mínimo privilegio y separar los equipos.",
+      "datos_clave": [
+        "Informe de Microsoft Security Research del 1 de diciembre de 2026",
+        "Los registros de abonados se consultaron unos 7 minutos después del primer comando recuperado",
+        "Subieron programas de control remoto (web shells PHP) a 3 servidores vecinos «en 13 minutos»",
+        "Las credenciales de la base de datos estaban en el archivo de configuración de la propia aplicación",
+        "Microsoft documenta 7 intrusiones más con patrones parecidos (comercio, pagos, telecomunicaciones, universidades, hosting…)",
+        "Microsoft evalúa que la IA «pudo reducir el tiempo» del ataque; no afirma que fuera totalmente autónomo"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Microsoft Security Blog – Threat actors use AI-assisted framework to target Linux systems",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+          "fecha": "2026-12-01"
+        }
+      ],
+      "guion": [
+        "Entraron en un servidor. Trece minutos después, ya tenían tres más.",
+        "Es un caso real que acaba de publicar Microsoft: un proveedor de internet.",
+        "Los atacantes, ayudados por inteligencia artificial, no adivinaron nada.",
+        "Leyeron las contraseñas que la propia aplicación guardaba en un archivo.",
+        "Y con ellas saltaron de un equipo a otro.",
+        "En su empresa, revise tres cosas: ninguna contraseña en archivos o notas a la vista.",
+        "Cada programa y cada persona, solo con los permisos que necesita.",
+        "Y la red separada, para que un equipo caído no arrastre a los demás.",
+        "¿Hablamos? Escríbanos por mensaje."
+      ],
+      "caption": "Entraron en un servidor. Trece minutos después, ya controlaban tres más. ⏱️\n\nMicrosoft acaba de publicar el análisis de un ataque real a un proveedor de internet. Los atacantes, apoyados en herramientas de inteligencia artificial, encontraron las contraseñas que la aplicación guardaba en su propio archivo de configuración y las usaron para saltar a otros equipos y consultar datos de clientes.\n\nLa lección para cualquier pyme: cuando alguien entra, ya no hay horas para reaccionar. Lo que marca la diferencia es lo que se ha preparado antes:\n🔑 Ninguna contraseña guardada en archivos, hojas o notas a la vista.\n👤 Mínimo privilegio: cada persona y cada programa, solo con lo que necesita.\n🧱 Red separada: que un equipo comprometido no dé acceso a todos los demás.\n🔄 Si hay sospecha, cambie todas las claves, no solo una.\n\n¿Quiere saber cuánto tardaría alguien en moverse por su red? ¿Hablamos? Escríbanos por mensaje.\n\nFuente: Microsoft Security Research, 1 de diciembre de 2026.\n\n#InteraSec #Asturias #Ciberseguridad #Pymes #InteligenciaArtificial #SeguridadInformática",
+      "estado": "pendiente"
+    },
+    {
+      "id": "2026-12-02-pm-2",
+      "creada": "2026-12-02T16:59:57+00:00",
+      "serie": "resulta",
+      "formato": "carrusel",
+      "titulo": "Resulta que hay un virus que, después de robarle, le pregunta a una IA cuánto vale usted",
+      "gancho": "Le roban las contraseñas. Y luego una IA calcula cuánto vale usted.",
+      "resumen": "Cisco Talos ha analizado VOLTA, un programa malicioso para Windows que roba contraseñas, cookies, tarjetas guardadas en el navegador, carteras de criptomonedas y claves wifi, y envía un resumen de la víctima a un modelo de IA para que la clasifique por lo que se le puede sacar y por lo bien o mal que se protege. Se vende a otros delincuentes, así que cualquiera puede usarlo.",
+      "datos_clave": [
+        "Análisis de Cisco Talos publicado el 31 de octubre de 2026 (actualizado el 18 de noviembre); difundido en prensa española a finales de noviembre",
+        "Roba contraseñas, cookies y tarjetas guardadas en el navegador, sesiones de Outlook, Slack, Telegram o Discord, claves wifi, carteras de criptomonedas y capturas de pantalla",
+        "Busca en el Gmail de la víctima recibos para confirmar su domicilio",
+        "Genera un informe y pide a un modelo de IA dos apartados: «lo que vale» (ordenado de menor a mayor valor) y «su seguridad»",
+        "Se vende a otros delincuentes con un generador que crea una versión a medida para cada comprador"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Cisco Talos – Appraisal by AI: Model-driven victim prioritization in the VOLTA infostealer",
+          "url": "https://blog.talosintelligence.com/appraisal-by-ai-model-driven-victim-prioritization-in-the-volta-infostealer/",
+          "fecha": "2026-10-31"
+        }
+      ],
+      "diapositivas": [
+        {
+          "titulo": "Le roban las contraseñas. Y luego una IA calcula cuánto vale usted.",
+          "texto": "Resulta que ya existe un virus que hace exactamente eso."
+        },
+        {
+          "titulo": "Se llama VOLTA",
+          "texto": "Lo han analizado los investigadores de Cisco Talos. Es un programa para Windows que se instala sin que usted lo note y se borra después."
+        },
+        {
+          "titulo": "Qué se lleva",
+          "texto": "Contraseñas y tarjetas guardadas en el navegador, sesiones abiertas de correo y mensajería, las claves wifi de todas las redes en las que ha estado y carteras de criptomonedas. Incluso busca recibos en su correo para confirmar dónde vive."
+        },
+        {
+          "titulo": "Y entonces pregunta a una IA",
+          "texto": "Envía un informe sobre usted a un modelo de inteligencia artificial y le pide dos cosas: qué se le puede sacar y si se protege bien o mal."
+        },
+        {
+          "titulo": "Por qué importa",
+          "texto": "Se vende a otros delincuentes. No hace falta saber mucho para usarlo: la IA decide a quién atacar primero y cómo."
+        },
+        {
+          "titulo": "Qué puede hacer hoy",
+          "texto": "No guarde tarjetas ni contraseñas importantes en el navegador: use un gestor de contraseñas. Active la verificación en dos pasos. Nunca guarde la frase de recuperación de una cartera cripto en un archivo. Y descargue programas solo de su web oficial."
+        },
+        {
+          "titulo": "¿Cree que le han robado?",
+          "texto": "Cambie las contraseñas desde otro dispositivo, cierre todas las sesiones abiertas y llame al 017 de INCIBE. ¿Hablamos? Escríbanos por mensaje."
+        }
+      ],
+      "caption": "Le roban las contraseñas. Y luego una inteligencia artificial calcula cuánto vale usted. 🤖💰\n\nResulta que ya existe: se llama VOLTA y lo han analizado los investigadores de Cisco Talos. Es un programa malicioso para Windows que se lleva contraseñas, tarjetas guardadas en el navegador, sesiones de correo y mensajería, claves wifi y carteras de criptomonedas. Después prepara un informe sobre la víctima y le pide a una IA que diga qué se le puede sacar y lo bien o mal que se protege.\n\nLo más preocupante: se vende a otros delincuentes, así que cualquiera puede usarlo.\n\nQué puede hacer hoy:\n🔐 Use un gestor de contraseñas en lugar de guardarlas en el navegador.\n📲 Active la verificación en dos pasos en correo, banco y redes.\n📝 Nunca guarde la frase de recuperación de una cartera cripto en un archivo.\n⬇️ Descargue programas solo desde la web oficial.\n\nSi cree que le ha pasado, cambie las contraseñas desde otro dispositivo y llame al 017 de INCIBE.\n\n¿Hablamos? Escríbanos por mensaje.\n\nFuente: Cisco Talos, 31 de octubre de 2026.\n\n#InteraSec #Asturias #Ciberseguridad #ResultaQue #InteligenciaArtificial #Contraseñas",
+      "estado": "pendiente"
+    },
     {
       "id": "2026-12-01-pm-1",
       "creada": "2026-12-01T16:55:59Z",
