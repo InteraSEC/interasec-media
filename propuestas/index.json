@@ -1,6 +1,76 @@
 {
-  "actualizado": "2026-12-02T16:59:57+00:00",
+  "actualizado": "2026-12-03T17:05:04+00:00",
   "items": [
+    {
+      "id": "2026-12-03-pm-1",
+      "creada": "2026-12-03T17:05:04+00:00",
+      "serie": "empresa",
+      "formato": "carrusel",
+      "titulo": "Una extensión que se llama «Google Traductor» y roba las contraseñas: el malware que apunta a la hostelería europea",
+      "gancho": "Se llama «Google Traductor». Y no es de Google.",
+      "resumen": "ThreatDown (Malwarebytes) ha documentado una nueva campaña del ladrón de datos Lunex Stealer dirigida sobre todo al sector de la hostelería en Europa. Un archivo de script desencadena la infección e instala en el navegador una extensión falsa que se hace pasar por Google Traductor: roba contraseñas guardadas, cookies, tarjetas y lo que se escribe, y permite controlar el navegador a distancia. Los investigadores consideran plausible que llegue por correos dirigidos (spear phishing).",
+      "datos_clave": [
+        "Informe de ThreatDown firmado por Marco Tagliaferri, publicado el 1 de diciembre de 2026",
+        "Objetivo: «principalmente el sector de la hostelería europeo»; no se citan países concretos",
+        "Vía de entrada: un archivo JScript de unos 22 MB que ejecuta Windows; ThreatDown ve el spear phishing como vía «plausible», no confirmada",
+        "La extensión falsa se presenta como «Google Translate», versión 2.0.15",
+        "Roba contraseñas, cookies, autorrelleno y tarjetas de 7 navegadores basados en Chromium, datos de Telegram, configuración de FileZilla/WinSCP y contraseñas en el momento de teclearlas",
+        "Bloquear un solo dominio no basta: el servidor de control se localiza a través de un contrato en Ethereum"
+      ],
+      "fuentes": [
+        {
+          "titulo": "ThreatDown – Lunex Stealer adds a new delivery route: a multi-stage JavaScript and PowerShell chain (fuente primaria)",
+          "url": "https://www.threatdown.com/blog/lunex-stealer/",
+          "fecha": "2026-12-01"
+        },
+        {
+          "titulo": "Copia íntegra del informe en Malware News (verificada en esta ejecución)",
+          "url": "https://malware.news/t/lunex-stealer-adds-a-new-delivery-route-a-multi-stage-javascript-and-powershell-chain/127891",
+          "fecha": "2026-12-03"
+        },
+        {
+          "titulo": "The Hacker News – Lunex Stealer targets European hospitality with fake Google Translate extension",
+          "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+          "fecha": "2026-12-03"
+        }
+      ],
+      "diapositivas": [
+        {
+          "titulo": "Se llama «Google Traductor». Y no es de Google.",
+          "texto": "Una extensión falsa del navegador está robando contraseñas en hoteles y restaurantes de Europa."
+        },
+        {
+          "titulo": "Qué ha pasado",
+          "texto": "Investigadores de ThreatDown han detectado una campaña del programa espía Lunex dirigida sobre todo a la hostelería europea. Informe publicado el 1 de diciembre de 2026."
+        },
+        {
+          "titulo": "Cómo entra",
+          "texto": "Todo empieza con un archivo que alguien abre en el ordenador, probablemente llegado por un correo preparado a medida. Ese archivo instala, sin que se note, una extensión con el nombre y el icono de Google Traductor."
+        },
+        {
+          "titulo": "Qué se lleva",
+          "texto": "Contraseñas guardadas en el navegador, sesiones abiertas, tarjetas, lo que se teclea… y el acceso remoto al navegador. En un hotel: la plataforma de reservas, el correo y el banco."
+        },
+        {
+          "titulo": "Revise hoy sus navegadores",
+          "texto": "Escriba chrome://extensions (o edge://extensions) y mire la lista. ¿Hay algo que nadie recuerda haber instalado? ¿Un «Google Traductor» duplicado? Elimínelo y avísenos."
+        },
+        {
+          "titulo": "Tres reglas para la recepción",
+          "texto": "1. No abrir archivos de reservas o facturas que no esperaba, sobre todo .js, .zip o enlaces de descarga.\n2. No guardar en el navegador las claves del banco ni de la plataforma de reservas.\n3. Verificación en dos pasos en correo, reservas y banca."
+        },
+        {
+          "titulo": "Y una regla para la empresa",
+          "texto": "Que solo se puedan instalar las extensiones que usted autorice. En Chrome y Edge se puede bloquear el resto de forma centralizada."
+        },
+        {
+          "titulo": "¿Lo revisamos juntos?",
+          "texto": "Comprobamos los equipos de su recepción y dejamos las extensiones bajo control. ¿Hablamos? Escríbanos por mensaje."
+        }
+      ],
+      "caption": "Se llama «Google Traductor». Y no es de Google. 🧩\n\nInvestigadores de la empresa de seguridad ThreatDown han detectado una campaña del programa espía Lunex dirigida sobre todo a la hostelería europea. Un archivo abierto en el ordenador instala en el navegador una extensión que se hace pasar por Google Traductor y se lleva contraseñas, sesiones abiertas y tarjetas. Además, permite manejar el navegador a distancia.\n\nEn un hotel o un restaurante, eso es la plataforma de reservas, el correo y el banco.\n\nQué puede hacer hoy:\n✅ Revise las extensiones de los navegadores de recepción y borre lo que nadie recuerde haber instalado.\n✅ No abra archivos de «reservas» o «facturas» que no esperaba.\n✅ No guarde en el navegador las claves del banco ni de las plataformas de reservas.\n✅ Active la verificación en dos pasos.\n✅ Limite qué extensiones se pueden instalar en los equipos de la empresa.\n\nFuente: informe de ThreatDown, 1 de diciembre de 2026.\n\n¿Hablamos? Escríbanos por mensaje.\n\n#InteraSec #Asturias #Ciberseguridad #Hostelería #Hoteles #Pymes #Malware #Contraseñas",
+      "estado": "pendiente"
+    },
     {
       "id": "2026-12-02-pm-1",
       "creada": "2026-12-02T16:59:57+00:00",
