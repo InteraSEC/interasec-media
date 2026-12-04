@@ -1,6 +1,110 @@
 {
-  "actualizado": "2026-12-03T17:05:04+00:00",
+  "actualizado": "2026-12-04T17:16:41+00:00",
   "items": [
+    {
+      "id": "2026-12-04-pm-1",
+      "creada": "2026-12-04T17:16:41+00:00",
+      "serie": "enganan",
+      "formato": "reel",
+      "titulo": "Pagó una PlayStation 5 por Bizum. El dinero acabó en una cuenta de apuestas",
+      "gancho": "Pagó una PlayStation por Bizum. El Bizum fue a una casa de apuestas.",
+      "resumen": "Maldita.es recoge el caso de un comprador que perdió 790 € intentando comprar una PlayStation 5 anunciada en Wallapop. El falso vendedor sacó la conversación a WhatsApp, enseñó la consola por videollamada y mandó la foto de un supuesto DNI. El Bizum no iba a un particular, sino a una cuenta asociada a una plataforma de apuestas deportivas. Después llegó un SMS falso del banco que provocó un segundo pago. Wallapop insiste en que su estafa más común es la de pagar o enviar fuera de la aplicación.",
+      "datos_clave": [
+        "Caso publicado por Maldita.es el 3 de diciembre de 2026 (nombre de la víctima ficticio en el artículo)",
+        "PS5 anunciada a 395 €; dos Bizums de 395 €: 790 € perdidos",
+        "El vendedor pasa a WhatsApp, hace videollamada y envía la foto de un supuesto DNI",
+        "El destinatario del Bizum era una cuenta ligada a una plataforma de apuestas deportivas, no una persona",
+        "Un SMS falso del banco («operación no realizada») provocó el segundo pago",
+        "Wallapop (nota del 21 de enero de 2026): la estafa más común en 2025 fue pagar o enviar fuera de la app; recomienda su pago integrado, en mano o con Wallapop Envíos",
+        "Ayuda gratuita: 017 (INCIBE)"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Maldita.es – «Hemos perdido 790 euros creyendo que estábamos comprando una PlayStation 5»",
+          "url": "https://maldita.es/prebunking/20261203/compra-wallapop-timo-playstation/",
+          "fecha": "2026-12-03"
+        },
+        {
+          "titulo": "Wallapop – Wallapop alerta de la estafa más común en su plataforma y explica cómo evitarla",
+          "url": "https://about.wallapop.com/wallapop-alerta-de-la-estafa-mas-comun-en-su-plataforma-y-explica-como-evitarla/",
+          "fecha": "2026-01-21"
+        }
+      ],
+      "guion": [
+        "Pagó una PlayStation por Bizum. El Bizum fue a una casa de apuestas.",
+        "Anuncio en Wallapop: PS5 a 395 €.",
+        "El vendedor le pasa a WhatsApp. Le enseña la consola por videollamada. Hasta le manda su «DNI».",
+        "Usted paga por Bizum. Pero el destinatario no es una persona: es una cuenta de apuestas.",
+        "Luego llega un SMS «del banco»: operación no realizada. Y paga otra vez. 790 € perdidos.",
+        "Regla de oro: compre y pague siempre dentro de la aplicación.",
+        "Antes de enviar un Bizum, mire a nombre de quién va. Si no es una persona, pare.",
+        "¿Le ha pasado? Llame a su banco y al 017. ¿Hablamos? Escríbanos por mensaje."
+      ],
+      "caption": "Pagó una PlayStation por Bizum… y el dinero acabó en una cuenta de apuestas. 🎮💸\n\nEs un caso real que ha contado Maldita.es: una PS5 a 395 € en Wallapop, el vendedor saca la conversación a WhatsApp, hace una videollamada, envía la foto de un supuesto DNI… y el Bizum va a una plataforma de apuestas deportivas, no a una persona. Después, un SMS falso «del banco» consigue un segundo pago. Total: 790 €.\n\nEn estas fechas de compras, recuerde:\n✅ Compre, pague y envíe siempre dentro de la aplicación.\n✅ Si le piden seguir por WhatsApp, desconfíe.\n✅ Antes de confirmar un Bizum, compruebe a nombre de quién va.\n✅ Un SMS del banco con prisa: no pulse, llame usted a su banco.\n✅ Si ya pagó: avise a su banco, guarde capturas, denuncie y llame al 017 (INCIBE, gratuito).\n\nFuentes: Maldita.es (03/12/2026) y Wallapop.\n\n¿Hablamos? Escríbanos por mensaje.\n\n#InteraSec #Asturias #Estafas #Wallapop #Bizum #SegundaMano #Ciberseguridad #Navidad",
+      "estado": "pendiente"
+    },
+    {
+      "id": "2026-12-04-pm-2",
+      "creada": "2026-12-04T17:16:41+00:00",
+      "serie": "empresa",
+      "formato": "carrusel",
+      "titulo": "Su antivirus también tiene fallos: WatchGuard corrige 29 en su protección para Windows",
+      "gancho": "El programa que protege sus ordenadores tenía 29 fallos. Uno, crítico.",
+      "resumen": "WatchGuard (que compró Panda Security en 2020) publicó el 2 de diciembre de 2026 la versión 8.00.26.00013 de WatchGuard Endpoint Security para Windows, que corrige 29 vulnerabilidades. La más grave (CVE-2026-138715, CVSS 9,5) permitiría a un atacante remoto, sin usuario ni contraseña, ejecutar código en el núcleo del sistema a través del analizador de correo POP3. No hay constancia pública de que se esté explotando, pero conviene comprobar que todos los equipos están ya en la versión corregida.",
+      "datos_clave": [
+        "Aviso oficial WatchGuard PSIRT: CVE-2026-138715, publicado el 2 de diciembre de 2026",
+        "CVSS v4.0: 9,5 (crítico); no requiere autenticación ni interacción del usuario",
+        "Afecta a WatchGuard Endpoint Security para Windows anterior a 8.00.26.00013; corregido en 8.00.26.00013",
+        "Fallo en el analizador POP3: puede corromper la memoria del núcleo y permitir ejecutar código",
+        "Paquete de 29 CVE (7 críticos, 21 altos, 1 medio), según SecurityOnline",
+        "Explotación activa: no confirmada a 3 de diciembre de 2026",
+        "Única mitigación indicada por el fabricante: actualizar"
+      ],
+      "fuentes": [
+        {
+          "titulo": "WatchGuard PSIRT – CVE-2026-138715: Endpoint Security Use-After-Free in POP3 Parser Allows Remote Code Execution",
+          "url": "https://psirt.watchguard.com/CVE-2026-138715",
+          "fecha": "2026-12-02"
+        },
+        {
+          "titulo": "SecurityOnline – WatchGuard Fixes 29 Flaws, RCE CVE-2026-138715",
+          "url": "https://securityonline.info/watchguard-endpoint-security-flaws-cve-2026-138715/",
+          "fecha": "2026-12-03"
+        }
+      ],
+      "diapositivas": [
+        {
+          "titulo": "El programa que protege sus ordenadores tenía 29 fallos.",
+          "texto": "Uno de ellos, crítico. Y no hacía falta ni usuario ni contraseña."
+        },
+        {
+          "titulo": "¿Qué ha pasado?",
+          "texto": "WatchGuard (la empresa que compró Panda Security) ha corregido 29 vulnerabilidades en su protección para Windows, WatchGuard Endpoint Security. Aviso publicado el 2 de diciembre."
+        },
+        {
+          "titulo": "El más grave: 9,5 sobre 10",
+          "texto": "Un fallo al revisar el correo POP3 podría dejar a un atacante remoto ejecutar código en el corazón del sistema. No hay constancia de ataques, pero la puerta existía."
+        },
+        {
+          "titulo": "Lo que tiene que hacer",
+          "texto": "Compruebe que todos sus equipos están en la versión 8.00.26.00013 o posterior. Lo verá en la consola de gestión. Si se lo lleva su informático, pregúntele hoy."
+        },
+        {
+          "titulo": "La lección",
+          "texto": "El antivirus no es una caja que se pone y se olvida. Es un programa más: también tiene fallos y también hay que actualizarlo."
+        },
+        {
+          "titulo": "Revise una vez al mes",
+          "texto": "¿Todos los equipos aparecen en la consola? ¿Todos con la última versión? ¿Alguno lleva días sin conectarse? Tres preguntas, cinco minutos."
+        },
+        {
+          "titulo": "¿Hablamos?",
+          "texto": "Revisamos la protección de los equipos de su empresa. Escríbanos por mensaje."
+        }
+      ],
+      "caption": "El programa que protege sus ordenadores tenía 29 fallos. Uno, crítico. 🛡️\n\nWatchGuard, la empresa que compró Panda Security y cuyo antivirus usan muchas pymes, ha publicado el 2 de diciembre la versión 8.00.26.00013 de WatchGuard Endpoint Security para Windows. Corrige 29 vulnerabilidades; la más grave (CVE-2026-138715, 9,5 sobre 10) podría permitir a un atacante remoto ejecutar código sin usuario ni contraseña. El fabricante no indica que se esté aprovechando, pero la solución es una: actualizar.\n\n✅ Compruebe en la consola que todos sus equipos tienen la versión corregida.\n✅ Revise que no haya equipos «olvidados» que lleven días sin conectarse.\n✅ Si su antivirus lo gestiona su proveedor informático, pregúntele hoy.\n\nEl antivirus también es software: también hay que mantenerlo.\n\nFuente: aviso oficial de WatchGuard PSIRT (CVE-2026-138715).\n\n¿Hablamos? Escríbanos por mensaje.\n\n#InteraSec #Asturias #Ciberseguridad #Pymes #Antivirus #Actualizaciones #WatchGuard",
+      "estado": "pendiente"
+    },
     {
       "id": "2026-12-03-pm-1",
       "creada": "2026-12-03T17:05:04+00:00",
