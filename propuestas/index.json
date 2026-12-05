@@ -1,6 +1,76 @@
 {
-  "actualizado": "2026-12-04T17:16:41+00:00",
+  "actualizado": "2026-12-05T17:10:14+00:00",
   "items": [
+    {
+      "id": "2026-12-05-pm-1",
+      "creada": "2026-12-05T17:10:14+00:00",
+      "serie": "enganan",
+      "formato": "carrusel",
+      "titulo": "El coche está tirado de precio, el vendedor «se ha ido al extranjero» y pide dinero por adelantado: el timo de los anuncios falsos de coches",
+      "gancho": "6.650 € por este coche. Y el coche no existe.",
+      "resumen": "Maldita.es ha documentado anuncios falsos de coches de segunda mano en Wallapop, Milanuncios y Facebook Marketplace: precio muy bajo, vendedor que dice haberse mudado a otro país, prohibido ver el coche y pago de «gastos de envío» por transferencia antes de firmar. Carrusel con las señales de alerta y cómo comprobar el vehículo con el informe de la DGT.",
+      "datos_clave": [
+        "Investigación de Maldita.es publicada el 4/12/2026",
+        "Plataformas: Wallapop, Milanuncios y Facebook Marketplace",
+        "Anuncio de ejemplo: 6.650 € «con cambio de nombre», vendedor que «se traslada a otro país»",
+        "Una afectada habló con al menos cinco vendedores sospechosos en una semana",
+        "Dos anuncios distintos usaban las mismas fotos de un Peugeot 3008 de 2019",
+        "DGT: informe reducido del vehículo gratuito (incidencias que impiden la transferencia o circular); informe completo 8,67 € (cargas, historial de ITV y kilometraje, número de titulares)"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Maldita.es – Cómo los timadores publican anuncios falsos de vehículos en Facebook Market y Wallapop",
+          "url": "https://maldita.es/investigaciones/20261204/son-6-650-euros-con-cambio-de-nombre-me-urge-la-venta-porque-me-traslado-a-otro-pais-como-los-timadores-publican-anuncios-falsos-de-vehiculos-en-facebook-market-y-wallapop/",
+          "fecha": "2026-12-04"
+        },
+        {
+          "titulo": "DGT (sede electrónica) – Informe de un vehículo",
+          "url": "https://sede.dgt.gob.es/es/vehiculos/informacion-de-vehiculos/informe-de-un-vehiculo/",
+          "fecha": "2026-12-05"
+        },
+        {
+          "titulo": "DGT – Modelo de contrato de compraventa de vehículos",
+          "url": "https://sede.dgt.gob.es/export/sites/dgt/.galleries/vehiculos/otros/contrato-tipo-compra-venta-vehiculos.pdf",
+          "fecha": "2026-12-05"
+        }
+      ],
+      "diapositivas": [
+        {
+          "titulo": "6.650 € por este coche. Y el coche no existe.",
+          "texto": "Así funcionan los anuncios falsos de coches de segunda mano que circulan por Wallapop, Milanuncios y Facebook Marketplace."
+        },
+        {
+          "titulo": "El cebo",
+          "texto": "Un coche en buen estado, pocos kilómetros y un precio muy por debajo del mercado. El vendedor tiene prisa: «Me urge la venta porque me traslado a otro país»."
+        },
+        {
+          "titulo": "La trampa",
+          "texto": "No puede verlo: «está en el extranjero». Se lo envían en dos o tres días… si antes paga por transferencia los «gastos de envío». Sin contrato firmado. Después, el vendedor desaparece."
+        },
+        {
+          "titulo": "Las mismas fotos, varios vendedores",
+          "texto": "Maldita.es encontró dos anuncios distintos con las mismas fotos del mismo coche. Una afectada habló con cinco vendedores sospechosos en una sola semana."
+        },
+        {
+          "titulo": "Señales de alerta",
+          "texto": "Precio demasiado bueno. Vendedor fuera de España y con prisa. No le dejan ver el coche. Le piden dinero antes de firmar. Faltas de ortografía. Fotos que aparecen en otros anuncios."
+        },
+        {
+          "titulo": "Compruebe el coche antes de pagar",
+          "texto": "Con la matrícula, la DGT le da un informe reducido gratuito que indica si hay algo que impida la transferencia o circular. El completo (8,67 €) muestra cargas, historial de ITV y kilómetros, y número de titulares."
+        },
+        {
+          "titulo": "Cómo comprar con seguridad",
+          "texto": "Vea el coche en persona. No adelante dinero. Firme un contrato de compraventa (la DGT tiene un modelo). Si ya ha pagado: guarde los mensajes, avise a su banco, denuncie y reporte el anuncio."
+        },
+        {
+          "titulo": "¿Hablamos?",
+          "texto": "Si duda de un anuncio, enséñenoslo antes de pagar. Escríbanos por mensaje. InteraSec Consulting · Lugo de Llanera, Asturias."
+        }
+      ],
+      "caption": "6.650 € por un coche casi nuevo. El vendedor se ha ido a vivir fuera, no puede enseñárselo… y solo le pide que adelante los gastos de envío. El coche no existe. 🚗\n\nMaldita.es ha destapado cómo se publican anuncios falsos de coches en Wallapop, Milanuncios y Facebook Marketplace: las mismas fotos en varios anuncios, vendedores con prisa y pagos por transferencia antes de firmar nada.\n\nAntes de pagar un euro:\n✅ Vea el coche en persona.\n✅ Pida el informe del vehículo en la DGT con la matrícula (el reducido es gratuito).\n✅ Firme un contrato de compraventa.\n❌ No adelante dinero a quien no puede enseñarle el coche.\n\nSi ya ha pagado, avise a su banco cuanto antes y denuncie.\n\n¿Duda de un anuncio? ¿Hablamos? Escríbanos por mensaje.\n\nFuentes: Maldita.es (4/12/2026) y DGT.\n\n#InteraSec #Asturias #Ciberseguridad #Estafas #SegundaMano #Wallapop #CompraVentaCoches #DGT",
+      "estado": "pendiente"
+    },
     {
       "id": "2026-12-04-pm-1",
       "creada": "2026-12-04T17:16:41+00:00",
