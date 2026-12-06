@@ -1,6 +1,93 @@
 {
-  "actualizado": "2026-12-05T17:10:14+00:00",
+  "actualizado": "2026-12-06T17:05:31+00:00",
   "items": [
+    {
+      "id": "2026-12-06-pm-1",
+      "creada": "2026-12-06T17:05:31+00:00",
+      "serie": "empresa",
+      "formato": "reel",
+      "titulo": "Su informático vigila sus copias desde un panel. Ese panel tiene dos fallos críticos que ya se aprovechan",
+      "gancho": "Sus copias de seguridad se gestionan desde un panel. Y alguien está entrando por él.",
+      "resumen": "Dos fallos críticos de Veeam Service Provider Console (el panel con el que muchos proveedores de informática gestionan las copias de sus clientes) se están aprovechando, según la actualización del 2 de diciembre del Centro Canadiense de Ciberseguridad. Veeam los corrigió en agosto con la versión 9.3.0.35057. Reel para que la pyme pregunte a su proveedor si está actualizado.",
+      "datos_clave": [
+        "Producto: Veeam Service Provider Console (VSPC), versiones 9.2.1.33875 y anteriores de la rama 9",
+        "CVE-2026-58073 (crítica, CVSS 9,5): un atacante sin autenticar puede hacerse pasar por un agente gestionado y obtener sus credenciales",
+        "CVE-2026-58072 (crítica, CVSS 9,0): escritura arbitraria de archivos en el servidor de gestión, que puede llevar a ejecución remota de código",
+        "Versión corregida: 9.3.0.35057 (boletín de Veeam KB4893, 4 de agosto de 2026)",
+        "Actualización del Centro Canadiense de Ciberseguridad (2/12/2026): «Open-source reporting indicates that CVE-2026-58072 and CVE-2026-58073 are being exploited in the wild»",
+        "VSPC es la consola centralizada que usan proveedores de servicios gestionados (MSP) para administrar copias de varios clientes"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Veeam KB4893 – Vulnerabilities Resolved in Veeam Service Provider Console 9.3",
+          "url": "https://www.veeam.com/kb4893",
+          "fecha": "2026-08-04"
+        },
+        {
+          "titulo": "Canadian Centre for Cyber Security – Veeam security advisory (AV26-777), Update 1",
+          "url": "https://cyber.gc.ca/en/alerts-advisories/veeam-security-advisory-av26-777",
+          "fecha": "2026-12-02"
+        },
+        {
+          "titulo": "BleepingComputer – Hackers now exploiting critical Veeam flaws patched in August",
+          "url": "https://bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august",
+          "fecha": "2026-12-04"
+        }
+      ],
+      "guion": [
+        "Sus copias de seguridad se gestionan desde un panel. Y alguien está entrando por él.",
+        "Muchos proveedores de informática vigilan las copias de sus clientes con Veeam Service Provider Console.",
+        "En agosto, Veeam corrigió dos fallos críticos: 9,5 y 9 sobre 10.",
+        "Con uno, un atacante sin contraseña puede hacerse pasar por un equipo vigilado y llevarse sus credenciales.",
+        "Desde el 2 de diciembre, el Centro Canadiense de Ciberseguridad avisa: ya se están aprovechando.",
+        "Si su proveedor usa ese panel, pregúntele hoy si tiene la versión 9.3.0.35057 o posterior.",
+        "Y pida que al menos una copia esté fuera de su red y sin conexión permanente.",
+        "¿Hablamos? Escríbanos por mensaje."
+      ],
+      "caption": "Sus copias de seguridad son su último salvavidas. Por eso son lo primero que buscan los atacantes.\n\nMuchos proveedores de informática gestionan las copias de sus clientes desde un panel llamado Veeam Service Provider Console. Veeam corrigió en agosto dos fallos críticos en él y, según la actualización del 2 de diciembre del Centro Canadiense de Ciberseguridad, ya se están aprovechando.\n\n✅ Pregunte a su proveedor si usa ese panel y si está en la versión 9.3.0.35057 o posterior.\n✅ Asegúrese de tener al menos una copia fuera de su red y sin conexión permanente.\n✅ Pruebe de vez en cuando que esa copia se puede restaurar.\n\nNo hace falta que entienda de versiones: basta con hacer la pregunta.\n\n¿Hablamos? Escríbanos por mensaje.\n\nFuentes: Veeam (KB4893) y Centro Canadiense de Ciberseguridad (AV26-777).\n\n#InteraSec #Asturias #Ciberseguridad #CopiasDeSeguridad #Pymes #Veeam #Ransomware",
+      "estado": "pendiente"
+    },
+    {
+      "id": "2026-12-06-pm-2",
+      "creada": "2026-12-06T17:05:31+00:00",
+      "serie": "resulta",
+      "formato": "reel",
+      "titulo": "Resulta que en Reino Unido un hospital ya no podrá pagar el rescate de un ciberataque",
+      "gancho": "Le secuestran los ordenadores. Y la ley le prohíbe pagar.",
+      "resumen": "El Gobierno británico anunció el 3 de diciembre que prohibirá pagar rescates de ransomware al sector público (hospitales, ayuntamientos, colegios) y a los operadores de infraestructura crítica, y que las empresas medianas y grandes tendrán que informar de los ataques. Curiosidad con moraleja para pymes: lo que salva no es pagar, sino tener copias separadas y probadas.",
+      "datos_clave": [
+        "Anuncio del Gobierno del Reino Unido, 3 de diciembre de 2026",
+        "Prohibición de pagar rescates: sector público (hospitales, ayuntamientos, colegios) e infraestructura crítica (centrales eléctricas, transporte)",
+        "Las empresas privadas medianas y grandes deberán informar de los ataques; las demás podrán hacerlo de forma voluntaria",
+        "Los ciberataques cuestan a las organizaciones británicas unos 15.000 millones de libras al año",
+        "En 2025 afectaron a un récord del 43 % de las empresas del Reino Unido",
+        "90 millones de libras para que las pymes accedan a servicios del NCSC"
+      ],
+      "fuentes": [
+        {
+          "titulo": "GOV.UK – Government to make UK hardest place in the world to conduct ransomware cyber attacks by introducing first of its kind ban",
+          "url": "https://gov.uk/government/news/government-to-make-uk-hardest-place-in-the-world-to-conduct-ransomware-cyber-attacks-by-introducing-first-of-its-kind-ban",
+          "fecha": "2026-12-03"
+        },
+        {
+          "titulo": "The Hacker News – UK to ban hospitals, schools and critical services from paying ransoms",
+          "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+          "fecha": "2026-12-04"
+        }
+      ],
+      "guion": [
+        "Le secuestran los ordenadores. Y la ley le prohíbe pagar.",
+        "Va a pasar en Reino Unido: el Gobierno lo anunció el 3 de diciembre.",
+        "Hospitales, ayuntamientos y colegios no podrán pagar rescates de ransomware.",
+        "Tampoco las centrales eléctricas ni el transporte.",
+        "La idea: si nadie paga, atacar deja de ser negocio.",
+        "Allí, en 2025, los ciberataques afectaron a un récord del 43 % de las empresas.",
+        "La lección sirve también aquí: lo que le salva no es pagar, sino tener copias separadas y probadas.",
+        "¿Hablamos? Escríbanos por mensaje."
+      ],
+      "caption": "Resulta que en Reino Unido un hospital ya no podrá pagar a quien le secuestre los ordenadores. 🏥🔒\n\nEl Gobierno británico anunció el 3 de diciembre que prohibirá pagar rescates de ransomware al sector público (hospitales, ayuntamientos, colegios) y a la infraestructura crítica, como centrales eléctricas y transporte. Además, las empresas medianas y grandes tendrán que informar de los ataques.\n\n¿Por qué? Porque si nadie paga, atacar deja de ser rentable.\n\nPara su empresa, la moraleja es sencilla: pagar no garantiza nada. Lo que de verdad le saca de un apuro es tener copias de seguridad separadas de su red y comprobadas.\n\n¿Sabe cuándo restauró su última copia? ¿Hablamos? Escríbanos por mensaje.\n\nFuente: Gobierno del Reino Unido (GOV.UK), 3/12/2026.\n\n#InteraSec #Asturias #Ciberseguridad #Ransomware #CopiasDeSeguridad #Pymes #ResultaQue",
+      "estado": "pendiente"
+    },
     {
       "id": "2026-12-05-pm-1",
       "creada": "2026-12-05T17:10:14+00:00",
