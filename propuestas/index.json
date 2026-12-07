@@ -1,6 +1,49 @@
 {
-  "actualizado": "2026-12-06T17:05:31+00:00",
+  "actualizado": "2026-12-07T17:03:55+00:00",
   "items": [
+    {
+      "id": "2026-12-07-pm-1",
+      "creada": "2026-12-07T17:03:55+00:00",
+      "serie": "empresa",
+      "formato": "reel",
+      "titulo": "¿Usa TeamViewer? Fallo crítico de nota 10 sobre 10: actualice hoy",
+      "gancho": "El programa con el que su informático entra en su ordenador tenía un fallo de 10 sobre 10.",
+      "resumen": "TeamViewer publicó el 7 de diciembre de 2026 el boletín TV-2026-1017: una cadena de vulnerabilidades crítica (CVE-2026-125690, CVSS 10.0) que permitiría ejecutar código en el equipo a través de la red. Afecta a TeamViewer Remote, Tensor y ONE. La empresa dice no tener indicios de explotación y, mientras tanto, los clientes sin actualizar solo aceptan conexiones de equipos que ya se habían conectado antes. Recomendación: actualizar ya o detener TeamViewer hasta poder hacerlo.",
+      "datos_clave": [
+        "Boletín TeamViewer TV-2026-1017, publicado el 7/12/2026",
+        "CVE-2026-125690, gravedad crítica, CVSS 10.0",
+        "Afectados: TeamViewer Remote, TeamViewer Tensor y TeamViewer ONE (no afectados DEX, Frontline ni Engage)",
+        "Permitiría ejecutar código en el equipo a través de la red",
+        "Comunicado por un investigador el 4/12/2026 mediante el programa de recompensas",
+        "Sin indicios de explotación, según TeamViewer",
+        "Medida temporal: los clientes sin parche solo aceptan conexiones de socios que ya se conectaron antes; no sustituye a la actualización",
+        "Si no se puede actualizar: detener la aplicación y los servicios de TeamViewer hasta hacerlo"
+      ],
+      "fuentes": [
+        {
+          "titulo": "TeamViewer – Security Bulletins (TV-2026-1017, Critical Vulnerability Chain in TeamViewer Clients)",
+          "url": "https://www.teamviewer.com/en/trust-center/security-bulletins/",
+          "fecha": "2026-12-07"
+        },
+        {
+          "titulo": "The Hacker News – TeamViewer warns of critical CVSS 10.0 vulnerability chain",
+          "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+          "fecha": "2026-12-07"
+        }
+      ],
+      "guion": [
+        "El programa con el que su informático entra en su ordenador tenía un fallo de 10 sobre 10.",
+        "Es TeamViewer, y la nota la pone la propia escala de gravedad: 10 es el máximo.",
+        "El fallo permitiría ejecutar programas en su equipo a través de la red.",
+        "TeamViewer lo ha corregido hoy y dice que no ha visto ataques.",
+        "Pero eso solo vale si usted actualiza.",
+        "Abra TeamViewer y busque actualizaciones. Hágalo en cada ordenador.",
+        "Si no puede actualizar todavía, ciérrelo hasta poder hacerlo.",
+        "¿No sabe qué equipos lo tienen? ¿Hablamos? Escríbanos por mensaje."
+      ],
+      "caption": "¿Usa TeamViewer para que le den soporte a distancia o para conectarse a la oficina? 🖥️\n\nEl 7 de diciembre TeamViewer publicó una actualización urgente: una cadena de fallos con la gravedad máxima (10 sobre 10) que permitiría ejecutar programas en el equipo a través de la red. Afecta a TeamViewer Remote, Tensor y ONE.\n\nLa empresa dice que no ha detectado ataques, y mientras tanto ha limitado las conexiones nuevas a los equipos sin actualizar. Pero la protección de verdad es el parche.\n\n✅ Qué hacer hoy:\n1. Actualice TeamViewer a la última versión en todos los ordenadores donde esté instalado.\n2. Si no puede hacerlo ahora, cierre la aplicación y sus servicios hasta poder actualizar.\n3. Revise quién tiene acceso a sus equipos a distancia y quite lo que ya no se use.\n\nFuente: boletín de seguridad TV-2026-1017 de TeamViewer.\n\n¿No sabe en qué equipos está instalado o prefiere que lo revisemos nosotros? ¿Hablamos? Escríbanos por mensaje.\n\n#InteraSec #Asturias #Ciberseguridad #Pymes #TeamViewer #AccesoRemoto #Actualizaciones",
+      "estado": "pendiente"
+    },
     {
       "id": "2026-12-06-pm-1",
       "creada": "2026-12-06T17:05:31+00:00",
