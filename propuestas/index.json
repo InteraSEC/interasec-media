@@ -1,6 +1,106 @@
 {
-  "actualizado": "2026-12-07T17:03:55+00:00",
+  "actualizado": "2026-12-08T12:05:00+00:00",
   "items": [
+    {
+      "id": "2026-12-08-pm-1",
+      "creada": "2026-12-08T12:05:00+00:00",
+      "serie": "empresa",
+      "formato": "reel",
+      "titulo": "Puede cambiar la contraseña y el intruso seguir dentro: el ordenador falso que se registra en su correo",
+      "gancho": "Puede cambiar la contraseña de su correo y, aun así, alguien seguir dentro.",
+      "resumen": "Entre noviembre de 2026 atacantes registraron 468 ordenadores falsos en las cuentas de Microsoft 365 (Entra ID) de 305 organizaciones, usando correos engañosos que pedían un código en una página real de Microsoft. Según Huntress, cambiar solo la contraseña no elimina ese acceso: el dispositivo falso hay que borrarlo a mano. La recomendación es revisar los dispositivos registrados, pedir verificación en dos pasos para registrar equipos y bloquear el método del código de dispositivo si la licencia lo permite.",
+      "datos_clave": [
+        "Huntress publicó el informe el 3 de diciembre de 2026 (fecha de la cabecera de la página)",
+        "468 dispositivos falsos registrados en 305 organizaciones, asociados a 326 identidades de usuario",
+        "Actividad durante noviembre de 2026",
+        "Señuelo: un supuesto acuerdo de confidencialidad (NDA) protegido con Adobe, que pedía introducir un código en microsoft.com",
+        "Cambiar solo la contraseña no elimina el acceso; hay que borrar el dispositivo, revocar sesiones y renovar credenciales (recomendación de Huntress)",
+        "Medidas: exigir MFA para registrar dispositivos, limitar cuántos equipos puede registrar cada usuario y bloquear la autenticación por código de dispositivo con acceso condicional (Entra ID P1 o superior)"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Huntress - M365 Device Code Phishing Campaign Leads to Hundreds of Rogue Entra ID Registrations",
+          "url": "https://www.huntress.com/blog/device-code-phishing-m365-registrations",
+          "fecha": "2026-12-03"
+        },
+        {
+          "titulo": "Help Net Security - Hackers plant rogue devices in Microsoft Entra ID across 305 organizations",
+          "url": "https://helpnetsecurity.com/2026/12/04/microsoft-entra-id-device-code-phishing",
+          "fecha": "2026-12-04"
+        }
+      ],
+      "guion": [
+        "Puede cambiar la contraseña de su correo y, aun así, alguien seguir dentro.",
+        "En noviembre, atacantes registraron ordenadores falsos en 305 organizaciones con cuenta de Microsoft 365.",
+        "Les bastó un correo engañoso que pedía un código en una página real de Microsoft.",
+        "Y cambiar la contraseña no los echa: el ordenador falso sigue registrado.",
+        "Hay que buscarlo y borrarlo a mano, en la administración de su cuenta.",
+        "Y pedir verificación en dos pasos también para registrar equipos nuevos.",
+        "¿Su informático lo ha revisado alguna vez? Pregúntele hoy.",
+        "¿Hablamos? Escríbanos por mensaje."
+      ],
+      "caption": "Puede cambiar la contraseña de su correo y, aun así, alguien seguir dentro.\n\nEn noviembre, atacantes registraron 468 ordenadores falsos en las cuentas de Microsoft 365 de 305 organizaciones. Entraron con un correo engañoso que pedía introducir un código en una página real de Microsoft.\n\nLo importante: cambiar solo la contraseña no basta. Hay que revisar los dispositivos registrados en su cuenta, borrar los que no reconozca y activar la verificación en dos pasos también para registrar equipos nuevos.\n\n¿No sabe si su empresa está revisada? Pregunte a su informático o escríbanos.\n\nDatos: informe de Huntress (3/12/2026).\n\n¿Hablamos? Escríbanos por mensaje.\n\n#ciberseguridad #Microsoft365 #pymes #Asturias #Llanera #seguridadinformatica #InteraSec",
+      "estado": "pendiente"
+    },
+    {
+      "id": "2026-12-08-pm-2",
+      "creada": "2026-12-08T12:05:00+00:00",
+      "serie": "empresa",
+      "formato": "carrusel",
+      "titulo": "Su web tiene copia de seguridad y el plugin que la gestiona ya se está atacando",
+      "gancho": "Su web tiene copia de seguridad. Y el plugin que la gestiona ya se está atacando.",
+      "resumen": "Acronis avisó de la vulnerabilidad CVE-2026-87887 en sus complementos de copias de seguridad para cPanel/WHM y Plesk: un atacante sin iniciar sesión puede acceder a información sensible. Acronis reconoce ataques limitados y dirigidos, y CISA la añadió a su catálogo de vulnerabilidades explotadas el 3 de diciembre de 2026. Afecta sobre todo a webs alojadas con estos paneles de control: es un aviso para quien gestiona la web de su empresa o para su proveedor de hosting.",
+      "datos_clave": [
+        "CVE-2026-87887, tipo: autorización incorrecta; puntuación CVSS 7,5",
+        "Afecta a Acronis Backup para cPanel & WHM y para Plesk",
+        "Acronis (aviso SEC-12645): ataques limitados y dirigidos detectados",
+        "CISA la incluyó en su catálogo de vulnerabilidades explotadas el 3/12/2026 (según Help Net Security)",
+        "cPanel 1.9.3: actualizar a la compilación 1.9.3.1031",
+        "cPanel 1.9.4: sin corrección todavía; Acronis recomienda volver a 1.9.3 (con hotfix publicado) hasta disponer de la versión corregida",
+        "Plesk: actualizar a la compilación 1.8.12-659",
+        "Comprobar cambios inesperados en los planes de protección y comandos previos o posteriores desconocidos en las opciones de copia"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Acronis - Advisory SEC-12645",
+          "url": "https://security-advisory.acronis.com/advisories/SEC-12645",
+          "fecha": "2026-12-04"
+        },
+        {
+          "titulo": "Help Net Security - Attackers exploit new Acronis Backup plugin vulnerability (CVE-2026-87887)",
+          "url": "https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887",
+          "fecha": "2026-12-04"
+        }
+      ],
+      "diapositivas": [
+        {
+          "titulo": "Portada",
+          "texto": "Su web tiene copia de seguridad. Y el plugin que la gestiona ya se está atacando."
+        },
+        {
+          "titulo": "Qué ha pasado",
+          "texto": "Acronis avisó del fallo CVE-2026-87887 en sus complementos de copias para cPanel y Plesk (puntuación 7,5 sobre 10). Permite ver información sensible sin iniciar sesión. Acronis reconoce ataques limitados y dirigidos, y CISA lo incluyó en su catálogo de fallos explotados el 3 de diciembre de 2026."
+        },
+        {
+          "titulo": "¿Le afecta?",
+          "texto": "Si su web está en un hosting con panel cPanel o Plesk y tiene instalado el complemento de copias de Acronis. Pregunte a su proveedor de hosting o a quien le gestiona la web."
+        },
+        {
+          "titulo": "Qué hacer",
+          "texto": "cPanel 1.9.3: actualizar a la compilación 1.9.3.1031. Plesk: compilación 1.8.12-659. cPanel 1.9.4: aún sin corrección; Acronis recomienda volver a 1.9.3 mientras preparan la nueva versión. Lo debe hacer su técnico."
+        },
+        {
+          "titulo": "Consejos prácticos",
+          "texto": "Revise si hay cambios que no reconoce en los planes de protección de la copia y comandos previos o posteriores desconocidos en las opciones de copia. Una copia de seguridad solo sirve si no abre puertas."
+        },
+        {
+          "titulo": "Cierre",
+          "texto": "¿No sabe qué versión tiene su web? Pregúntele a su proveedor o escríbanos. ¿Hablamos? Escríbanos por mensaje."
+        }
+      ],
+      "caption": "Su web puede tener una copia de seguridad perfecta y, aun así, el complemento que la gestiona puede ser el problema.\n\nAcronis ha avisado de una vulnerabilidad en sus complementos para cPanel y Plesk (CVE-2026-87887) que ya se explota en ataques limitados. Afecta a webs alojadas con esos paneles de control.\n\nSi gestiona su web o la tiene con un proveedor, pregunte qué versión tiene instalada y que la actualicen. Ojo: para cPanel 1.9.4 todavía no hay corrección.\n\n¿Hablamos? Escríbanos por mensaje.\n\nFuente: aviso de Acronis SEC-12645 (4/12/2026).\n\n#ciberseguridad #copiasdeseguridad #pymes #Asturias #Llanera #seguridadinformatica #InteraSec",
+      "estado": "pendiente"
+    },
     {
       "id": "2026-12-07-pm-1",
       "creada": "2026-12-07T17:03:55+00:00",
