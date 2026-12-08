@@ -8,9 +8,9 @@
       "formato": "reel",
       "titulo": "Puede cambiar la contraseña y el intruso seguir dentro: el ordenador falso que se registra en su correo",
       "gancho": "Puede cambiar la contraseña de su correo y, aun así, alguien seguir dentro.",
-      "resumen": "Entre noviembre de 2026 atacantes registraron 468 ordenadores falsos en las cuentas de Microsoft 365 (Entra ID) de 305 organizaciones, usando correos engañosos que pedían un código en una página real de Microsoft. Según Huntress, cambiar solo la contraseña no elimina ese acceso: el dispositivo falso hay que borrarlo a mano. La recomendación es revisar los dispositivos registrados, pedir verificación en dos pasos para registrar equipos y bloquear el método del código de dispositivo si la licencia lo permite.",
+      "resumen": "Durante noviembre de 2026, unos atacantes registraron 468 ordenadores falsos en las cuentas de Microsoft 365 (Entra ID) de 305 organizaciones, usando correos engañosos que pedían un código en una página real de Microsoft. Según Huntress, cambiar solo la contraseña no elimina ese acceso: el dispositivo falso hay que borrarlo a mano. La recomendación es revisar los dispositivos registrados, pedir verificación en dos pasos para registrar equipos y bloquear el método del código de dispositivo si la licencia lo permite.",
       "datos_clave": [
-        "Huntress publicó el informe el 3 de diciembre de 2026 (fecha de la cabecera de la página)",
+        "Huntress publicó el informe el 3 de diciembre de 2026",
         "468 dispositivos falsos registrados en 305 organizaciones, asociados a 326 identidades de usuario",
         "Actividad durante noviembre de 2026",
         "Señuelo: un supuesto acuerdo de confidencialidad (NDA) protegido con Adobe, que pedía introducir un código en microsoft.com",
