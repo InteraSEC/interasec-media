@@ -1,6 +1,77 @@
 {
-  "actualizado": "2026-12-08T12:05:00+00:00",
+  "actualizado": "2026-12-09T12:00:00+00:00",
   "items": [
+    {
+      "id": "2026-12-09-pm-1",
+      "creada": "2026-12-09T12:00:00+00:00",
+      "serie": "empresa",
+      "formato": "carrusel",
+      "titulo": "Su correo de empresa puede estar abierto. Y todavía no hay parche.",
+      "gancho": "Un correo preparado puede leer y enviar mensajes en su nombre. Y todavía no hay parche.",
+      "resumen": "Microsoft confirma que se explota activamente la vulnerabilidad CVE-2026-145693 en Exchange Server (correo en servidor propio, no Exchange Online). Un correo preparado puede ejecutar un script malicioso en la sesión de webmail (OWA) de quien lo abre, sin cuenta del atacante. No hay parche definitivo; Microsoft ha activado una mitigación de emergencia. Exchange 2016 y 2019 no recibirán corrección.",
+      "datos_clave": [
+        "CVE-2026-145693, CVSS 9.3 según The Hacker News",
+        "Microsoft confirma explotación activa (\"Exploitation has been detected\")",
+        "Afecta a Exchange Server Subscription Edition; Exchange 2016 y 2019 también vulnerables, sin parche previsto",
+        "Exchange Online (Microsoft 365 en la nube) no afectado",
+        "Sin parche definitivo a fecha 7-8 dic 2026; mitigación de emergencia aplicada automáticamente en SE desde la actualización de junio de 2026 (EEMS)",
+        "Publicado el 7 de diciembre de 2026 por The Hacker News, BleepingComputer y Help Net Security"
+      ],
+      "fuentes": [
+        {
+          "titulo": "The Hacker News - New Microsoft Exchange zero-day (CVE-2026-145693)",
+          "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+          "fecha": "2026-12-07"
+        },
+        {
+          "titulo": "BleepingComputer - Microsoft warns of Exchange Server zero-day exploited in attacks",
+          "url": "https://bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks",
+          "fecha": "2026-12-07"
+        },
+        {
+          "titulo": "Help Net Security - Exchange Server OWA zero-day exploited via crafted emails, no patch yet",
+          "url": "https://www.helpnetsecurity.com/2026/12/07/exchange-server-zero-day-cve-2026-145693-exploited/",
+          "fecha": "2026-12-07"
+        },
+        {
+          "titulo": "Microsoft MSRC - Aviso CVE-2026-145693 (fuente primaria; NO verificada directamente, revisar antes de publicar)",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693",
+          "fecha": "2026-12-07"
+        }
+      ],
+      "diapositivas": [
+        {
+          "titulo": "Portada",
+          "texto": "Su correo de empresa puede estar abierto. Y todavía no hay parche."
+        },
+        {
+          "titulo": "Qué ha pasado",
+          "texto": "Se explota activamente una vulnerabilidad crítica (CVE-2026-145693) en Exchange Server, el correo que algunas empresas tienen en servidor propio. Microsoft confirma ataques en curso."
+        },
+        {
+          "titulo": "Cómo funciona",
+          "texto": "Llega un correo preparado. Al abrirlo en el navegador (Outlook Web Access), puede ejecutarse un script malicioso en su sesión: leer sus mensajes o enviarlos en su nombre. No hace falta ninguna cuenta del atacante."
+        },
+        {
+          "titulo": "¿Le afecta?",
+          "texto": "Solo si su correo está en un servidor propio con Exchange Server. Microsoft 365 en la nube (Exchange Online) no está afectado. Exchange 2016 y 2019 no recibirán corrección."
+        },
+        {
+          "titulo": "Qué se ha hecho",
+          "texto": "Microsoft ha activado una mitigación de emergencia, no una corrección definitiva, y todavía no tiene fecha. En Exchange Server SE de la actualización de junio de 2026 o posterior se aplica sola."
+        },
+        {
+          "titulo": "Qué hacer hoy",
+          "texto": "Pida a su informático que confirme que la mitigación está activa en su servidor. Si no sabe dónde está su correo, pregúntelo antes de dar por hecho que no le afecta."
+        },
+        {
+          "titulo": "Cierre",
+          "texto": "¿Hablamos? Escríbanos por mensaje.\n\n#InteraSEC #Asturias"
+        }
+      ],
+      "caption": "Su correo de empresa puede estar abierto. Y todavía no hay parche.\n\nMicrosoft confirma que se explota activamente una vulnerabilidad crítica en Exchange Server (CVE-2026-145693). Un correo preparado puede ejecutar un script malicioso en el webmail de quien lo abre, y leer o enviar mensajes en su nombre. No hace falta ninguna cuenta del atacante.\n\n¿Le afecta? Solo si su correo está en un servidor propio con Exchange Server. Microsoft 365 en la nube (Exchange Online) no está afectado.\n\nYa hay una mitigación de emergencia, no una corrección definitiva, y de momento no tiene fecha. Pida a su informático que confirme hoy que está activa en su servidor.\n\n¿Hablamos? Escríbanos por mensaje.\n\n#InteraSEC #Asturias #ciberseguridad #pymes #Exchange #correoelectronico #seguridadinformatica",
+      "estado": "pendiente"
+    },
     {
       "id": "2026-12-08-pm-1",
       "creada": "2026-12-08T12:05:00+00:00",
