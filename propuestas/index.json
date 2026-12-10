@@ -1,6 +1,109 @@
 {
-  "actualizado": "2026-12-09T16:59:25+00:00",
+  "actualizado": "2026-12-10T16:58:49+00:00",
   "items": [
+    {
+      "id": "2026-12-10-pm-1",
+      "creada": "2026-12-10T16:58:49+00:00",
+      "serie": "suyos",
+      "formato": "reel",
+      "titulo": "La función de Navidad del cole: grabarla, sí; subirla a redes con otros niños, no",
+      "gancho": "Va a grabar la función de Navidad de su hijo. En el vídeo salen otros veinte niños.",
+      "resumen": "La AEPD incluye en su calendario de consejos navideños (consejo del 14 de diciembre) que se pueden grabar las funciones escolares para uso personal, pero no publicar imágenes de menores en redes sin el consentimiento de sus padres, madres o tutores. Tema muy oportuno: las funciones de Navidad de los colegios son la próxima semana.",
+      "datos_clave": [
+        "AEPD, calendario «24 consejos para proteger tu privacidad estas fiestas», publicado el 1/12/2026; consejo del 14 de diciembre: «Funciones de Navidad del cole».",
+        "Texto AEPD: «Puedes grabar para uso personal, pero no publiques imágenes de menores en redes sin consentimiento de sus padres, madres y tutores».",
+        "Infografía AEPD para centros educativos: las imágenes de fiestas de Navidad o fin de curso son «exclusivamente para su uso personal y doméstico» y «no para su acceso por un número indeterminado de personas».",
+        "AEPD (blog sobre sharenting): las imágenes publicadas pueden descargarse, manipularse y volver a subirse; «Lo que publicas escapa de tu control para siempre»."
+      ],
+      "fuentes": [
+        {
+          "titulo": "AEPD – 24 consejos de la AEPD para proteger tu privacidad estas fiestas",
+          "url": "https://www.aepd.es/prensa-y-comunicacion/blog/24-consejos-aepd-para-proteger-tu-privacidad-estas-fiestas",
+          "fecha": "2026-12-01"
+        },
+        {
+          "titulo": "AEPD – Infografía: criterios de tratamiento de datos personales en centros educativos",
+          "url": "https://www.aepd.es/infografias/criterios-tratamiento-datos-personales-centros-educativos.pdf",
+          "fecha": "2026-12-10"
+        },
+        {
+          "titulo": "AEPD – Los riesgos del sharenting en la vida de los menores",
+          "url": "https://www.aepd.es/prensa-y-comunicacion/blog/los-riesgos-del-sharenting-en-la-vida-de-los-menores",
+          "fecha": "2024-06-28"
+        }
+      ],
+      "guion": [
+        "Va a grabar la función de Navidad de su hijo. En el vídeo salen otros veinte niños.",
+        "Grabarlo para usted y su familia: sin problema.",
+        "Subirlo a redes ya es otra cosa.",
+        "La Agencia de Protección de Datos lo recuerda: no publique imágenes de menores sin permiso de sus padres.",
+        "Y eso incluye a los compañeros de clase de su hijo.",
+        "Lo que sube a internet se puede descargar, modificar y reenviar. Y ya no lo controla usted.",
+        "¿Quiere compartirlo? Por privado y solo con la familia.",
+        "Y si lo publica, que no se vea a ningún otro niño ni el nombre del colegio.",
+        "¿Hablamos? Escríbanos por mensaje."
+      ],
+      "caption": "Llegan las funciones de Navidad del cole 🎄🎤 y todos sacamos el móvil.\n\nGrabar para verlo en casa está bien. Pero, como recuerda la Agencia Española de Protección de Datos, no se deben publicar imágenes de menores en redes sin el consentimiento de sus padres, madres o tutores. Y en esos vídeos casi siempre salen otros niños.\n\n✅ Grabe para uso familiar.\n✅ Comparta por privado, solo con quien usted elija.\n✅ Si publica algo, que no aparezcan otros niños ni datos como el nombre del colegio.\n\nLo que se sube a internet escapa de su control para siempre.\n\n¿Hablamos? Escríbanos por mensaje.\n\nFuente: AEPD, consejos para estas fiestas (diciembre de 2026).\n\n#InteraSec #Asturias #ProtejaALosSuyos #Privacidad #Menores #Navidad #AEPD #Ciberseguridad",
+      "estado": "pendiente"
+    },
+    {
+      "id": "2026-12-10-pm-2",
+      "creada": "2026-12-10T16:58:49+00:00",
+      "serie": "resulta",
+      "formato": "carrusel",
+      "titulo": "Resulta que desinstalar una app no borra sus datos",
+      "gancho": "Ha borrado la app. Sus datos siguen allí.",
+      "resumen": "Consejo de la AEPD del 10 de diciembre en su calendario navideño: «Desinstalarla no significa borrar tus datos». Al quitar una app del móvil, la cuenta y lo que la empresa guardó siguen existiendo; hay que eliminar la cuenta o pedir la supresión de los datos (art. 17 del RGPD).",
+      "datos_clave": [
+        "AEPD, calendario «24 consejos para proteger tu privacidad estas fiestas» (1/12/2026), consejo del 10 de diciembre «Despídete de las apps que no usas».",
+        "Texto AEPD: «Revisa qué datos conserva la aplicación y solicita su supresión cuando corresponda. Desinstalarla no significa borrar tus datos».",
+        "Derecho de supresión: artículo 17 del Reglamento General de Protección de Datos (RGPD)."
+      ],
+      "fuentes": [
+        {
+          "titulo": "AEPD – 24 consejos de la AEPD para proteger tu privacidad estas fiestas",
+          "url": "https://www.aepd.es/prensa-y-comunicacion/blog/24-consejos-aepd-para-proteger-tu-privacidad-estas-fiestas",
+          "fecha": "2026-12-01"
+        },
+        {
+          "titulo": "Reglamento (UE) 2016/679 (RGPD), artículo 17: derecho de supresión",
+          "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+          "fecha": "2016-04-27"
+        }
+      ],
+      "diapositivas": [
+        {
+          "titulo": "Ha borrado la app. Sus datos siguen allí.",
+          "texto": "Resulta que desinstalar una aplicación no borra lo que sabe de usted."
+        },
+        {
+          "titulo": "¿Por qué?",
+          "texto": "Al desinstalar, solo quita el programa de su móvil. Su cuenta y los datos que guardó la empresa siguen en sus servidores: nombre, correo, teléfono, historial… a veces hasta la tarjeta."
+        },
+        {
+          "titulo": "Lo dice la AEPD",
+          "texto": "«Desinstalarla no significa borrar tus datos.» Es uno de sus consejos para estas fiestas, el del 10 de diciembre."
+        },
+        {
+          "titulo": "Antes de desinstalar",
+          "texto": "Entre en los ajustes de la app y busque «Eliminar cuenta» o «Borrar mis datos». Hágalo primero; después, desinstale."
+        },
+        {
+          "titulo": "Si no encuentra la opción",
+          "texto": "Puede pedir a la empresa que borre sus datos. Es su derecho de supresión (artículo 17 del RGPD). Busque el correo de privacidad en su política de privacidad."
+        },
+        {
+          "titulo": "Haga limpieza",
+          "texto": "Revise hoy las apps que no abre desde hace meses. Cada una es una cuenta más con sus datos, y una puerta más si esa empresa sufre una filtración."
+        },
+        {
+          "titulo": "¿Hablamos?",
+          "texto": "Si en su empresa también hay cuentas y programas que ya nadie usa, le ayudamos a ordenarlo. Escríbanos por mensaje."
+        }
+      ],
+      "caption": "Resulta que desinstalar una app no borra sus datos 📱🗑️\n\nAl quitarla del móvil, su cuenta y todo lo que guardó la empresa siguen existiendo. Lo recuerda la Agencia Española de Protección de Datos en sus consejos para estas fiestas: «Desinstalarla no significa borrar tus datos».\n\n✅ Antes de desinstalar, busque en la app «Eliminar cuenta».\n✅ Si no existe, pida a la empresa que borre sus datos: es su derecho de supresión (art. 17 del RGPD).\n✅ Aproveche para revisar las apps que ya no usa.\n\n¿Hablamos? Escríbanos por mensaje.\n\nFuente: AEPD, consejos para estas fiestas (diciembre de 2026).\n\n#InteraSec #Asturias #ResultaQue #Privacidad #RGPD #Apps #AEPD #Ciberseguridad",
+      "estado": "pendiente"
+    },
     {
       "id": "2026-12-09-pm-1",
       "creada": "2026-12-09T12:00:00+00:00",
