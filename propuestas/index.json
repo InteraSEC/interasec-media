@@ -1,6 +1,53 @@
 {
-  "actualizado": "2026-12-10T16:58:49+00:00",
+  "actualizado": "2026-12-11T17:06:28+00:00",
   "items": [
+    {
+      "id": "2026-12-11-pm-1",
+      "creada": "2026-12-11T17:06:28+00:00",
+      "serie": "enganan",
+      "formato": "reel",
+      "titulo": "«Desinstale la app del banco y no la toque en dos días»: el truco para que no vea el robo a tiempo",
+      "gancho": "El SMS llega en el mismo chat que los de su banco. Y es falso.",
+      "resumen": "La Guardia Civil de Lugo (operación Raferdon) investiga a cuatro personas por estafar 10.500 € a un vecino de la provincia de Lugo (Galicia). SMS falso en el hilo habitual del banco avisando de un «nuevo dispositivo vinculado», web falsa donde la víctima puso sus claves, llamada de un falso empleado que le pidió los códigos OTP y, al final, la orden de desinstalar la app del banco y reinstalarla dos días después para retrasar la detección. Ángulo nuevo frente a v6_llamada y b15: el truco de la desinstalación. NOTA DE VERIFICACIÓN: el comunicado de la Guardia Civil se difundió a medios (El Progreso, La Región, GaliciaPress lo citan con los mismos datos), pero no lo he localizado publicado en guardiacivil.es; revisar antes de publicar. Ojo: es Lugo (Galicia), no Lugo de Llanera.",
+      "datos_clave": [
+        "Perjuicio: 10.500 € a un vecino de la provincia de Lugo",
+        "Operación Raferdon, Policía Judicial de la Guardia Civil de Lugo: 13 personas identificadas en España, 4 investigadas en este caso (1 de la provincia de Lugo y 3 de Ponferrada)",
+        "SMS insertado en el hilo habitual del banco: «se ha vinculado un nuevo dispositivo»; enlace a web falsa de banca electrónica",
+        "Llamada posterior de falsos empleados que piden los códigos OTP para «cancelar» una operación fraudulenta",
+        "Antes de colgar, le piden desinstalar la app del banco y reinstalarla dos días después, para retrasar la detección",
+        "Guardia Civil: las entidades financieras no necesitan que sus clientes les comuniquen este tipo de datos por teléfono",
+        "Publicado el 10/12/2026"
+      ],
+      "fuentes": [
+        {
+          "titulo": "La Guardia Civil investiga a cuatro personas por una ciberestafa de 10.500 euros a un lucense (El Progreso, a partir del comunicado de la Guardia Civil de Lugo)",
+          "url": "https://www.elprogreso.es/lugo/guardia-civil-investiga-cuatro-personas-ciberestafa/202612101446342019811.html",
+          "fecha": "2026-12-10"
+        },
+        {
+          "titulo": "Investigan a cuatro por una ciberestafa de 10.500 € en Lugo (GaliciaPress)",
+          "url": "https://www.galiciapress.es/articulo/lugo/2026-12-10/6127489-investigan-cuatro-ciberestafa-10500-lugo",
+          "fecha": "2026-12-10"
+        },
+        {
+          "titulo": "Cuatro investigados en Lugo por hacerse pasar por empleados de banca y estafar 10.500 euros (La Región)",
+          "url": "https://www.laregion.es/galicia/cuatro-investigados-lugo-hacerse-pasar_1_20261210-4526924.html",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "guion": [
+        "El SMS llega en el mismo chat que los de su banco. Y es falso.",
+        "Dice que han vinculado un móvil nuevo a su cuenta.",
+        "Usted pulsa el enlace y pone sus claves para bloquearlo.",
+        "Luego le llama un «empleado del banco»: hay que cancelar una operación.",
+        "Le pide los códigos que le llegan por SMS. Con ellos, le vacían la cuenta.",
+        "Y antes de colgar: «Desinstale la app del banco y no la instale hasta dentro de dos días».",
+        "Es para que usted no vea nada a tiempo. A un vecino de Lugo le costó 10.500 €.",
+        "Su banco nunca le pide claves ni códigos. Cuelgue y llame usted al número de su tarjeta."
+      ],
+      "caption": "«Desinstale la app del banco y no la vuelva a instalar hasta dentro de dos días.» Si alguien le dice esto, le están robando 🚨\n\nLa Guardia Civil de Lugo investiga a cuatro personas por estafar 10.500 € a un vecino de esa provincia. Así lo hicieron:\n\n1️⃣ Un SMS que aparece en el mismo hilo que los mensajes reales de su banco: «Se ha vinculado un nuevo dispositivo a su cuenta».\n2️⃣ Un enlace a una web falsa, donde la víctima puso sus claves.\n3️⃣ Una llamada de un supuesto empleado del banco que pide los códigos que llegan por SMS «para cancelar la operación».\n4️⃣ Y el remate: desinstalar la app del banco durante dos días, para que no viera los movimientos a tiempo.\n\n✅ Que un SMS salga junto a los de su banco no prueba que sea de su banco.\n✅ Nunca dé claves ni códigos por teléfono, ni aunque se lo pidan para «protegerle».\n✅ Si le llaman, cuelgue y llame usted al número que aparece en su tarjeta.\n✅ Si ya ha dado datos, llame a su banco de inmediato y denuncie. Puede pedir ayuda gratuita en el 017 de INCIBE.\n\nCompártalo con quien pueda caer. ¿Hablamos? Escríbanos por mensaje.\n\nFuente: Guardia Civil de Lugo, operación Raferdon (10/12/2026).\n\n#estafas #ciberseguridad #smishing #banca #Asturias #InteraSec",
+      "estado": "pendiente"
+    },
     {
       "id": "2026-12-10-pm-1",
       "creada": "2026-12-10T16:58:49+00:00",
