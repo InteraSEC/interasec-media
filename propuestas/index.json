@@ -1,6 +1,99 @@
 {
-  "actualizado": "2026-12-11T17:06:28+00:00",
+  "actualizado": "2026-12-12T17:05:50+00:00",
   "items": [
+    {
+      "id": "2026-12-12-pm-1",
+      "creada": "2026-12-12T17:05:50+00:00",
+      "serie": "resulta",
+      "formato": "carrusel",
+      "titulo": "Resulta que, por norma general, en la universidad cada estudiante solo puede ver su propia nota",
+      "gancho": "Las notas de toda la clase, colgadas con nombre y apellidos. Por norma general, ya no.",
+      "resumen": "La AEPD, junto con las autoridades catalana (APDCAT), vasca (AVPD) y andaluza (CTPDA), ha publicado el 11/12/2026 criterios comunes sobre la publicación de calificaciones universitarias tras el nuevo Estatuto del Estudiantado (art. 25.5 del Real Decreto 855/2026). Regla general: cada estudiante conoce solo su propia nota. No es una prohibición absoluta: se admiten notas identificadas cuando es necesario y proporcionado (matrículas de honor, becas, premios, plazas limitadas, revisión…). Encaja en 'Resulta que…' y sirve también a familias con hijos universitarios. Ángulo pyme opcional: el mismo principio de minimización vale para cualquier lista con datos personales. Ojo: la nota de prensa no habla expresamente de tablones ni de DNI; no afirmarlo sin revisar el PDF de criterios.",
+      "datos_clave": [
+        "Nota de prensa de la AEPD del 11/12/2026, con APDCAT, AVPD y CTPDA",
+        "Afecta a casi 1,9 millones de estudiantes universitarios",
+        "Base: artículo 25.5 del Real Decreto 855/2026 (Estatuto del Estudiantado Universitario)",
+        "Regla general: cada estudiante puede conocer únicamente su propia calificación",
+        "Se permite publicar resultados agregados y anonimizados",
+        "Excepciones justificadas: matrículas de honor, becas de excelencia, premios, plazas limitadas, procedimientos competitivos, evaluación continua, trabajos en grupo y evaluación entre compañeros",
+        "Cada difusión necesita base legal y respetar necesidad, proporcionalidad y minimización; no se admite la publicación indiscriminada"
+      ],
+      "fuentes": [
+        {
+          "titulo": "AEPD: Las Autoridades de Protección de Datos acuerdan criterios comunes sobre la publicación de calificaciones universitarias",
+          "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/las-autoridades-de-proteccion-de-datos-acuerdan-criterios",
+          "fecha": "2026-12-11"
+        }
+      ],
+      "diapositivas": [
+        {
+          "titulo": "Las notas de toda la clase, con nombre y apellidos",
+          "texto": "Por norma general, en la universidad eso ya no se hace así."
+        },
+        {
+          "titulo": "Lo que ha pasado",
+          "texto": "El 11 de diciembre, la Agencia Española de Protección de Datos y las autoridades de Cataluña, País Vasco y Andalucía publicaron criterios comunes sobre cómo publicar las notas universitarias."
+        },
+        {
+          "titulo": "La regla general",
+          "texto": "Con el nuevo Estatuto del Estudiantado (Real Decreto 855/2026), cada estudiante solo debe poder conocer su propia calificación. Afecta a casi 1,9 millones de estudiantes."
+        },
+        {
+          "titulo": "No es una prohibición total",
+          "texto": "Puede haber notas con nombre cuando hace falta: matrículas de honor, becas, premios, plazas limitadas o trabajos en grupo. Siempre con una base legal y mostrando solo lo necesario, a quien lo necesita."
+        },
+        {
+          "titulo": "Lo que sí se puede publicar",
+          "texto": "Resultados de conjunto y anónimos: cuántos aprobaron, la media del grupo… Sin que se sepa quién es quién."
+        },
+        {
+          "titulo": "Y en su empresa, lo mismo",
+          "texto": "Listas de turnos, de pagos o de clientes: compártalas solo con quien las necesita y solo con los datos imprescindibles. Se llama minimización y lo exige el RGPD."
+        },
+        {
+          "titulo": "¿Hablamos?",
+          "texto": "Si quiere revisar qué datos personales se ven de más en su negocio, escríbanos por mensaje."
+        }
+      ],
+      "caption": "Resulta que, por norma general, en la universidad cada estudiante solo puede ver su propia nota. 🎓\n\nEl 11 de diciembre, la Agencia Española de Protección de Datos y las autoridades catalana, vasca y andaluza acordaron criterios comunes tras el nuevo Estatuto del Estudiantado Universitario (Real Decreto 855/2026). Afecta a casi 1,9 millones de estudiantes.\n\n✅ Regla general: cada uno conoce su nota.\n✅ Se pueden publicar resultados anónimos y de conjunto.\n⚠️ Hay excepciones justificadas: matrículas de honor, becas, premios, plazas limitadas…\n\nY la idea vale también para su empresa: comparta solo los datos necesarios, solo con quien los necesita.\n\n¿Hablamos? Escríbanos por mensaje.\n\nFuente: AEPD, nota de prensa del 11/12/2026.\n\n#InteraSec #Asturias #ResultaQue #ProtecciónDeDatos #RGPD #Universidad #Privacidad",
+      "estado": "pendiente"
+    },
+    {
+      "id": "2026-12-12-pm-2",
+      "creada": "2026-12-12T17:05:50+00:00",
+      "serie": "resulta",
+      "formato": "reel",
+      "titulo": "Resulta que este mes Microsoft ha corregido 1.329 fallos de seguridad de una vez",
+      "gancho": "1.329 agujeros de seguridad. Arreglados en un solo mes.",
+      "resumen": "INCIBE-CERT (aviso INCIBE-2026-992, 09/12/2026, importancia crítica) recoge el boletín de diciembre de Microsoft: 1.329 vulnerabilidades (30 críticas, 854 altas, 427 medias, 18 bajas), tres de ellas ya explotadas (Exchange, ASP.NET/.NET Framework y Azure API Management). Afecta a Windows, Office, SharePoint, Defender, Escritorio remoto, etc. Ángulo 'Resulta que…' para público general y pymes: la cifra sorprende y el consejo es simple (actualizar y reiniciar). Diferente de b47_actualizar (hábito de posponer) por el dato del mes. Ojo: BleepingComputer da otra cifra en su titular (1.541); usar la de INCIBE-CERT y no mezclar.",
+      "datos_clave": [
+        "Aviso INCIBE-2026-992 de INCIBE-CERT, publicado el 09/12/2026, importancia 5 - Crítica",
+        "1.329 vulnerabilidades: 30 críticas, 854 altas, 427 medias y 18 bajas (CVSS)",
+        "3 con explotación activa: CVE-2026-145693 (Exchange Server), CVE-2026-142748 (.NET Framework/ASP.NET) y CVE-2026-139934 (Azure API Management)",
+        "Productos: Windows, Office, Visio, SharePoint, Defender, cliente de Escritorio remoto, Intune, Copilot, entre otros",
+        "Solución: aplicar las actualizaciones según la Security Update Guide de Microsoft y verificar la versión"
+      ],
+      "fuentes": [
+        {
+          "titulo": "INCIBE-CERT: Múltiples vulnerabilidades en productos de Microsoft (INCIBE-2026-992)",
+          "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-microsoft-0",
+          "fecha": "2026-12-09"
+        }
+      ],
+      "guion": [
+        "1.329 agujeros de seguridad. Arreglados en un solo mes.",
+        "Es el paquete de diciembre de Microsoft, según INCIBE.",
+        "Treinta de esos fallos son críticos.",
+        "Y tres ya los estaban aprovechando los delincuentes.",
+        "Afecta a Windows, Office y otros programas que usa a diario.",
+        "El arreglo ya está en su ordenador, esperando.",
+        "Solo falta que guarde su trabajo y reinicie.",
+        "En la empresa, compruebe que todos los equipos se han actualizado.",
+        "¿Hablamos? Escríbanos por mensaje."
+      ],
+      "caption": "Resulta que este mes Microsoft ha corregido 1.329 fallos de seguridad de una vez. 😮\n\nLo recoge INCIBE-CERT en su aviso del 9 de diciembre:\n🔴 30 fallos críticos\n🟠 854 altos\n⚠️ 3 que ya se estaban aprovechando\n\nAfecta a Windows, Office y otros productos de Microsoft que usamos cada día.\n\nQué hacer:\n✅ Guarde su trabajo y reinicie cuando el ordenador se lo pida.\n✅ Compruebe en Windows Update que no queda nada pendiente.\n✅ En la empresa: revise que TODOS los equipos y servidores están al día, no solo el suyo.\n\n¿Hablamos? Escríbanos por mensaje.\n\nFuente: INCIBE-CERT, aviso INCIBE-2026-992 (09/12/2026).\n\n#InteraSec #Asturias #ResultaQue #Ciberseguridad #Windows #Actualizaciones #Pymes",
+      "estado": "pendiente"
+    },
     {
       "id": "2026-12-11-pm-1",
       "creada": "2026-12-11T17:06:28+00:00",
