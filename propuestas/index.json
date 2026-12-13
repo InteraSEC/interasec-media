@@ -1,6 +1,52 @@
 {
-  "actualizado": "2026-12-12T17:05:50+00:00",
+  "actualizado": "2026-12-13T17:00:34Z",
   "items": [
+    {
+      "id": "2026-12-13-pm-1",
+      "creada": "2026-12-13T17:00:34Z",
+      "serie": "empresa",
+      "formato": "reel",
+      "titulo": "Servidores Windows con IIS: Microsoft confirma ataques activos. Actualice y reinicie hoy",
+      "gancho": "Microsoft lo confirma: ya están atacando servidores Windows. Y no necesitan contraseña.",
+      "resumen": "Microsoft avisa de que se están explotando dos fallos en IIS y ASP.NET (.NET Framework), el motor web de los servidores Windows. Afectan a Exchange y SharePoint instalados en la propia empresa y a programas de gestión con web interna. La solución es instalar las actualizaciones de diciembre (incluida la urgente del 10 de diciembre), reiniciar el servidor completo y, si estaba expuesto a internet sin parche, revisar si ya entraron.",
+      "datos_clave": [
+        "CVE-2026-142748 («NemesIIS»): ejecución remota de código sin autenticación ni interacción del usuario en ASP.NET sobre .NET Framework 3.5 y 4.x; parche de .NET Framework del 8/12/2026",
+        "CVE-2026-105519: fallo en IIS de Windows y Windows Server compatibles; actualización urgente fuera de ciclo del 10/12/2026",
+        "Microsoft afirma estar rastreando explotación activa de ambos fallos (blog del 11/12/2026, actualizado el 12/12/2026)",
+        "Exchange Server, SharePoint Server y aplicaciones de terceros con ASP.NET sobre IIS pueden estar expuestos, también con configuración predeterminada",
+        "Microsoft: reiniciar solo IIS o el grupo de aplicaciones no basta; hay que reiniciar el servidor completo",
+        "Parchear no elimina un acceso ya obtenido: si hay sospecha, buscar webshells y cambiar las machine keys de ASP.NET"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Microsoft Security Blog: Critical ASP.NET and IIS vulnerabilities: exploitation, mitigation and Microsoft Defender guidance",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+          "fecha": "2026-12-11"
+        },
+        {
+          "titulo": "MSRC Security Update Guide: CVE-2026-105519 (IIS Remote Code Execution)",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519",
+          "fecha": "2026-12-10"
+        },
+        {
+          "titulo": "The Hacker News: Microsoft Releases Emergency Patch for IIS flaw (medio)",
+          "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+          "fecha": "2026-12-11"
+        }
+      ],
+      "guion": [
+        "Microsoft lo confirma: ya están atacando servidores Windows. Y no necesitan contraseña.",
+        "Son dos fallos en IIS y ASP.NET, el motor web que llevan dentro muchos servidores Windows.",
+        "Le afecta si en su oficina tiene Exchange o SharePoint instalados, o un programa de gestión que se abre desde el navegador.",
+        "Los atacantes rastrean internet buscando servidores sin actualizar.",
+        "Primero: instale las actualizaciones de diciembre, también la urgente del día 10.",
+        "Segundo: reinicie el servidor entero. Reiniciar solo el servicio web no basta.",
+        "Tercero: si estaba abierto a internet sin parche, compruebe que nadie ha entrado. Actualizar no echa al intruso.",
+        "¿No sabe si su servidor está afectado? Escríbanos y lo revisamos."
+      ],
+      "caption": "Microsoft ha confirmado que se están aprovechando dos fallos graves en IIS y ASP.NET, la parte web de los servidores Windows. Uno de ellos permite ejecutar órdenes en el servidor sin usuario ni contraseña.\n\n¿Le afecta? Si en su empresa hay un servidor con Exchange o SharePoint instalados en la oficina, o un programa de gestión que se usa desde el navegador, es probable.\n\nQué hacer hoy:\n✅ Instalar las actualizaciones de seguridad de diciembre, incluida la urgente del 10 de diciembre.\n✅ Reiniciar el servidor completo (reiniciar solo el servicio web no es suficiente, según Microsoft).\n✅ Si el servidor era accesible desde internet y estaba sin actualizar, revisar si ha habido accesos: actualizar no expulsa a quien ya entró.\n✅ Si usa Microsoft 365 en la nube, este aviso no va con usted: lo gestiona Microsoft.\n\nFuente: Microsoft Security Blog, 11 de diciembre de 2026.\n\n¿Hablamos? Escríbanos por mensaje.\n\n#InteraSec #Asturias #Ciberseguridad #Pymes #Windows #Actualizaciones #Microsoft",
+      "estado": "pendiente"
+    },
     {
       "id": "2026-12-12-pm-1",
       "creada": "2026-12-12T17:05:50+00:00",
