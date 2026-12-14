@@ -1,6 +1,121 @@
 {
-  "actualizado": "2026-12-13T17:00:34Z",
+  "actualizado": "2026-12-14T17:02:15Z",
   "items": [
+    {
+      "id": "2026-12-14-pm-1",
+      "creada": "2026-12-14T17:02:15Z",
+      "serie": "enganan",
+      "formato": "reel",
+      "titulo": "Vendía por primera vez en Wallapop y le vaciaron la cuenta: el falso chat de «soporte técnico»",
+      "gancho": "Vendió algo en Wallapop. Y le vaciaron la cuenta.",
+      "resumen": "Caso real atendido por la Línea de Ayuda en Ciberseguridad (017) de INCIBE, publicado el 9 de diciembre: una falsa compradora dice que ya ha pagado pero que hay un problema con el correo, lleva a la vendedora a webs que imitan Wallapop con un falso chat de asistencia y, con la excusa de «validar la cuenta por ser su primera venta», le pide tarjeta, CVV, caducidad y saldo disponible. Le vaciaron todo el saldo. Variante distinta del enlace de «cobro» que ya está en el banco: aquí el anzuelo es el falso soporte técnico.",
+      "datos_clave": [
+        "Caso real publicado por INCIBE (línea 017) el 09/12/2026",
+        "Era la primera vez que la víctima vendía en Wallapop",
+        "Excusa: «problema con el correo» y «validar la cuenta bancaria por ser la primera venta»",
+        "Webs falsas que imitan Wallapop con un falso chat de asistencia técnica",
+        "Datos pedidos: número de tarjeta, CVV, caducidad e importe disponible",
+        "Resultado: operaciones no autorizadas que vaciaron todo el saldo",
+        "INCIBE: denunciar, avisar al banco y bloquear la tarjeta, reclamar al banco (y al Banco de España si no responde), cambiar contraseñas, activar 2FA, reportar el perfil a Wallapop y las URL a INCIBE-CERT",
+        "Difundido por EFE y otros medios el 11/12/2026"
+      ],
+      "fuentes": [
+        {
+          "titulo": "INCIBE – Casos reales: Una falsa compradora de Wallapop vacía la cuenta de una vendedora",
+          "url": "https://www.incibe.es/linea-de-ayuda-en-ciberseguridad/casos-reales/una-falsa-compradora-de-wallapop-vacia-la-cuenta-de-una-vendedora",
+          "fecha": "2026-12-09"
+        },
+        {
+          "titulo": "Infobae (EFE) – Incibe alerta de estafas en plataformas de segunda mano con falsos chat de soporte técnico",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/11/incibe-alerta-de-estafas-en-plataformas-de-segunda-mano-con-falsos-chat-de-soporte-tecnico/",
+          "fecha": "2026-12-11"
+        }
+      ],
+      "guion": [
+        "Vendió algo en Wallapop. Y le vaciaron la cuenta.",
+        "Es un caso real que ha atendido la línea 017 de INCIBE.",
+        "Una «compradora» le escribe: ya ha pagado, pero hay un problema con el correo.",
+        "Le manda a una web idéntica a Wallapop, con un chat de «soporte técnico».",
+        "Como es su primera venta, le piden «validar» su cuenta bancaria.",
+        "Número de tarjeta, CVV, caducidad… y cuánto dinero tiene.",
+        "Para cobrar una venta nunca hace falta dar el CVV ni su saldo.",
+        "¿Ya lo ha dado? Llame a su banco, bloquee la tarjeta y denuncie.",
+        "¿Hablamos? Escríbanos por mensaje."
+      ],
+      "caption": "Vendió algo en Wallapop. Y le vaciaron la cuenta. 💸\n\nEs un caso real que ha atendido la Línea de Ayuda en Ciberseguridad de INCIBE (017):\n\n1️⃣ Una supuesta compradora escribe: «Ya lo he pagado, pero hay un problema con el correo».\n2️⃣ Le lleva a una web que imita a Wallapop, con un chat de «soporte técnico».\n3️⃣ «Como es su primera venta, tiene que validar su cuenta bancaria.»\n4️⃣ Le piden número de tarjeta, CVV, caducidad… y el saldo disponible.\n\nCon eso, vaciaron la cuenta de la vendedora.\n\n✅ Para cobrar una venta nunca hace falta dar el CVV ni decir cuánto dinero tiene.\n✅ Hable y cobre siempre dentro de la aplicación, no en enlaces que le envíen.\n✅ Si ya ha dado los datos: llame a su banco, bloquee la tarjeta, guarde capturas y denuncie.\n✅ ¿Dudas? Llame al 017, la línea gratuita de INCIBE.\n\n¿Hablamos? Escríbanos por mensaje.\n\nFuente: INCIBE, casos reales de la línea 017 (9/12/2026).\n\n#InteraSec #Asturias #Wallapop #SegundaMano #Estafas #Ciberseguridad #INCIBE #017",
+      "estado": "pendiente"
+    },
+    {
+      "id": "2026-12-14-pm-2",
+      "creada": "2026-12-14T17:02:15Z",
+      "serie": "suyos",
+      "formato": "carrusel",
+      "titulo": "Juguetes conectados en Reyes: 5 cosas que revisar antes de envolverlos",
+      "gancho": "Este peluche tiene micrófono, wifi y una app. Revíselo antes de Reyes.",
+      "resumen": "De cara a Reyes, la AEPD incluye en sus 24 consejos navideños (1/12/2026) revisar qué datos recogen los juguetes conectados, si tienen cámara o micrófono y qué opciones de privacidad ofrecen. INCIBE analizó 26 juguetes conectados de los más vendidos online y encontró configuraciones por defecto inseguras, actualizaciones débiles y apps vulnerables que podían permitir controlarlos a distancia. Carrusel práctico para familias: antes de comprar, al sacarlo de la caja, en el día a día y cuando ya no se use.",
+      "datos_clave": [
+        "AEPD, consejo del 5 de diciembre de su calendario «24 consejos para proteger tu privacidad estas fiestas» (publicado el 01/12/2026): revisar datos que recogen, cámara/micrófono y opciones de privacidad",
+        "INCIBE (nota de prensa 13/12/2024): 26 juguetes inteligentes analizados, elegidos entre los más vendidos en plataformas online",
+        "Hallazgos INCIBE: configuraciones por defecto inseguras, implementación débil de actualizaciones y apps móviles vulnerables que podían permitir el control remoto",
+        "INCIBE mostró cómo un coche teledirigido podía secuestrarse y usarse como puente hacia otros dispositivos de la red de casa",
+        "INCIBE (consejos regalos tecnológicos): contraseña modificable y no compartida por defecto, cifrado, ajustes de privacidad, compromiso de actualizaciones",
+        "AEPD (consejos 10 y 11): desinstalar una app no borra sus datos; restaurar de fábrica antes de regalar o donar un dispositivo",
+        "Las cifras del estudio son de 2024: indicarlo así en la pieza"
+      ],
+      "fuentes": [
+        {
+          "titulo": "AEPD – 24 consejos de la AEPD para proteger tu privacidad estas fiestas",
+          "url": "https://www.aepd.es/prensa-y-comunicacion/blog/24-consejos-aepd-para-proteger-tu-privacidad-estas-fiestas",
+          "fecha": "2026-12-01"
+        },
+        {
+          "titulo": "INCIBE – INCIBE presenta un informe pionero sobre la seguridad de los juguetes",
+          "url": "https://www.incibe.es/incibe/sala-de-prensa/incibe-presenta-un-informe-pionero-sobre-la-seguridad-de-los-juguetes",
+          "fecha": "2024-12-13"
+        },
+        {
+          "titulo": "INCIBE – Ya vienen los Reyes Magos, ¿has pedido algún regalo tecnológico?",
+          "url": "https://www.incibe.es/ciudadania/blog/ya-vienen-los-reyes-magos-has-pedido-algun-regalo-tecnologico",
+          "fecha": "2018-01-03"
+        }
+      ],
+      "diapositivas": [
+        {
+          "titulo": "Este peluche tiene micrófono, wifi y una app.",
+          "texto": "Revíselo antes de Reyes. 5 cosas, cinco minutos."
+        },
+        {
+          "titulo": "No es exagerado",
+          "texto": "INCIBE analizó 26 juguetes conectados de los más vendidos en internet (2024). Encontró ajustes de fábrica inseguros, actualizaciones flojas y apps con fallos que podían permitir controlarlos a distancia."
+        },
+        {
+          "titulo": "1. Antes de comprar",
+          "texto": "Mire si tiene cámara o micrófono, qué datos recoge y qué opciones de privacidad ofrece. Es el consejo de la AEPD para estas fiestas."
+        },
+        {
+          "titulo": "2. Al sacarlo de la caja",
+          "texto": "Si trae una contraseña de fábrica, cámbiela. En la app, dé solo los datos imprescindibles."
+        },
+        {
+          "titulo": "3. Actualícelo",
+          "texto": "Active las actualizaciones del juguete y de su app. Si el fabricante no ofrece ninguna, piénseselo dos veces."
+        },
+        {
+          "titulo": "4. En el día a día",
+          "texto": "Apáguelo cuando no se use y revise de vez en cuando qué guarda la app y quién puede conectarse."
+        },
+        {
+          "titulo": "5. Cuando ya no se use",
+          "texto": "Antes de regalarlo o tirarlo, restáurelo de fábrica y borre la cuenta. Desinstalar la app no borra los datos."
+        },
+        {
+          "titulo": "Que el regalo sea solo para ellos",
+          "texto": "¿Tiene dudas con algún regalo conectado? ¿Hablamos? Escríbanos por mensaje."
+        }
+      ],
+      "caption": "Este peluche tiene micrófono, wifi y una app. 🧸📶\nAntes de dejarlo para Reyes, revise esto:\n\n1️⃣ Antes de comprar: ¿tiene cámara o micrófono? ¿Qué datos recoge? ¿Qué opciones de privacidad ofrece? (consejo de la AEPD para estas fiestas)\n2️⃣ Al sacarlo de la caja: si trae contraseña de fábrica, cámbiela. En la app, solo los datos imprescindibles.\n3️⃣ Actualícelo: el juguete y su app. Si el fabricante no da actualizaciones, piénseselo dos veces.\n4️⃣ En el día a día: apáguelo cuando no se use y revise qué guarda la app.\n5️⃣ Cuando ya no se use: restáurelo de fábrica y borre la cuenta. Desinstalar la app no borra los datos.\n\n¿Por qué? INCIBE analizó 26 juguetes conectados de los más vendidos online y encontró ajustes de fábrica inseguros, actualizaciones flojas y apps con fallos que podían permitir controlarlos a distancia.\n\n¿Hablamos? Escríbanos por mensaje.\n\nFuentes: AEPD, «24 consejos para proteger tu privacidad estas fiestas» (1/12/2026); INCIBE, estudio sobre juguetes conectados (13/12/2024).\n\n#InteraSec #Asturias #Reyes #JuguetesConectados #Familia #Privacidad #Ciberseguridad",
+      "estado": "pendiente"
+    },
     {
       "id": "2026-12-13-pm-1",
       "creada": "2026-12-13T17:00:34Z",
