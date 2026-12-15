@@ -1,6 +1,155 @@
 {
-  "actualizado": "2026-12-14T17:02:15Z",
+  "actualizado": "2026-12-15T18:10:00Z",
   "items": [
+    {
+      "id": "2026-12-15-pm-1",
+      "creada": "2026-12-15T18:10:00Z",
+      "serie": "resulta",
+      "formato": "reel",
+      "titulo": "Resulta que la policía avisó a más de 1.650 víctimas de Akira antes de que les cifraran los archivos",
+      "gancho": "La policía llamó a 1.650 empresas para avisarles: les iban a atacar.",
+      "resumen": "Europol y Eurojust coordinaron el 9 de diciembre una operación en 12 países contra el ransomware Akira: más de 300 servidores y dominios incautados o interrumpidos, más de 3 millones de euros intervenidos y un detenido en Rumanía. Lo curioso: durante la investigación se avisó a más de 1.650 víctimas, y según el Departamento de Justicia de EE. UU. decenas de ellas evitaron el cifrado por completo. Akira entraba con contraseñas robadas o aprovechando fallos sin parchear.",
+      "datos_clave": [
+        "Jornada de acción: 9/12/2026; notas de Eurojust y DOJ del 14/12/2026",
+        "12 países: Finlandia, Francia, Alemania, Italia, Japón, Países Bajos, Polonia, Rumanía, Suecia, Suiza, Reino Unido y EE. UU.",
+        "Más de 300 servidores y dominios incautados o interrumpidos; más de 750 servidores copiados (Eurojust)",
+        "Más de 3 millones de euros intervenidos en criptomonedas y dinero (Eurojust)",
+        "Más de 12.000 víctimas en el mundo y pérdidas de más de 355 millones de euros (Eurojust)",
+        "Más de 1.650 víctimas notificadas (Eurojust y DOJ)",
+        "Entrada: credenciales robadas o vulnerabilidades de la red (Eurojust)",
+        "Un detenido en Rumanía"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Eurojust – Targeted action against Akira: a global ransomware threat",
+          "url": "https://www.eurojust.europa.eu/news/targeted-action-against-akira-global-ransomware-threat",
+          "fecha": "2026-12-14"
+        },
+        {
+          "titulo": "U.S. Department of Justice – U.S. and foreign partners disrupt one of the world's largest ransomware networks",
+          "url": "https://www.justice.gov/opa/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks",
+          "fecha": "2026-12-14"
+        },
+        {
+          "titulo": "Europol – Ransomware group 'Akira' targeted in global operation",
+          "url": "https://www.europol.europa.eu/media-press/newsroom/news/ransomware-group-akira-targeted-in-global-operation",
+          "fecha": "2026-12-09"
+        }
+      ],
+      "guion": [
+        "La policía avisó a 1.650 víctimas: les iban a atacar.",
+        "Resulta que es lo que ha pasado con Akira, uno de los grupos de secuestro de datos más activos.",
+        "Doce países lo han golpeado a la vez: más de 300 servidores caídos y un detenido.",
+        "Akira suma más de 12.000 víctimas, grandes y pequeñas.",
+        "Al vigilar sus servidores, los investigadores vieron a quién tenían dentro.",
+        "Y avisaron a esas víctimas. Algunas se libraron del cifrado por completo.",
+        "¿Cómo entraban? Con contraseñas robadas o fallos sin actualizar.",
+        "Verificación en dos pasos y actualizaciones al día cierran esas dos puertas. ¿Hablamos?"
+      ],
+      "caption": "La policía avisó a más de 1.650 víctimas de que tenían a un atacante dentro. 🚨\n\nResulta que el 9 de diciembre, Europol y Eurojust coordinaron una operación en 12 países contra Akira, uno de los grupos de ransomware (secuestro de datos) más activos: más de 300 servidores y dominios incautados o interrumpidos, más de 3 millones de euros intervenidos y un detenido en Rumanía.\n\nDurante la investigación se avisó a más de 1.650 víctimas. Según el Departamento de Justicia de EE. UU., decenas de ellas evitaron que les cifraran los archivos.\n\n¿Cómo entraba Akira? Según Eurojust, con contraseñas robadas o aprovechando fallos de la red sin corregir. Por eso conviene:\n✅ Verificación en dos pasos en correo, VPN y accesos remotos.\n✅ Equipos, firewall y servidores actualizados.\n✅ Copias de seguridad separadas y probadas.\n\nNo siempre llegará un aviso a tiempo. ¿Hablamos? Escríbanos por mensaje.\n\nFuentes: Eurojust y Departamento de Justicia de EE. UU. (14/12/2026).\n\n#InteraSec #Asturias #Ciberseguridad #Ransomware #Pymes #ResultaQue",
+      "estado": "pendiente"
+    },
+    {
+      "id": "2026-12-15-pm-2",
+      "creada": "2026-12-15T18:10:00Z",
+      "serie": "empresa",
+      "formato": "carrusel",
+      "titulo": "Correos falsos que pasaban todos los controles: lo que ha corregido Microsoft (ADV260002) y lo que debe revisar su empresa",
+      "gancho": "Este correo pasó todos los controles. Y era falso.",
+      "resumen": "Microsoft publicó el 10 de diciembre el aviso ADV260002: atacantes con sus propias cuentas de Microsoft 365 abusaban de los conectores de entrada de Exchange Online para enviar correos que aparentaban venir de dominios ajenos y que, en algunos casos, superaban SPF y DMARC. Guardio lo detectó (más de 100 marcas suplantadas desde octubre) y Microsoft desplegó la corrección el 6 de diciembre; no requiere acción del cliente. La lección para pymes: el «correo verificado» no garantiza nada y su propio dominio debe tener SPF, DKIM y DMARC bien configurados. Ángulo distinto de b31_dmarc: aquí el problema es que los filtros daban por bueno lo falso.",
+      "datos_clave": [
+        "Aviso Microsoft ADV260002, publicado el 10/12/2026",
+        "Afecta a cualquier organización cuyo dominio pudiera ser suplantado, use o no Microsoft 365",
+        "Microsoft: no hubo acceso a los entornos de las organizaciones suplantadas",
+        "Guardio: 101 marcas suplantadas desde octubre de 2026 (GitHub, Cisco, Accenture, Hilton, American Airlines, UBS) – cifra del investigador, no confirmada por Microsoft",
+        "Guardio avisó el 9/11/2026; corrección desplegada el 6/12/2026; no se requiere acción del cliente",
+        "Recomendado: no desactivar Enhanced Filtering for Connectors, firmar con DKIM, DMARC en cuarentena/rechazo y revisar informes rua"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Microsoft Security Response Center – ADV260002",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/ADV260002",
+          "fecha": "2026-12-10"
+        },
+        {
+          "titulo": "SMTPedia – Microsoft ADV260002: Exchange Online inbound connector spoofing, SPF and DMARC",
+          "url": "https://smtpedia.com/microsoft-adv260002-exchange-online-inbound-connector-spoofing-spf-dmarc/",
+          "fecha": "2026-12-10"
+        },
+        {
+          "titulo": "The Hacker News – Microsoft 365 flaw let attackers spoof emails",
+          "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+          "fecha": "2026-12-14"
+        }
+      ],
+      "diapositivas": [
+        {
+          "titulo": "Este correo pasó todos los controles. Y era falso.",
+          "texto": "Lo que ha corregido Microsoft esta semana y lo que su empresa debería revisar."
+        },
+        {
+          "titulo": "Qué ha pasado",
+          "texto": "Unos atacantes usaban cuentas propias de Microsoft 365 para enviar correos haciéndose pasar por otras empresas. Algunos superaban los controles que deberían detectarlos (SPF y DMARC)."
+        },
+        {
+          "titulo": "A quién suplantaban",
+          "texto": "Según los investigadores de Guardio, a más de 100 marcas desde octubre: GitHub, Cisco, Hilton, American Airlines… Microsoft lo ha identificado como aviso ADV260002."
+        },
+        {
+          "titulo": "¿Ya está arreglado?",
+          "texto": "Sí. Microsoft lo corrigió el 6 de diciembre y no hace falta que usted haga nada para recibir la corrección. Tampoco entraron en las empresas suplantadas."
+        },
+        {
+          "titulo": "La lección",
+          "texto": "Que un correo «pase los filtros» no significa que sea auténtico. Si le piden cambiar un número de cuenta, pagar o dar claves, confirme siempre por teléfono, con el número de siempre."
+        },
+        {
+          "titulo": "Revise su propio dominio",
+          "texto": "✅ SPF y DKIM configurados en su correo.\n✅ DMARC activo y, cuando todo cuadre, en cuarentena o rechazo.\n✅ Informes DMARC revisados: ¿quién envía en su nombre?"
+        },
+        {
+          "titulo": "¿No sabe si lo tiene?",
+          "texto": "Lo comprobamos en unos minutos. ¿Hablamos? Escríbanos por mensaje."
+        }
+      ],
+      "caption": "Este correo pasó todos los controles. Y era falso. 📧\n\nMicrosoft ha corregido un problema (aviso ADV260002) que permitía a atacantes con cuentas propias de Microsoft 365 enviar correos haciéndose pasar por otras empresas, y algunos superaban los controles SPF y DMARC. Según los investigadores de Guardio, suplantaron a más de 100 marcas desde octubre.\n\nLa buena noticia: está corregido desde el 6 de diciembre y no tiene que hacer nada para recibir el arreglo.\n\nLa lección para su empresa:\n✅ Un correo «verificado» puede ser falso: cambios de cuenta, pagos o claves, confírmelos siempre por teléfono.\n✅ Revise que su dominio tenga SPF, DKIM y DMARC bien configurados.\n✅ Mire los informes DMARC: le dicen quién envía correos en su nombre.\n\n¿No sabe si su correo lo tiene? ¿Hablamos? Escríbanos por mensaje.\n\nFuente: Microsoft Security Response Center, ADV260002 (10/12/2026).\n\n#InteraSec #Asturias #Ciberseguridad #Pymes #CorreoElectrónico #Microsoft365",
+      "estado": "pendiente"
+    },
+    {
+      "id": "2026-12-15-pm-3",
+      "creada": "2026-12-15T18:10:00Z",
+      "serie": "enganan",
+      "formato": "reel",
+      "titulo": "Brechas de datos: la AEPD recibe casi el triple de avisos. Y después llegan los mensajes falsos",
+      "gancho": "Le avisan de que sus datos se han filtrado. Ese aviso también puede ser la estafa.",
+      "resumen": "Nota de prensa de la AEPD del 15 de diciembre de 2026: en los últimos 12 meses ha recibido más de 7.500 notificaciones de brechas de datos personales, frente a 2.765 en 2025; solo en octubre, 1.576 (más de cinco veces que el mismo mes del año anterior). Cita el ámbito sanitario y el de las tarjetas de pago. Pide a los afectados comprobar por los canales habituales si la entidad les ha escrito y desconfiar de mensajes que pidan cambiar contraseñas o confirmar datos o códigos.",
+      "datos_clave": [
+        "AEPD, nota de prensa del 15/12/2026",
+        "Más de 7.500 notificaciones de brechas en los últimos 12 meses, frente a 2.765 en 2025",
+        "1.576 notificaciones solo en octubre de 2026, más de cinco veces las del mismo mes del año anterior",
+        "Sectores citados: sanitario y tarjetas de pago",
+        "Consejo AEPD: verificar por los canales habituales; no usar enlaces de remitentes dudosos; desconfiar de quien pida contraseñas, datos o códigos"
+      ],
+      "fuentes": [
+        {
+          "titulo": "AEPD – La AEPD recuerda la necesidad de reforzar las medidas de seguridad ante el incremento de brechas de datos personales",
+          "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-recuerda-necesidad-reforzar-medidas-seguridad-ante-incremento-brechas-datos-personales",
+          "fecha": "2026-12-15"
+        }
+      ],
+      "guion": [
+        "Le avisan: sus datos se han filtrado. Ese aviso también puede ser la estafa.",
+        "La AEPD ha recibido más de 7.500 avisos de brechas en un año.",
+        "En 2025 fueron 2.765. Casi el triple.",
+        "Hospitales, clínicas, tarjetas de pago… sus datos pueden estar ahí.",
+        "Y tras una filtración llegan los mensajes: «cambie su contraseña aquí», «confirme el código».",
+        "No pulse el enlace. Entre usted en la web o la app de siempre, o llame al número de siempre.",
+        "Nadie de verdad le pedirá claves ni códigos por mensaje.",
+        "¿Dudas con un mensaje? Escríbanos."
+      ],
+      "caption": "Le avisan de que sus datos se han filtrado. Ese aviso también puede ser la estafa. ⚠️\n\nLa Agencia Española de Protección de Datos (AEPD) ha recibido más de 7.500 notificaciones de brechas de datos en los últimos 12 meses, frente a 2.765 en 2025. Solo en octubre, 1.576. Entre los ámbitos afectados, el sanitario y el de las tarjetas de pago.\n\nDespués de una filtración, los estafadores aprovechan para escribir haciéndose pasar por su clínica o su banco. Lo que recomienda la AEPD:\n✅ Compruebe por los canales de siempre si la entidad le ha escrito de verdad.\n✅ No use los enlaces de mensajes dudosos.\n✅ Desconfíe de quien le pida cambiar contraseñas o confirmar datos o códigos.\n\nY si tiene una empresa: la AEPD también pide reforzar las medidas de seguridad. ¿Hablamos? Escríbanos por mensaje.\n\nFuente: AEPD, nota de prensa del 15/12/2026.\n\n#InteraSec #Asturias #Ciberseguridad #ProtecciónDeDatos #Estafas #AEPD",
+      "estado": "pendiente"
+    },
     {
       "id": "2026-12-14-pm-1",
       "creada": "2026-12-14T17:02:15Z",
