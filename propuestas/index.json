@@ -1,6 +1,126 @@
 {
-  "actualizado": "2026-12-16T17:00:50Z",
+  "actualizado": "2026-12-18T17:00:32Z",
   "items": [
+    {
+      "id": "2026-12-18-pm-1",
+      "creada": "2026-12-18T17:00:32Z",
+      "serie": "enganan",
+      "formato": "reel",
+      "titulo": "¿Reservó parking en el aeropuerto? Cuidado con los mensajes «de Aena» sobre su reserva",
+      "gancho": "Le escriben del parking del aeropuerto. Saben su nombre y su matrícula. Y no son del parking.",
+      "resumen": "Aena confirmó el 16/12/2026 un acceso no autorizado a sus repositorios documentales, detectado el 14/12, con filtración de información. Según la prensa, los datos expuestos de clientes de Aena Parking incluyen nombre, correo, teléfono y matrícula, y Aena pide desconfiar de mensajes inesperados sobre reservas, reembolsos o incidencias. Con datos reales, un SMS o correo falso resulta mucho más creíble.",
+      "datos_clave": [
+        "Aena conoció el incidente el 14 de diciembre de 2026 y lo comunicó el 16 (comunicado oficial).",
+        "Un agente externo accedió sin autorización a repositorios documentales y se filtró información; los aeropuertos funcionan con normalidad.",
+        "Aena lo ha notificado a Policía Nacional, AEPD, CCN-CERT, OCC y CNPIC, y ha avisado a los afectados con recomendaciones.",
+        "Datos potencialmente afectados de reservas de Aena Parking: nombre y apellidos, correo, teléfono y matrícula (según EscudoDigital y Xataka; el comunicado oficial no detalla los tipos de datos).",
+        "Aena no tiene constancia de que los datos se hayan publicado; aún no se conoce el número de afectados."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Aena – Comunicado de prensa del 16-12-2026 (PDF)",
+          "url": "https://www.aena.es/doc/detalleprensa/261216-aena-comunicado-prensa.pdf",
+          "fecha": "2026-12-16"
+        },
+        {
+          "titulo": "EscudoDigital – Aena reconoce una brecha de seguridad en plena oleada de fraudes que explotan datos reales de reservas",
+          "url": "https://www.escudodigital.com/ciberseguridad/aena-parking-reconoce-una-brecha-de-seguridad-en-plena-oleada-de-fraudes-que-explotan-datos-reales-de-reservas.html",
+          "fecha": "2026-12-16"
+        },
+        {
+          "titulo": "Xataka – Aena y SEUR confirman incidentes de seguridad",
+          "url": "https://www.xataka.com/seguridad/aena-seur-confirman-incidentes-seguridad-plena-oleada-ciberataques-empresas-espanolas",
+          "fecha": "2026-12-16"
+        }
+      ],
+      "guion": [
+        "Le escriben del parking del aeropuerto. Saben su nombre y su matrícula. Y no son del parking.",
+        "Aena ha confirmado un acceso no autorizado a sus sistemas y una filtración de información.",
+        "Según la prensa, en las reservas de parking: nombre, correo, teléfono y matrícula.",
+        "Con esos datos, un mensaje falso parece de verdad.",
+        "«Incidencia con su reserva». «Tiene un reembolso pendiente». Y un enlace.",
+        "No pulse. Entre usted mismo en la web o la app oficial.",
+        "Y nadie de verdad le pedirá la tarjeta para devolverle dinero.",
+        "Si ya metió datos, llame a su banco y al 017."
+      ],
+      "caption": "¿Ha reservado alguna vez parking en un aeropuerto de Aena? 🅿️✈️\n\nAena ha confirmado un incidente de seguridad: alguien accedió sin permiso a sus sistemas y se filtró información. Según lo publicado, entre los datos de reservas de parking podría haber nombre, correo, teléfono y matrícula.\n\nEl riesgo no acaba ahí: con datos reales, los mensajes falsos son mucho más creíbles.\n\n✅ Desconfíe de SMS, correos o llamadas inesperadas sobre «incidencias», «cambios» o «reembolsos» de su reserva.\n✅ No pulse enlaces: entre usted mismo en la web o la app oficial.\n✅ Para devolverle dinero nadie necesita su número de tarjeta completo ni el código de seguridad.\n✅ Si ya dio datos, llame a su banco y al 017 (INCIBE), gratuito y confidencial.\n\nFuente: comunicado de Aena del 16/12/2026.\n\n¿Hablamos? Escríbanos por mensaje.\n\n#InteraSec #Asturias #Ciberseguridad #Estafas #Phishing #Aena #Aeropuerto #ProtecciónDeDatos",
+      "estado": "pendiente"
+    },
+    {
+      "id": "2026-12-18-pm-2",
+      "creada": "2026-12-18T17:00:32Z",
+      "serie": "suyos",
+      "formato": "carrusel",
+      "titulo": "Tabletas baratas para Reyes que traen un virus de fábrica: el caso Keenadu",
+      "gancho": "Esta tableta es nueva, está precintada… y ya trae un virus.",
+      "resumen": "El BSI (agencia federal de ciberseguridad de Alemania) ha empezado el 16/12/2026 a mostrar avisos en tabletas Android infectadas con Keenadu, un malware que viene preinstalado de fábrica, sobre todo en tabletas baratas de fabricantes poco conocidos. Kaspersky detectó más de 13.000 equipos infectados en el mundo. Ni un antivirus ni restablecer de fábrica lo eliminan. Útil antes de comprar tabletas para Reyes.",
+      "datos_clave": [
+        "BSI: desde el 16/12/2026 muestra por primera vez un aviso emergente en los dispositivos infectados; ha redirigido sus servidores de control (sinkholing) y no accede a los datos.",
+        "Keenadu viene preinstalado en el firmware, sobre todo en tabletas Android baratas de fabricantes poco conocidos (BSI).",
+        "Puede mostrar publicidad fraudulenta, desviar búsquedas y dar control total del equipo a los atacantes (BSI).",
+        "Kaspersky (feb. 2026): más de 13.000 dispositivos infectados; más casos en Rusia, Japón, Alemania, Brasil y Países Bajos; también apps en Google Play con más de 300.000 descargas, ya retiradas.",
+        "Según la ficha del BSI, ni un antivirus ni un restablecimiento de fábrica lo eliminan: hace falta firmware limpio del fabricante o sustituir el equipo.",
+        "BleepingComputer (17/12/2026): según un portavoz del BSI, el aviso se ha mostrado ya en unos 4.000 dispositivos."
+      ],
+      "fuentes": [
+        {
+          "titulo": "BSI – BSI informiert Betroffene über Schadsoftware-Infektionen (Keenadu)",
+          "url": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/260316_BSI_informiert_Betroffene_Keenadu.html",
+          "fecha": "2026-12-16"
+        },
+        {
+          "titulo": "BSI – Steckbrief Keenadu / Keenadu-Firmware",
+          "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Cyber-Sicherheitslage/Methoden-der-Cyber-Kriminalitaet/Botnetze/Steckbriefe-aktueller-Botnetze/Steckbriefe/Keenadu/Keenadu.html",
+          "fecha": "2026-12-16"
+        },
+        {
+          "titulo": "Kaspersky – Kaspersky discovers Keenadu, a multifaceted Android malware that can come preinstalled on new devices",
+          "url": "https://www.kaspersky.com/about/press-releases/kaspersky-discovers-keenadu-a-multifaceted-android-malware-that-can-come-preinstalled-on-new-devices",
+          "fecha": "2026-02-17"
+        },
+        {
+          "titulo": "BleepingComputer – Germany sends Android device alerts to Keenadu malware victims",
+          "url": "https://bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims",
+          "fecha": "2026-12-17"
+        }
+      ],
+      "diapositivas": [
+        {
+          "titulo": "Esta tableta es nueva, está precintada… y ya trae un virus.",
+          "texto": "Pasa con algunas tabletas Android muy baratas. Antes de comprar la de Reyes, mire esto."
+        },
+        {
+          "titulo": "Se llama Keenadu",
+          "texto": "Es un programa malicioso que viene instalado de fábrica, sobre todo en tabletas baratas de fabricantes poco conocidos. Kaspersky contó más de 13.000 equipos infectados en el mundo."
+        },
+        {
+          "titulo": "¿Qué puede hacer?",
+          "texto": "Mostrar publicidad fraudulenta, desviar sus búsquedas y, en el peor caso, dar a los atacantes el control total de la tableta."
+        },
+        {
+          "titulo": "Alemania ya está avisando",
+          "texto": "Desde el 16 de diciembre, la agencia de ciberseguridad alemana (BSI) muestra un aviso en pantalla a los dueños de tabletas infectadas. Es la primera vez que lo hace."
+        },
+        {
+          "titulo": "Lo malo: no se quita fácil",
+          "texto": "Ni un antivirus ni restablecer de fábrica lo eliminan, porque va dentro del sistema. Hace falta una actualización limpia del fabricante… o cambiar de tableta."
+        },
+        {
+          "titulo": "Antes de comprar",
+          "texto": "Elija marcas conocidas y tiendas de confianza. Desconfíe de las gangas sin marca. Compruebe que tiene Google Play Protect certificado y que el fabricante publica actualizaciones."
+        },
+        {
+          "titulo": "Si ya tiene una sospechosa",
+          "texto": "Desconéctela de internet, no meta contraseñas ni datos del banco, y cambie las claves de correo, Google y banca desde otro dispositivo. Consulte al fabricante o al 017."
+        },
+        {
+          "titulo": "¿Le ayudamos a elegir?",
+          "texto": "Revisamos dispositivos y le aconsejamos antes de comprar. ¿Hablamos? Escríbanos por mensaje."
+        }
+      ],
+      "caption": "Una tableta barata para Reyes puede salir cara. 🎁📱\n\nLa agencia de ciberseguridad de Alemania (BSI) ha empezado a avisar en pantalla a los dueños de tabletas Android infectadas con Keenadu, un programa malicioso que viene instalado de fábrica, sobre todo en modelos baratos de fabricantes poco conocidos. Kaspersky detectó más de 13.000 equipos infectados en el mundo.\n\nLo preocupante: ni un antivirus ni restablecer de fábrica lo eliminan.\n\n✅ Compre marcas conocidas en tiendas de confianza.\n✅ Desconfíe de gangas sin marca ni actualizaciones.\n✅ Si sospecha de una, desconéctela y cambie sus contraseñas desde otro dispositivo.\n✅ Dudas: 017 (INCIBE), gratuito y confidencial.\n\nFuentes: BSI (16/12/2026) y Kaspersky.\n\n¿Hablamos? Escríbanos por mensaje.\n\n#InteraSec #Asturias #Ciberseguridad #Reyes #Tablet #Android #Familia #Menores",
+      "estado": "pendiente"
+    },
     {
       "id": "2026-12-16-pm-1",
       "creada": "2026-12-16T17:00:50Z",
