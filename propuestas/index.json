@@ -1,6 +1,108 @@
 {
-  "actualizado": "2026-12-18T17:00:32Z",
+  "actualizado": "2026-12-19T17:00:14Z",
   "items": [
+    {
+      "id": "2026-12-19-pm-1",
+      "creada": "2026-12-19T17:00:14Z",
+      "serie": "enganan",
+      "formato": "reel",
+      "titulo": "«Hacienda» le escribe con su nombre y apellidos. Y sigue sin ser Hacienda",
+      "gancho": "Este mensaje de Hacienda sabe cómo se llama. Y es falso.",
+      "resumen": "La Agencia Tributaria ha detectado consultas masivas no autorizadas, entre el 4 y el 9 de diciembre, que obtenían el nombre y apellidos (o la razón social) asociados a NIF a través de la ayuda del modelo 289, con certificados de colaboradores sociales posiblemente sustraídos. No se expusieron declaraciones, cuentas ni contraseñas, pero Hacienda avisa de que esos datos pueden dar credibilidad a SMS y correos falsos de «devoluciones».",
+      "datos_clave": [
+        "Consultas no autorizadas entre el 4 y el 9 de diciembre de 2026 (AEAT, nota del 17/12/2026)",
+        "Vía: ayuda para presentar el modelo 289 en la Sede electrónica; al teclear un NIF devolvía nombre y apellidos o razón social",
+        "Accesos con certificados electrónicos válidos de colaboradores sociales que podrían haber sido sustraídos",
+        "No se podían consultar declaraciones, cuentas bancarias ni contraseñas; NIF y nombre no bastan para hacer trámites en su nombre",
+        "Hacienda bloqueó los accesos y cerró el formulario; no ha publicado el número de afectados",
+        "La Agencia nunca pide por correo datos bancarios, números de tarjeta ni contraseñas"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Agencia Tributaria: Consulta no autorizada de nombres y apellidos a partir del NIF en la Sede electrónica",
+          "url": "https://sede.agenciatributaria.gob.es/Sede/todas-noticias/2026/diciembre/17/consulta-no-autorizada-nombres-apellidos-electronica.html",
+          "fecha": "2026-12-17"
+        },
+        {
+          "titulo": "Xataka: Hacienda ha detectado en su web consultas masivas no autorizadas de nombres y apellidos usando solo el NIF",
+          "url": "https://www.xataka.com/seguridad/hacienda-ha-detectado-su-web-consultas-masivas-no-autorizadas-nombres-apellidos-usando-solo-nif",
+          "fecha": "2026-12-17"
+        }
+      ],
+      "guion": [
+        "Este mensaje de Hacienda sabe cómo se llama. Y es falso.",
+        "Hacienda ha detectado que, del 4 al 9 de diciembre, alguien consultó nombres y apellidos a partir del NIF en su web.",
+        "No se llevaron declaraciones, cuentas ni contraseñas. Solo su nombre.",
+        "Pero un SMS con su nombre y su NIF parece mucho más real.",
+        "«Tiene una devolución pendiente. Confirme su cuenta aquí.»",
+        "Hacienda nunca le pide su tarjeta ni su cuenta por correo o SMS.",
+        "No pulse el enlace: entre usted mismo en la Sede electrónica.",
+        "Que sepan su nombre no prueba nada. ¿Hablamos? Escríbanos por mensaje."
+      ],
+      "caption": "Que un mensaje le llame por su nombre y apellidos no demuestra que sea de Hacienda.\n\nLa Agencia Tributaria ha informado de que, entre el 4 y el 9 de diciembre, alguien hizo consultas masivas no autorizadas en su Sede electrónica para obtener el nombre y apellidos asociados a números de NIF. No se pudieron ver declaraciones, cuentas bancarias ni contraseñas, y Hacienda ya ha cerrado esa vía.\n\nEl riesgo es lo que viene después: SMS y correos de «devoluciones pendientes» que le llaman por su nombre para parecer auténticos.\n\n✅ No pulse enlaces ni abra adjuntos de mensajes inesperados.\n✅ Para cualquier trámite, entre usted mismo en la Sede electrónica de la Agencia Tributaria.\n✅ Nunca facilite contraseñas, códigos de verificación ni datos de su tarjeta o cuenta.\n✅ Si ya los ha dado, llame a su banco cuanto antes y pida ayuda en el 017 de INCIBE.\n\nFuente: nota de la Agencia Tributaria del 17/12/2026.\n\n¿Hablamos? Escríbanos por mensaje.\n\n#InteraSec #Asturias #Ciberseguridad #Hacienda #Phishing #Estafas #Smishing #SeguridadDigital",
+      "estado": "pendiente"
+    },
+    {
+      "id": "2026-12-19-pm-2",
+      "creada": "2026-12-19T17:00:14Z",
+      "serie": "resulta",
+      "formato": "carrusel",
+      "titulo": "Resulta que un anuncio de Instagram podía colarse en un iPhone sin que usted lo pulsara",
+      "gancho": "No pulsó nada. Solo vio un anuncio. Y su iPhone ya no era solo suyo.",
+      "resumen": "INCIBE (aviso INCIBE-2026-1024, 16/12/2026) alerta de un caso en el que un anuncio malicioso de Instagram, con temática del Mundial, comprometía iPhones con iOS 18.4 a 18.7 sin las actualizaciones de seguridad, con solo cargarse en pantalla. Los atacantes podían obtener contraseñas y mensajes y usar la cuenta para pedir dinero a los contactos. La solución es actualizar iOS; actualizar solo Instagram no basta.",
+      "datos_clave": [
+        "Aviso INCIBE-2026-1024, publicado el 16/12/2026, importancia 4 (alta)",
+        "Afectados: iPhone con iOS entre 18.4 y 18.7, ambas incluidas, sin actualizaciones de seguridad",
+        "El anuncio aparecía al ver publicaciones (temática del Mundial de fútbol); no hacía falta pulsarlo ni instalar nada",
+        "Consecuencias: robo de contraseñas y mensajes, y uso de la cuenta para pedir dinero a los contactos",
+        "Según INCIBE, actualizar solo Instagram no corrige los fallos de iOS",
+        "Referencias citadas por INCIBE: iVerify y Google Threat Intelligence Group (kits «Coruna» y «DarkSword»)"
+      ],
+      "fuentes": [
+        {
+          "titulo": "INCIBE: Un anuncio malicioso en Instagram puede comprometer un iPhone sin actualizar",
+          "url": "https://www.incibe.es/ciudadania/avisos/un-anuncio-malicioso-en-instagram-puede-comprometer-un-iphone-sin-actualizar",
+          "fecha": "2026-12-16"
+        },
+        {
+          "titulo": "Xataka: INCIBE alerta de anuncios en Instagram que hackean tu iPhone sin siquiera pulsarlos",
+          "url": "https://www.xataka.com/seguridad/incibe-alerta-anuncios-instagram-que-hackean-tu-iphone-siquiera-pulsarlos-que-versiones-estan-riesgo-que-hacer",
+          "fecha": "2026-12-17"
+        }
+      ],
+      "diapositivas": [
+        {
+          "titulo": "No pulsó nada.",
+          "texto": "Solo vio un anuncio en Instagram. Y su iPhone ya no era solo suyo."
+        },
+        {
+          "titulo": "Lo que ha avisado INCIBE",
+          "texto": "Un anuncio malicioso, con temática del Mundial, comprometía iPhones sin actualizar con solo aparecer en pantalla. Sin pulsarlo y sin instalar nada. (Aviso INCIBE-2026-1024, 16/12/2026)."
+        },
+        {
+          "titulo": "¿A quién afecta?",
+          "texto": "A iPhones con iOS entre la 18.4 y la 18.7 que no tengan las actualizaciones de seguridad instaladas."
+        },
+        {
+          "titulo": "¿Qué pueden hacer?",
+          "texto": "Robar contraseñas y mensajes, y usar su cuenta para pedir dinero a sus contactos en su nombre."
+        },
+        {
+          "titulo": "Compruébelo en 1 minuto",
+          "texto": "Ajustes > General > Información: mire la versión de iOS. Después, Ajustes > General > Actualización de software, y active las actualizaciones automáticas."
+        },
+        {
+          "titulo": "Ojo: actualizar Instagram no basta",
+          "texto": "El fallo está en el sistema del iPhone, no en la app. Haga antes una copia de seguridad. Si su iPhone ya no recibe actualizaciones, es momento de cambiarlo."
+        },
+        {
+          "titulo": "Revise también el de sus padres",
+          "texto": "Los móviles que nadie toca son los que más tiempo pasan sin actualizar. ¿Hablamos? Escríbanos por mensaje."
+        }
+      ],
+      "caption": "Resulta que, para que un iPhone sin actualizar se infectara, bastaba con que un anuncio apareciera en Instagram. Sin pulsarlo.\n\nINCIBE ha publicado un aviso (INCIBE-2026-1024) sobre un anuncio malicioso, con temática del Mundial, que aprovechaba fallos de iOS en iPhones con versiones entre la 18.4 y la 18.7 sin parchear. Una vez dentro, los atacantes podían hacerse con contraseñas y mensajes y pedir dinero a los contactos de la víctima.\n\n📱 Mire su versión en Ajustes > General > Información.\n🔄 Actualice en Ajustes > General > Actualización de software y active las actualizaciones automáticas.\n⚠️ Actualizar solo Instagram no corrige el fallo: es el sistema del iPhone.\n👵 Revise también los móviles de sus padres o de sus hijos.\n\nSi ve actividad rara en su cuenta, cambie la contraseña desde otro dispositivo, active la verificación en dos pasos y llame al 017 si necesita ayuda.\n\nFuente: aviso de INCIBE del 16/12/2026.\n\n¿Hablamos? Escríbanos por mensaje.\n\n#InteraSec #Asturias #Ciberseguridad #iPhone #Instagram #INCIBE #Actualizaciones #ResultaQue",
+      "estado": "pendiente"
+    },
     {
       "id": "2026-12-18-pm-1",
       "creada": "2026-12-18T17:00:32Z",
