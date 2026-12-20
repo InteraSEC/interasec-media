@@ -1,6 +1,108 @@
 {
-  "actualizado": "2026-12-19T17:00:14Z",
+  "actualizado": "2026-12-20T16:55:35Z",
   "items": [
+    {
+      "id": "2026-12-20-pm-1",
+      "creada": "2026-12-20T16:55:35Z",
+      "serie": "resulta",
+      "formato": "reel",
+      "titulo": "Resulta que el hackeo de una empresa de contraseñas empezó con una oferta de trabajo",
+      "gancho": "Le ofrecieron un trabajo. Era la puerta de entrada de un ataque.",
+      "resumen": "1Password, uno de los gestores de contraseñas más conocidos, ha publicado (17/12/2026) la causa de su incidente de noviembre: el 14 de noviembre un falso reclutador contactó a uno de sus desarrolladores y le propuso una prueba de programación en directo. La hizo en su ordenador personal y el código contenía software malicioso. Desde ahí los atacantes llegaron a sus sistemas y descargaron datos de cuentas de una parte de los clientes de EE. UU. Según la empresa, las bóvedas cifradas con las contraseñas no fueron accedidas. Lección para cualquiera: las ofertas de empleo se usan como cebo, y el ordenador personal no debe tocar lo del trabajo.",
+      "datos_clave": [
+        "Análisis de causa raíz publicado por 1Password el 17/12/2026",
+        "14/11/2026: alguien que se presentó como reclutador contactó a un desarrollador; este descargó y completó una «prueba de programación en directo» en un ordenador personal, que contenía código malicioso",
+        "Datos descargados: nombres, correos, identificadores y metadatos de cuenta de un subconjunto de usuarios del entorno de EE. UU.; otras regiones (Europa incluida) no afectadas",
+        "Según 1Password, no hay indicios de acceso ni descarga de las bóvedas; contraseñas maestras y Secret Keys no se guardan en sus servidores",
+        "Retiraron la versión maliciosa 24 minutos después de llegar a producción",
+        "Medidas: bloqueo del acceso remoto entrante a equipos corporativos, revisión obligatoria de cambios y rotación de credenciales"
+      ],
+      "fuentes": [
+        {
+          "titulo": "1Password: November 2026 Security Incident: Root Cause",
+          "url": "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026",
+          "fecha": "2026-12-17"
+        },
+        {
+          "titulo": "BleepingComputer: 1Password links November security breach to fake job interview",
+          "url": "https://bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview",
+          "fecha": "2026-12-18"
+        }
+      ],
+      "guion": [
+        "Le ofrecieron un trabajo. Era la puerta de entrada de un ataque.",
+        "Le pasó a un programador de 1Password, una empresa que guarda contraseñas.",
+        "Un falso reclutador le propuso una prueba de programación.",
+        "La hizo en su ordenador personal. Y ese código traía un programa malicioso.",
+        "Desde ahí, los atacantes llegaron a los sistemas de la empresa.",
+        "Se llevaron datos de cuentas de clientes. Las contraseñas cifradas, según la empresa, no.",
+        "Moraleja: las ofertas de empleo también se usan como cebo.",
+        "Y lo del trabajo, mejor fuera del ordenador de casa."
+      ],
+      "caption": "Resulta que el hackeo de una empresa que guarda contraseñas empezó con… una oferta de trabajo. 💼\n\n1Password ha explicado (17/12/2026) cómo empezó su incidente de noviembre: un falso reclutador contactó a uno de sus programadores y le propuso una prueba técnica. La hizo en su ordenador personal y el código traía un programa malicioso. Desde ahí, los atacantes llegaron a la empresa y descargaron datos de cuentas de parte de sus clientes de EE. UU. Según 1Password, las bóvedas cifradas con las contraseñas no se vieron afectadas.\n\nQué nos enseña, también a una pyme:\n✅ Desconfíe de ofertas que piden descargar o ejecutar archivos.\n✅ No use el ordenador personal para entrar en los sistemas de la empresa.\n✅ Si algo sale mal, que se detecte rápido: ellos tardaron 24 minutos en retirar el cambio malicioso.\n\nFuente: blog oficial de 1Password.\n\n¿Hablamos? Escríbanos por mensaje.\n\n#InteraSec #Asturias #Ciberseguridad #ResultaQue #OfertasDeEmpleo #Pymes",
+      "estado": "pendiente"
+    },
+    {
+      "id": "2026-12-20-pm-2",
+      "creada": "2026-12-20T16:55:35Z",
+      "serie": "empresa",
+      "formato": "carrusel",
+      "titulo": "¿Centralita Mitel en la oficina? El fabricante confirma ataques contra ocho fallos: actualice",
+      "gancho": "Su centralita telefónica también tiene fallos. Y estos ya se están usando.",
+      "resumen": "Mitel ha actualizado (17/12/2026) su aviso MISA-2026-0015 y confirma que se están aprovechando ocho vulnerabilidades de MiCollab y MiVoice Business Solution Virtual Instance (MiVB SVI), sobre todo en el módulo de audio, vídeo y web (AWV). La más grave (CVE-2026-146888, CVSS 9.0) permite ejecutar órdenes sin contraseña. CISA las añadió a su catálogo de vulnerabilidades explotadas el 18/12/2026. Hay versiones corregidas; si no se puede actualizar ya, hay que cerrar el acceso desde internet.",
+      "datos_clave": [
+        "Aviso Mitel MISA-2026-0015, publicado el 02/12/2026 y actualizado el 17/12/2026 (revisión 3.0): 15 CVE, 8 con explotación confirmada por Mitel",
+        "Afectados: MiCollab 10.3 (10.3.0.18) y anteriores; MiVB SVI R2.1.0.9-5 y anteriores",
+        "Corregido en: MiCollab 10.3 HF1 (10.3.0.105) o posterior; MiVB SVI R2.1.0.9-6 o posterior",
+        "CVE-2026-146888: inyección de comandos sin autenticación, CVSS 9.0 (según The Hacker News)",
+        "CISA añadió los fallos a su catálogo KEV el 18/12/2026 (según The Hacker News)",
+        "Si no se puede actualizar: medidas de la KB000129466 de Mitel, que restringen el acceso desde redes no confiables (pueden afectar al servicio)"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Mitel Product Security Advisory MISA-2026-0015",
+          "url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+          "fecha": "2026-12-17"
+        },
+        {
+          "titulo": "The Hacker News: Hackers exploit eight Mitel MiCollab and MiVoice flaws",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+          "fecha": "2026-12-18"
+        }
+      ],
+      "diapositivas": [
+        {
+          "titulo": "Su centralita también tiene fallos.",
+          "texto": "Y estos ya se están usando. Si su oficina tiene telefonía Mitel, siga leyendo."
+        },
+        {
+          "titulo": "Qué ha pasado",
+          "texto": "Mitel confirma ataques contra 8 vulnerabilidades de MiCollab y MiVoice Business (versión virtual). La más grave permite ejecutar órdenes sin contraseña. (Aviso MISA-2026-0015, 17/12/2026)."
+        },
+        {
+          "titulo": "¿Le afecta?",
+          "texto": "MiCollab 10.3.0.18 o anterior. MiVoice Business SVI R2.1.0.9-5 o anterior. Si no sabe qué versión tiene, pregunte a quien le mantiene la centralita."
+        },
+        {
+          "titulo": "Qué hacer hoy",
+          "texto": "Actualizar a MiCollab 10.3 HF1 (10.3.0.105) o MiVB SVI R2.1.0.9-6, o posteriores. Primero, los equipos que se vean desde internet."
+        },
+        {
+          "titulo": "¿No puede actualizar ya?",
+          "texto": "Cierre el acceso desde internet a la centralita y aplique las medidas temporales del fabricante (KB000129466). Valore antes cómo afectan al servicio."
+        },
+        {
+          "titulo": "La lección",
+          "texto": "La centralita, las cámaras o la impresora también son ordenadores. Si están en su red, entran en el plan de actualizaciones."
+        },
+        {
+          "titulo": "¿Hablamos?",
+          "texto": "Revisamos qué equipos de su oficina se ven desde internet. Escríbanos por mensaje."
+        }
+      ],
+      "caption": "Su centralita telefónica también tiene fallos de seguridad. Y estos ya se están aprovechando. ☎️\n\nMitel ha confirmado ataques contra 8 vulnerabilidades de MiCollab y MiVoice Business Solution Virtual Instance (aviso MISA-2026-0015, actualizado el 17/12/2026). La más grave permite ejecutar órdenes en el equipo sin contraseña.\n\n✅ ¿Le afecta? MiCollab 10.3.0.18 o anterior y MiVB SVI R2.1.0.9-5 o anterior.\n✅ Actualice a MiCollab 10.3 HF1 (10.3.0.105) o MiVB SVI R2.1.0.9-6, o posteriores.\n✅ Si no puede ya, cierre su acceso desde internet y aplique las medidas temporales del fabricante.\n\nSi no sabe qué versión tiene, pregunte a su proveedor de telefonía hoy mismo.\n\n¿Hablamos? Escríbanos por mensaje.\n\n#InteraSec #Asturias #Ciberseguridad #Pymes #Telefonía #Actualizaciones",
+      "estado": "pendiente"
+    },
     {
       "id": "2026-12-19-pm-1",
       "creada": "2026-12-19T17:00:14Z",
