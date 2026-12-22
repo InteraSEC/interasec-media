@@ -1,6 +1,114 @@
 {
-  "actualizado": "2026-12-20T16:55:35Z",
+  "actualizado": "2026-12-22T17:07:05Z",
   "items": [
+    {
+      "id": "2026-12-22-pm-1",
+      "creada": "2026-12-22T17:07:05Z",
+      "serie": "empresa",
+      "formato": "reel",
+      "titulo": "¿Router de fibra de Movistar u O2 en la oficina? Un fallo crítico permite tomar su control: cambie hoy la contraseña de administración",
+      "gancho": "La contraseña de la pegatina de su router puede darle el router entero a otro.",
+      "resumen": "Un investigador español ha publicado un fallo crítico (CVE-2026-155970, nota 9,4 sobre 10) en el router de fibra MitraStar GPT-2741GNAC que Movistar y O2 instalaron durante años. Quien esté conectado a la red y conozca la contraseña de administración (la de la pegatina, si nunca se cambió) puede ejecutar órdenes en el router y hacerse con el control total. Hay código de prueba público y todavía no hay parche: Telefónica dice que trabaja con el fabricante. Mientras tanto, cambiar la contraseña de administración y no dar la WiFi principal a clientes ni visitas cierra la puerta.",
+      "datos_clave": [
+        "CVE-2026-155970, publicado el 20-12-2026; CVSS 4.0: 9,4 (crítica); CVSS 3.1: 9,9",
+        "Router MitraStar GPT-2741GNAC (HGU de Movistar y O2), firmware ES_g8.10_110WVI0b47",
+        "Fallo de inyección de órdenes en la herramienta de diagnóstico (mhs_diagnose.cgi): permite llegar a control total (root)",
+        "Requiere estar en la red local o tener las credenciales de administración de la etiqueta del router (Xataka); el registro CVE indica privilegios bajos",
+        "Código de prueba (exploit) público; no figura en el catálogo de fallos explotados de CISA",
+        "Sin parche a 21-12-2026: Telefónica afirma que trabaja con el fabricante en una solución"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Registro CVE-2026-155970 (CNA: VulDB)",
+          "url": "https://cve.threatint.com/CVE/CVE-2026-155970",
+          "fecha": "2026-12-20"
+        },
+        {
+          "titulo": "Repositorio del investigador con la prueba de concepto",
+          "url": "https://github.com/miguelgonpam/CVE-2026-155970",
+          "fecha": "2026-12-20"
+        },
+        {
+          "titulo": "Xataka: se ha descubierto un fallo de seguridad en el router HGU de Movistar y O2 (incluye respuesta de Telefónica)",
+          "url": "https://www.xataka.com/telecomunicaciones/se-ha-descubierto-fallo-seguridad-router-hgu-movistar-o2",
+          "fecha": "2026-12-21"
+        }
+      ],
+      "guion": [
+        "La contraseña de la pegatina de su router puede darle el router entero a otro.",
+        "Un investigador español ha encontrado un fallo crítico en el router de fibra de Movistar y O2.",
+        "Modelo MitraStar GPT-2741GNAC. Gravedad: 9,4 sobre 10.",
+        "Quien esté en su WiFi y sepa la clave de administración puede tomar el control.",
+        "Y la clave de administración, en muchos routers, sigue siendo la de la etiqueta.",
+        "Todavía no hay parche. Telefónica dice que está trabajando en ello.",
+        "Hoy: cambie la contraseña de administración y compruebe que el acceso remoto está desactivado.",
+        "Y a clientes y visitas, una red de invitados, nunca la principal.",
+        "¿No sabe si su router es este? Escríbanos y lo revisamos."
+      ],
+      "caption": "🔓 Fallo crítico en el router de fibra de Movistar y O2 (modelo MitraStar GPT-2741GNAC).\n\nUn investigador español ha publicado un fallo con nota 9,4 sobre 10 (CVE-2026-155970). Permite a alguien conectado a su red, y que conozca la contraseña de administración del router, hacerse con su control total. El código para aprovecharlo ya es público y todavía no hay actualización: Telefónica afirma que trabaja con el fabricante en una solución.\n\nMientras llega el parche, en su oficina o en casa:\n✅ Cambie la contraseña de administración del router si sigue siendo la de la pegatina.\n✅ Compruebe que el acceso remoto al panel está desactivado (suele venir así de fábrica).\n✅ Ofrezca a clientes y visitas una red de invitados, no la WiFi principal.\n✅ Cambie la clave de la WiFi si la ha compartido con mucha gente.\n\nSi no sabe qué router tiene o cómo hacerlo, le ayudamos. ¿Hablamos? Escríbanos por mensaje.\n\n#InteraSec #Asturias #Ciberseguridad #Pymes #Router #Movistar #WiFi #SeguridadInformática",
+      "estado": "pendiente"
+    },
+    {
+      "id": "2026-12-22-pm-2",
+      "creada": "2026-12-22T17:07:05Z",
+      "serie": "empresa",
+      "formato": "carrusel",
+      "titulo": "¿Su empresa se conecta a la oficina por VPN con un cortafuegos Cisco? Fallo de nota 10 ya aprovechado y sin solución temporal: hay que actualizar",
+      "gancho": "Su VPN es la puerta de la oficina. En algunos Cisco, ahora se abre sin llave.",
+      "resumen": "Cisco publicó el 16 de diciembre un aviso sobre CVE-2026-131524, un fallo de gravedad máxima (10,0) en sus cortafuegos Secure Firewall ASA y FTD cuando tienen activada la VPN de acceso remoto (SSL VPN o IKEv2). Un atacante sin credenciales puede ejecutar código y tomar el control del equipo. Cisco sabe que se está aprovechando desde noviembre y no hay medida temporal: solo actualizar. Muchas pymes no saben qué cortafuegos tienen porque lo instaló un proveedor: es el momento de preguntarlo.",
+      "datos_clave": [
+        "Aviso de Cisco cisco-sa-asaftd-vpn-rce-r4rHZ4QV, publicado el 16-12-2026",
+        "CVE-2026-131524, CVSS 3.1: 10,0 (crítica); no requiere autenticación",
+        "Afecta a Cisco Secure Firewall ASA y FTD con VPN de acceso remoto IKEv2 (client-services) o SSL VPN (webvpn) activada",
+        "Impacto: ejecución de código posiblemente como root (control total) o caída del equipo",
+        "Cisco tuvo conocimiento de explotación activa en noviembre de 2026",
+        "No hay soluciones temporales (workarounds): la única medida es actualizar a una versión corregida"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Cisco Security Advisory: cisco-sa-asaftd-vpn-rce-r4rHZ4QV (CVE-2026-131524)",
+          "url": "https://www.cisco.com/c/en/us/support/docs/csa/cisco-sa-asaftd-vpn-rce-r4rHZ4QV.html",
+          "fecha": "2026-12-16"
+        },
+        {
+          "titulo": "CISA añade la vulnerabilidad a su catálogo de fallos explotados (resumen de Cloud Security Alliance)",
+          "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-cisco-asa-ftd-cve-2026-131524-20261219-csa/",
+          "fecha": "2026-12-19"
+        }
+      ],
+      "diapositivas": [
+        {
+          "titulo": "Su VPN es la puerta de la oficina.",
+          "texto": "En algunos cortafuegos Cisco, ahora se abre sin llave."
+        },
+        {
+          "titulo": "Qué ha pasado",
+          "texto": "Cisco avisó el 16 de diciembre de un fallo de gravedad máxima (10 sobre 10) en sus cortafuegos ASA y FTD."
+        },
+        {
+          "titulo": "A quién afecta",
+          "texto": "A los equipos que tienen activada la VPN para conectarse a la oficina desde fuera (SSL VPN o IKEv2)."
+        },
+        {
+          "titulo": "Por qué es grave",
+          "texto": "No hace falta contraseña: un atacante desde internet puede tomar el control del cortafuegos. Y Cisco confirma que ya se está aprovechando."
+        },
+        {
+          "titulo": "No hay atajo",
+          "texto": "Cisco no ofrece ninguna medida temporal. La única solución es actualizar el equipo a una versión corregida."
+        },
+        {
+          "titulo": "Qué hacer hoy",
+          "texto": "1. Pregunte a su informático qué cortafuegos tiene la oficina.\n2. Si es Cisco ASA o FTD con VPN, que lo actualice ya.\n3. Que revise los registros por si hubo accesos extraños."
+        },
+        {
+          "titulo": "¿No sabe qué cortafuegos tiene?",
+          "texto": "Lo revisamos con usted. ¿Hablamos? Escríbanos por mensaje."
+        }
+      ],
+      "caption": "🛡️ Si su empresa teletrabaja o se conecta a la oficina por VPN, esto le interesa.\n\nCisco ha avisado de un fallo de gravedad máxima (10 sobre 10, CVE-2026-131524) en sus cortafuegos Secure Firewall ASA y FTD que tienen activada la VPN de acceso remoto. Un atacante puede tomar el control del equipo desde internet sin necesidad de contraseña, y Cisco confirma que ya se está aprovechando. No hay solución temporal: hay que actualizar.\n\n✅ Pregunte a su proveedor o informático qué cortafuegos tiene su oficina.\n✅ Si es Cisco ASA o FTD con VPN, que lo actualice cuanto antes.\n✅ Pida que revisen los registros de acceso de los últimos días.\n\nMuchas pymes no saben qué equipo protege su red porque lo instaló otro. Si es su caso, le ayudamos a averiguarlo. ¿Hablamos? Escríbanos por mensaje.\n\n#InteraSec #Asturias #Ciberseguridad #Pymes #VPN #Cisco #Teletrabajo #Firewall",
+      "estado": "pendiente"
+    },
     {
       "id": "2026-12-20-pm-1",
       "creada": "2026-12-20T16:55:35Z",
