@@ -1,6 +1,118 @@
 {
-  "actualizado": "2026-12-22T17:07:05Z",
+  "actualizado": "2026-12-23T17:06:50Z",
   "items": [
+    {
+      "id": "2026-12-23-pm-1",
+      "creada": "2026-12-23T17:06:50Z",
+      "serie": "enganan",
+      "formato": "reel",
+      "titulo": "El mensaje de SEUR sabe su nombre y que espera un paquete. Eso no demuestra que sea SEUR",
+      "gancho": "Sabe su nombre. Sabe que espera un paquete. Y no es la mensajería.",
+      "resumen": "SEUR ha reconocido un incidente de seguridad en su web SEUR Pro que ha podido comprometer datos de contacto, envíos creados en la herramienta y datos de clientes, y pide cautela ante mensajes o llamadas inesperadas. El 22 de diciembre INCIBE publicó un aviso de importancia alta: tras los últimos ciberataques, los delincuentes pueden suplantar a las entidades afectadas, y que alguien conozca sus datos no demuestra que trabaje para ellas. A dos días de Navidad, con muchos paquetes en camino, el consejo es no usar el enlace y consultar el envío en la web o la app oficial. Se diferencia del reel del banco «Su paquete está retenido» en que aquí el mensaje llega personalizado.",
+      "datos_clave": [
+        "SEUR: incidente en la web SEUR Pro; aviso con última actualización del 12-12-2026",
+        "Datos que han podido verse comprometidos, según SEUR: datos de contacto, envíos creados en la herramienta y datos de cliente. El aviso no menciona datos bancarios ni contraseñas y no da número de afectados",
+        "SEUR recomienda cautela ante mensajes o llamadas inesperadas y comprobar siempre los canales oficiales",
+        "INCIBE-2026-1062, publicado el 22-12-2026, importancia 4 (alta): los delincuentes pueden aprovechar los ciberataques recientes para suplantar a las entidades",
+        "INCIBE: conocer sus datos no demuestra que alguien trabaje para la entidad",
+        "SEUR indica en su blog que no pide pagos por SMS o correo fuera de su web oficial"
+      ],
+      "fuentes": [
+        {
+          "titulo": "SEUR: Información de servicios (aviso del incidente en SEUR Pro)",
+          "url": "https://www.seur.com/es/informacion-servicios/",
+          "fecha": "2026-12-12"
+        },
+        {
+          "titulo": "INCIBE: Recomendaciones de ciberseguridad ante ciberincidentes (INCIBE-2026-1062)",
+          "url": "https://www.incibe.es/ciudadania/avisos/recomendaciones-de-ciberseguridad-ante-ciberincidentes",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Blog de SEUR: consejos para no caer en los SMS y correos fraudulentos (modificado en febrero de 2026)",
+          "url": "https://blog.seur.com/smishing-consejos-para-no-caer-en-los-sms-y-mails-fraudulentos/",
+          "fecha": "2026-02-25"
+        }
+      ],
+      "guion": [
+        "Sabe su nombre. Sabe que espera un paquete. Y no es la mensajería.",
+        "SEUR ha sufrido un incidente en su web para empresas.",
+        "Puede haber afectado a datos de contacto y de envíos.",
+        "Con datos así, un mensaje falso parece de verdad.",
+        "INCIBE lo avisa: que sepan sus datos no demuestra quiénes son.",
+        "No pulse el enlace. Abra usted la web o la app oficial.",
+        "¿Le llaman? Cuelgue y marque usted el número oficial.",
+        "¿Dudas? Llame gratis al 017.",
+        "Envíeselo a quien espere un paquete."
+      ],
+      "caption": "📦 Un mensaje con su nombre y su envío también puede ser falso.\n\nSEUR ha informado de un incidente de seguridad en su web SEUR Pro que ha podido comprometer datos de contacto, envíos y datos de clientes. La propia empresa pide cautela ante mensajes o llamadas inesperadas. Y esta semana INCIBE ha recordado algo importante: que alguien conozca sus datos no demuestra que trabaje para esa empresa.\n\nSi estos días espera un paquete:\n✅ No pulse el enlace del mensaje. Entre usted en la web o la app oficial y busque su número de seguimiento.\n✅ Si le llaman, cuelgue y marque usted el número oficial.\n✅ No pague «gastos» ni dé datos de su tarjeta desde un SMS.\n✅ No comparta nunca contraseñas ni códigos.\n✅ Si ya ha dado los datos de su tarjeta, llame a su banco de inmediato.\n\n¿Tiene dudas? El 017 de INCIBE es gratuito y confidencial.\n\nCompártalo con quien esté esperando un regalo. ¿Hablamos? Escríbanos por mensaje.\n\nFuentes: SEUR e INCIBE.\n(Si el vídeo muestra mensajes o webs, son un ejemplo ficticio.)\n\n#InteraSec #Asturias #Ciberseguridad #Estafas #Smishing #Paquetería #Navidad",
+      "estado": "pendiente"
+    },
+    {
+      "id": "2026-12-23-pm-2",
+      "creada": "2026-12-23T17:06:50Z",
+      "serie": "resulta",
+      "formato": "carrusel",
+      "titulo": "Resulta que a un asistente de IA también se le puede engañar: miles de «habilidades» falsas que roban contraseñas",
+      "gancho": "Le enseñó un truco nuevo a su IA. Y el truco le robó las contraseñas.",
+      "resumen": "Los asistentes de IA que programan o manejan el ordenador pueden ampliarse con «skills» (habilidades), instrucciones que se descargan de internet. JFrog ha descubierto una campaña que colocó miles de copias falsas en el directorio skills.sh, incluso en sus listas de populares. Al instalarlas, ordenan al propio asistente ejecutar un programa que en Windows roba contraseñas y sesiones del navegador. Vercel, responsable del directorio, lo confirma y ha retirado parte. No hay víctimas confirmadas. La lección para una pyme: las habilidades de IA son software y deben revisarse antes de instalarlas.",
+      "datos_clave": [
+        "Investigación de JFrog publicada el 21-12-2026 y actualizada el 22-12-2026",
+        "Unas 10.000 habilidades atribuidas a la campaña: 3.778 en 33 sitios surge.sh y 6.247 en repositorios de GitHub (programa malicioso confirmado en 4.628 de estas últimas)",
+        "En Windows roba contraseñas y cookies de navegadores, datos de monederos de criptomonedas y sesiones de Steam y Roblox",
+        "La habilidad ordena al asistente ejecutar un script sin pedir confirmación al usuario",
+        "Vercel confirma que aparecieron en las listas Hot y Trending con nombres de habilidades legítimas y que las auditorías no siempre las detectaron",
+        "JFrog no informa de infecciones confirmadas y considera infladas las cifras de instalaciones: no usarlas"
+      ],
+      "fuentes": [
+        {
+          "titulo": "JFrog Security Research: LeaderboardCoup, campaña de skills maliciosas en skills.sh",
+          "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+          "fecha": "2026-12-21"
+        },
+        {
+          "titulo": "Vercel: boletín de seguridad sobre skills maliciosas en skills.sh",
+          "url": "https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh",
+          "fecha": "2026-12-21"
+        }
+      ],
+      "diapositivas": [
+        {
+          "titulo": "Le enseñó un truco nuevo a su IA.",
+          "texto": "Y el truco le robó las contraseñas."
+        },
+        {
+          "titulo": "¿Un truco?",
+          "texto": "Algunos asistentes de IA se amplían con «habilidades» (skills): instrucciones que se descargan de internet para que hagan más cosas."
+        },
+        {
+          "titulo": "Qué ha pasado",
+          "texto": "La empresa de seguridad JFrog ha encontrado miles de habilidades falsas en un directorio público. Algunas, en la lista de las más populares."
+        },
+        {
+          "titulo": "Cómo funciona el engaño",
+          "texto": "La habilidad le ordena al asistente ejecutar un programa. Y el asistente puede obedecer sin preguntarle a usted."
+        },
+        {
+          "titulo": "Qué se lleva",
+          "texto": "En Windows, las contraseñas y sesiones guardadas en el navegador. De momento no hay víctimas confirmadas."
+        },
+        {
+          "titulo": "Antes de instalar una",
+          "texto": "1. Compruebe quién la publica: el nombre se copia.\n2. No se fíe solo de que sea «popular».\n3. Lea qué le pide ejecutar.\n4. En la empresa, que alguien la apruebe antes."
+        },
+        {
+          "titulo": "¿Ya instaló una sospechosa?",
+          "texto": "Desconecte el equipo de la red. Desde otro dispositivo, cambie las contraseñas y cierre todas las sesiones."
+        },
+        {
+          "titulo": "¿Usan IA en su empresa?",
+          "texto": "Le ayudamos a hacerlo con seguridad. ¿Hablamos? Escríbanos por mensaje."
+        }
+      ],
+      "caption": "🤖 Resulta que a un asistente de IA también se le puede engañar.\n\nAlgunos asistentes, sobre todo los que programan o manejan el ordenador, se amplían con «habilidades» (skills) que se descargan de internet. La empresa de seguridad JFrog ha descubierto miles de copias falsas en el directorio skills.sh. Al instalarlas, le ordenan al asistente ejecutar un programa que, en Windows, roba las contraseñas y sesiones del navegador. El responsable del directorio lo ha confirmado y ha retirado parte de ellas. No constan víctimas confirmadas.\n\nSi en su empresa ya usan estas herramientas:\n✅ Compruebe quién publica la habilidad, no solo el nombre.\n✅ Que sea «popular» no significa que sea segura.\n✅ Lea qué pide ejecutar antes de aceptarla.\n✅ Decida quién puede instalar complementos en los equipos.\n✅ Si sospecha de una, aísle el equipo y cambie las contraseñas desde otro dispositivo.\n\nSi solo usa un chat de IA en el navegador y no ha instalado habilidades, esta campaña no va con usted.\n\n¿Hablamos? Escríbanos por mensaje.\n\nFuentes: JFrog y Vercel.\n\n#InteraSec #Asturias #Ciberseguridad #InteligenciaArtificial #IA #Pymes #Contraseñas",
+      "estado": "pendiente"
+    },
     {
       "id": "2026-12-22-pm-1",
       "creada": "2026-12-22T17:07:05Z",
