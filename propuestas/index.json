@@ -1,6 +1,63 @@
 {
-  "actualizado": "2026-12-23T17:06:50Z",
+  "actualizado": "2026-12-25T17:06:38Z",
   "items": [
+    {
+      "id": "2026-12-25-pm-1",
+      "creada": "2026-12-25T17:06:38Z",
+      "serie": "resulta",
+      "formato": "reel",
+      "titulo": "Resulta que el carné del móvil depende de que la DGT funcione: tras el ciberataque, lleve el físico",
+      "gancho": "Le paran en un control. Su carné está en el móvil. Y la app no carga.",
+      "resumen": "El 21 de diciembre la DGT comunicó un incidente de ciberseguridad y avisó de limitaciones temporales en algunos servicios «durante los próximos días», con restablecimiento progresivo y sin fecha. Medios y registros especializados sitúan los problemas en la app miDGT y la sede electrónica, en plena operación de Navidad. El permiso en miDGT vale igual que el físico dentro de España, pero si la app no carga no se puede enseñar: el consejo es llevar el carné y los papeles del coche en la guantera. ANTES DE PUBLICAR: compruebe si miDGT ya funciona; si es así, cambie «la app no carga» por «la app no cargaba». Se diferencia del reel de la multa falsa de la DGT en que aquí el tema es depender solo del móvil.",
+      "datos_clave": [
+        "Comunicado de la DGT (Ministerio del Interior), 21-12-2026: incidente de ciberseguridad y limitaciones temporales en determinados servicios durante los próximos días",
+        "La DGT trabaja con el Centro Criptológico Nacional y el COCS; el restablecimiento será progresivo y no da fecha",
+        "El comunicado no nombra miDGT: que la app y la sede electrónica fallaban lo recogen brechas.es (21-12) y OKDIARIO (23-12)",
+        "La DGT no ha confirmado ni descartado que se hayan visto datos personales: no afirmar que hay robo de datos",
+        "Documentos obligatorios: permiso de conducir, permiso de circulación y tarjeta de ITV. El recibo del seguro no es obligatorio desde 2008 (DGT)",
+        "miDGT tiene la misma validez legal que los documentos físicos, solo para conducir dentro de España (DGT)",
+        "DGT: si recibe el aviso de una multa por correo electrónico, es un fraude"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Ministerio del Interior: comunicado de la DGT sobre el incidente de ciberseguridad",
+          "url": "https://www.interior.gob.es/opencms/es/detalle/articulo/Comunicado-de-la-Direccion-General-de-Trafico-DGT-.",
+          "fecha": "2026-12-21"
+        },
+        {
+          "titulo": "DGT: qué documentación debe llevar en su vehículo",
+          "url": "https://www.dgt.es/nuestros-servicios/tu-vehiculo/documentacion-de-un-vehiculo/que-documentacion-debes-llevar-en-tu-vehiculo",
+          "fecha": "2025-04-04"
+        },
+        {
+          "titulo": "DGT: qué hacer si ha recibido una multa (página sin fecha; se indica la de consulta)",
+          "url": "https://www.dgt.es/nuestros-servicios/multas-y-sanciones/que-hacer-si-has-recibido-una-multa/",
+          "fecha": "2026-12-25"
+        },
+        {
+          "titulo": "brechas.es: ficha del incidente de la DGT (servicios afectados)",
+          "url": "https://brechas.es/brecha/dgt-2026-12-21/",
+          "fecha": "2026-12-21"
+        },
+        {
+          "titulo": "OKDIARIO: cómo acreditar el carné si miDGT falla",
+          "url": "https://okdiario.com/tecnologia/ciberataque-dgt-navidad-como-acreditar-tu-carnet-si-midgt-falla-que-tramites-puedes-hacer-otras-vias-21457604",
+          "fecha": "2026-12-23"
+        }
+      ],
+      "guion": [
+        "Le paran en un control. Su carné está en el móvil. Y la app no carga.",
+        "El 21 de diciembre, la DGT comunicó un ciberincidente.",
+        "Avisó de servicios limitados durante días. En plena Navidad.",
+        "En España, el carné de la app vale igual que el físico.",
+        "Pero solo si puede enseñarlo.",
+        "Lleve hoy en el coche tres papeles: carné, permiso de circulación y ficha de la ITV.",
+        "¿Una multa de la DGT por correo electrónico? Es un fraude.",
+        "Envíeselo a quien viaje estas fiestas."
+      ],
+      "caption": "🚗 Resulta que llevar el carné solo en el móvil tiene un punto débil: que la app funcione.\n\nEl 21 de diciembre la DGT informó de un incidente de ciberseguridad y avisó de limitaciones temporales en algunos servicios. La app miDGT y la sede electrónica han dado problemas estos días. La recuperación será progresiva y la DGT no ha dado fecha. Tampoco ha confirmado que se hayan visto datos personales.\n\nSi va a conducir estas fiestas:\n✅ Lleve el permiso de conducir físico.\n✅ Lleve también el permiso de circulación y la tarjeta de la ITV.\n✅ El recibo del seguro no es obligatorio desde 2008.\n✅ Recuerde: el carné de la app solo sirve para conducir dentro de España.\n✅ ¿Le llega una multa de la DGT por correo electrónico? Es un fraude. No pulse el enlace.\n\nY una idea para su empresa: si algo importante solo está en una app, tenga siempre un plan B.\n\nCompártalo con quien viaje estos días. ¿Hablamos? Escríbanos por mensaje.\n\nFuentes: DGT y Ministerio del Interior; servicios afectados, brechas.es y OKDIARIO.\n(Si el vídeo muestra pantallas de la app, son un ejemplo ficticio.)\n\n#InteraSec #Asturias #Ciberseguridad #DGT #miDGT #Navidad #Conducir",
+      "estado": "pendiente"
+    },
     {
       "id": "2026-12-23-pm-1",
       "creada": "2026-12-23T17:06:50Z",
