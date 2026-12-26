@@ -1,6 +1,173 @@
 {
-  "actualizado": "2026-12-25T17:06:38Z",
+  "actualizado": "2026-12-26T17:02:29Z",
   "items": [
+    {
+      "id": "2026-12-26-pm-1",
+      "creada": "2026-12-26T17:02:29Z",
+      "serie": "empresa",
+      "formato": "carrusel",
+      "titulo": "Su empresa cierra por fiestas; su servidor, no: qué dejar listo antes de irse",
+      "gancho": "Su empresa cierra por fiestas. Su servidor sigue abierto.",
+      "resumen": "El 21 de diciembre la AEPD publicó recomendaciones ante la oleada de ciberataques: ocho medidas para organizaciones, y una es expresamente mantener la capacidad de detección y respuesta en vacaciones. Lo traducimos a una lista que una pyme puede hacer antes de cerrar por Año Nuevo o Reyes. Conviene publicarla antes del 31 de diciembre. Se diferencia de la propuesta del 15-12 (los mensajes falsos que siguen a una brecha) en que esta va de preparar el cierre de la empresa.",
+      "datos_clave": [
+        "AEPD, 21-12-2026: más de 8.800 notificaciones de brechas de datos personales en 2026, frente a 2.765 en 2025",
+        "Solo en noviembre de 2026 recibió 1.767",
+        "Ocho medidas para organizaciones; entre ellas, corregir vulnerabilidades conocidas, cerrar servicios expuestos a internet que no hagan falta, comprobar las copias y garantizar la detección y respuesta en vacaciones",
+        "La AEPD pide que en periodos no laborables haya responsables «con capacidad para adoptar decisiones inmediatas»",
+        "La lista de tareas concretas (apagar equipos, teléfono en papel…) es adaptación de InteraSec, no texto de la AEPD"
+      ],
+      "fuentes": [
+        {
+          "titulo": "AEPD: recomendaciones y recursos para proteger los datos personales (nota de prensa)",
+          "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/la-aepd-publica-recomendaciones-y-recursos-para-proteger-los",
+          "fecha": "2026-12-21"
+        },
+        {
+          "titulo": "AEPD: documento de recomendaciones (PDF, versión de diciembre de 2026; se indica la fecha de la nota)",
+          "url": "https://www.aepd.es/documento/recomendaciones-recursos-proteccion-datos-personales.pdf",
+          "fecha": "2026-12-21"
+        }
+      ],
+      "diapositivas": [
+        {
+          "titulo": "Su empresa cierra por fiestas.",
+          "texto": "Su servidor sigue abierto."
+        },
+        {
+          "titulo": "No es una manía nuestra",
+          "texto": "La Agencia Española de Protección de Datos ha recibido más de 8.800 avisos de brechas de datos en 2026. En 2025 fueron 2.765."
+        },
+        {
+          "titulo": "1. Actualice antes de irse",
+          "texto": "Ordenadores, servidor, router y web. Un fallo sin corregir no espera a que usted vuelva."
+        },
+        {
+          "titulo": "2. Cierre lo que no use",
+          "texto": "¿Accesos remotos que nadie va a necesitar estos días? Desactívelos. ¿Ordenadores encendidos sin motivo? Apáguelos."
+        },
+        {
+          "titulo": "3. Pruebe la copia",
+          "texto": "No basta con tenerla. Recupere hoy un archivo y compruebe que se abre."
+        },
+        {
+          "titulo": "4. Decida quién responde",
+          "texto": "Una persona localizable que pueda tomar decisiones, y el teléfono de su informático a mano. También en festivo."
+        },
+        {
+          "titulo": "¿Lo dejamos listo antes de Reyes?",
+          "texto": "¿Hablamos? Escríbanos por mensaje."
+        }
+      ],
+      "caption": "🔒 Su empresa cierra por fiestas. Su servidor sigue abierto.\n\nLa Agencia Española de Protección de Datos ha recibido más de 8.800 avisos de brechas de datos en 2026, frente a 2.765 en 2025. Entre sus recomendaciones de este mes hay una muy concreta: no bajar la guardia en vacaciones.\n\nAntes de echar la persiana:\n✅ Actualice ordenadores, servidor, router y web.\n✅ Desactive los accesos remotos que nadie vaya a usar.\n✅ Recupere un archivo de su copia de seguridad para comprobar que funciona.\n✅ Deje claro a quién se llama si algo falla en festivo.\n\nGuárdelo para el próximo puente. Le servirá igual.\n\n¿Hablamos? Escríbanos por mensaje.\n\nFuente: AEPD, 21 de diciembre de 2026. La lista es una adaptación nuestra para pymes.\n\n#InteraSec #Asturias #Pymes #Ciberseguridad #CopiasDeSeguridad #AEPD #Navidad",
+      "estado": "pendiente"
+    },
+    {
+      "id": "2026-12-26-pm-2",
+      "creada": "2026-12-26T17:02:29Z",
+      "serie": "enganan",
+      "formato": "reel",
+      "titulo": "«Le llamo de su compañía de la luz»: mire si el número empieza por 400",
+      "gancho": "«Le llamo de su compañía de la luz.» Mire el número. ¿Empieza por 400?",
+      "resumen": "Desde el 17 de octubre las llamadas comerciales deben hacerse desde números que empiecen por 400, y Endesa tiene un buscador para comprobar si un número es suyo: más del 90 % de los que se han consultado no estaban autorizados. Viene al caso porque los medios informan desde el 24-12 de una nueva filtración de datos de clientes de Endesa (nombre, teléfono, correo y DNI) en un proveedor. Esa filtración NO se cita en el guion ni en el texto: solo la conocemos por una carta difundida en prensa, sin comunicado oficial localizado. OJO al editar: no decir «si no es 400, es estafa». Según la CNMC, citada por Xataka, no todas las empresas están obligadas; y las gestiones de un contrato en curso pueden venir de otros números. Se diferencia de los reels del corte de luz y del código por SMS en que enseña a comprobar el número.",
+      "datos_clave": [
+        "Ministerio para la Transformación Digital, 16-10-2026: desde el 17 de octubre las llamadas comerciales deben usar números de nueve cifras que empiecen por 400",
+        "Los números 400 solo sirven para llamar: usted no puede devolver la llamada",
+        "La atención al cliente de un contrato en curso puede llamar desde números cortos, 800, 900 o geográficos",
+        "Endesa, 2-6-2026: más del 90 % de los números comprobados en su buscador no estaban autorizados por la compañía (son números consultados por usuarios, no el total de llamadas)",
+        "Endesa: unos 340.000 usuarios han comprobado un número; sus llamadas comerciales empiezan por 400",
+        "Endesa dice que nunca pide datos personales, financieros o del suministro por teléfono"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Ministerio para la Transformación Digital: las llamadas comerciales, solo desde el prefijo 400",
+          "url": "https://digital.gob.es/comunicacion/notas-prensa/secretaria-estado-telecomunicaciones-e-infraestructuras-digitales/2026/10/a-partir-de-manana-las-llamadas-comerciales-solo-podran-realizar",
+          "fecha": "2026-10-16"
+        },
+        {
+          "titulo": "La Moncloa: las llamadas comerciales deberán usar el prefijo 400",
+          "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/transformacion-digital-y-funcion-publica/paginas/2026/160426-prefijo-400-llamadas-comerciales.aspx",
+          "fecha": "2026-04-16"
+        },
+        {
+          "titulo": "Endesa: más del 90 % de los teléfonos comprobados en su buscador son sospechosos",
+          "url": "https://www.endesa.com/es/prensa/sala-de-prensa/noticias/sector-energetico/telefonos-comprueban-clientes-buscador-sospechosos-fraude-comercial",
+          "fecha": "2026-06-02"
+        },
+        {
+          "titulo": "Endesa: compruebe quién le ha llamado (página sin fecha; se indica la de consulta)",
+          "url": "https://www.endesa.com/es/comprueba-quien-te-ha-llamado",
+          "fecha": "2026-12-26"
+        },
+        {
+          "titulo": "Xataka Smart Home: por qué no todas las empresas usan el 400, según la CNMC",
+          "url": "https://www.xatakahome.com/hogar/sigues-recibiendo-llamadas-comerciales-prefijo-400-tiene-explicacion-este-motivo-expertos-cnmc",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "guion": [
+        "«Le llamo de su compañía de la luz.» Mire el número. ¿Empieza por 400?",
+        "Desde octubre, las grandes eléctricas deben usar ese prefijo para venderle.",
+        "Endesa tiene un buscador para comprobar números.",
+        "Más del 90 % de los consultados no eran suyos.",
+        "¿Le meten prisa o le piden el DNI o la cuenta? Cuelgue.",
+        "Y llame usted al teléfono de su factura.",
+        "Aunque sepan su nombre.",
+        "Envíeselo a sus padres."
+      ],
+      "caption": "📞 «Le llamo de su compañía de la luz.» Antes de seguir hablando, mire el número.\n\nDesde el 17 de octubre, las llamadas para venderle algo deben hacerse desde un número que empiece por 400. No todas las empresas están obligadas, pero las grandes eléctricas sí.\n\nEndesa tiene en su web un buscador para saber si un número es suyo. Más del 90 % de los que han consultado los usuarios no estaban autorizados.\n\nQué hacer:\n✅ ¿Le quieren vender algo y no es un 400? Desconfíe.\n✅ ¿Es un 400? Tampoco dé datos ni códigos por teléfono.\n✅ ¿Le dicen que es por su contrato? Cuelgue y llame usted al número de su factura.\n✅ Que sepan su nombre o su DNI no demuestra que sean su compañía.\n\nEnvíeselo a quien siempre coge el teléfono. ¿Hablamos? Escríbanos por mensaje.\n\nFuentes: Ministerio para la Transformación Digital, Endesa y CNMC (vía Xataka).\n(La llamada del vídeo es un ejemplo ficticio.)\n\n#InteraSec #Asturias #Estafas #Ciberseguridad #Prefijo400 #Luz #Mayores",
+      "estado": "pendiente"
+    },
+    {
+      "id": "2026-12-26-pm-3",
+      "creada": "2026-12-26T17:02:29Z",
+      "serie": "resulta",
+      "formato": "reel",
+      "titulo": "Resulta que una reseña de hace años puede acabar en manos de un desconocido: el caso Yotpo e IKEA",
+      "gancho": "Opinó sobre una estantería en 2024. Hoy un desconocido puede tener su correo.",
+      "resumen": "IKEA ha confirmado una brecha en Yotpo, la empresa externa que gestiona las reseñas de sus productos. Afecta a clientes que opinaron en 2024 o antes: nombre o apodo, correo y datos de la compra reseñada. IKEA dice que sus propios sistemas no se han visto afectados. La curiosidad: al opinar en una tienda, sus datos pueden acabar en otra empresa que usted no conoce. ANTES DE PUBLICAR: los comunicados oficiales que hemos abierto son los de Ingka Group, IKEA Alemania e IKEA Australia; no hemos localizado uno de IKEA España, así que no afirmar que hay clientes españoles afectados.",
+      "datos_clave": [
+        "Ingka Group (mayor franquiciado de IKEA) confirmó el 17-12-2026 una brecha en los sistemas de su proveedor Yotpo",
+        "IKEA Australia, 21-12-2026: puede afectar a quien envió una reseña en 2024 o antes; los sistemas de IKEA no se han visto afectados",
+        "IKEA Alemania: nombre o apodo, correo electrónico e información de la compra reseñada; reseñas hasta el 31-8-2024",
+        "Yotpo (declaración recogida por Euronews): supo del caso el 10 de diciembre y dio el acceso por contenido el 14",
+        "No se ha publicado el número total de afectados",
+        "No consta en los comunicados abiertos que haya clientes de España afectados"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Ingka Group: comunicado sobre el incidente de Yotpo (actualizado el 17-12)",
+          "url": "https://www.ingka.com/newsroom/corporate-statements/third-party-data-security-incident-yotpo/",
+          "fecha": "2026-12-17"
+        },
+        {
+          "titulo": "IKEA Australia: incidente de seguridad de datos de Yotpo",
+          "url": "https://www.ikea.com/au/en/newsroom/corporate-news/yotpo-data-security-incident-and-ikea-australia-pub7c4d0a10/",
+          "fecha": "2026-12-21"
+        },
+        {
+          "titulo": "IKEA Alemania: información sobre el incidente (página sin fecha; se indica la de la copia consultada)",
+          "url": "https://www.ikea.com/de/en/customer-service/latest-information-pubbe033aa0/",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Euronews: datos de clientes de IKEA expuestos en un proveedor",
+          "url": "https://www.euronews.com/2026/12/21/ikea-customers-data-exposed-in-breach-at-third-party-provider",
+          "fecha": "2026-12-21"
+        }
+      ],
+      "guion": [
+        "Opinó sobre una estantería en 2024. Hoy un desconocido puede tener su correo.",
+        "IKEA ha confirmado una brecha de datos.",
+        "Pero no entraron en IKEA.",
+        "Entraron en Yotpo, la empresa que gestiona sus reseñas.",
+        "Allí había nombres, correos y compras de clientes.",
+        "¿Le ofrecen un reembolso por algo que sí compró? No pulse.",
+        "Entre usted en la web de la tienda.",
+        "Y la próxima reseña, con apodo."
+      ],
+      "caption": "⭐ Resulta que, cuando deja una reseña en una tienda, sus datos pueden acabar en otra empresa que usted ni conoce.\n\nIKEA ha confirmado una brecha en Yotpo, el proveedor que gestiona las opiniones de sus productos. Puede afectar a clientes que opinaron en 2024 o antes: nombre o apodo, correo y datos de la compra. IKEA dice que sus propios sistemas no se han visto afectados. En los avisos oficiales que hemos consultado (Alemania y Australia) no se habla de clientes de España.\n\n¿Y el riesgo? Un correo falso que acierta con lo que usted compró.\n\nQué hacer:\n✅ Desconfíe de mensajes inesperados sobre pedidos, reembolsos, garantías o entregas.\n✅ No pulse el enlace: entre usted en la web de la tienda.\n✅ Al opinar, use un apodo y no dé más datos de los necesarios.\n\n¿Tiene tienda online? Revise qué datos de sus clientes guardan las aplicaciones que usa.\n\n¿Hablamos? Escríbanos por mensaje.\n\nFuentes: Ingka Group, IKEA y Euronews.\n(Los mensajes y pantallas del vídeo son un ejemplo ficticio.)\n\n#InteraSec #Asturias #Ciberseguridad #ResultaQue #Reseñas #Privacidad #ComprasOnline",
+      "estado": "pendiente"
+    },
     {
       "id": "2026-12-25-pm-1",
       "creada": "2026-12-25T17:06:38Z",
