@@ -1,6 +1,156 @@
 {
-  "actualizado": "2026-12-26T17:02:29Z",
+  "actualizado": "2026-12-27T17:17:40Z",
   "items": [
+    {
+      "id": "2026-12-27-pm-1",
+      "creada": "2026-12-27T17:17:40Z",
+      "serie": "suyos",
+      "formato": "carrusel",
+      "titulo": "«Podrías ser modelo»: la falsa agencia que escribe a menores por TikTok",
+      "gancho": "«Podrías ser modelo.» Se lo dicen a su hija por TikTok. Y no es una agencia.",
+      "resumen": "INCIBE publicó el 23 de diciembre un caso real del 017: una adolescente recibió por TikTok una oferta de trabajo de una supuesta agencia de modelos, que después la llevó a Snapchat. Estas suplantaciones se usan para captar a menores y pedirles imágenes inapropiadas. Es muy actual: hoy, 27 de diciembre, la prensa cuenta que la Guardia Civil ha detenido en Teruel a un hombre por un engaño parecido. Esa detención NO se cita en las diapositivas ni en el texto, porque no he localizado la nota oficial. OJO: la ficha completa del caso de INCIBE no se pudo abrir; los datos salen de la entradilla de su listado oficial. Conviene leer la ficha antes de publicar. Tema sensible: usar imágenes neutras, sin menores.",
+      "datos_clave": [
+        "INCIBE, caso real del 017 publicado el 23-12-2026: falsa agencia de modelos que pide fotografías a una menor",
+        "El contacto empezó en TikTok con una oferta de trabajo y pasó a Snapchat",
+        "INCIBE advierte de que suplantar a agencias de modelos puede servir para captar a menores y pedirles imágenes inapropiadas",
+        "Pautas de INCIBE ante el grooming: calma y apoyo sin culpar, no borrar contenidos ni perfiles, no contactar con el acosador, no ceder al chantaje y denunciar",
+        "El 017 es gratuito y confidencial",
+        "Las señales de la diapositiva 4 y la frase para hablarlo en casa son consejo de InteraSec, no texto de INCIBE"
+      ],
+      "fuentes": [
+        {
+          "titulo": "INCIBE: casos reales del 017 (listado; caso «Una falsa agencia de modelos solicita fotografías a una menor en redes sociales»)",
+          "url": "https://www.incibe.es/index.php/linea-de-ayuda-en-ciberseguridad/casos-reales",
+          "fecha": "2026-12-23"
+        },
+        {
+          "titulo": "INCIBE Menores: grooming, prevención y cómo actuar (página sin fecha; se indica la de consulta)",
+          "url": "https://www.incibe.es/menores/tematicas/grooming",
+          "fecha": "2026-12-27"
+        }
+      ],
+      "diapositivas": [
+        {
+          "titulo": "«Podrías ser modelo.»",
+          "texto": "Se lo dicen a su hija por TikTok. Y no es una agencia."
+        },
+        {
+          "titulo": "Un caso real",
+          "texto": "Una adolescente recibió por TikTok una oferta de trabajo de una supuesta agencia de modelos. Después la llevaron a Snapchat. Lo cuenta INCIBE, que lo atendió en el 017."
+        },
+        {
+          "titulo": "Lo que buscan",
+          "texto": "INCIBE avisa: hacerse pasar por una agencia puede servir para captar a menores y pedirles imágenes inapropiadas."
+        },
+        {
+          "titulo": "3 señales para desconfiar",
+          "texto": "1. La oferta llega sin haberla buscado.\n2. Le piden seguir en otra aplicación.\n3. Le piden fotos y que no se lo cuente a sus padres."
+        },
+        {
+          "titulo": "Dígaselo hoy en casa",
+          "texto": "«Si alguien te ofrece trabajo o te pide fotos, enséñamelo. No me voy a enfadar.»"
+        },
+        {
+          "titulo": "Si ya ha pasado",
+          "texto": "Calma, y sin culpar. No borre nada: los mensajes son pruebas. No escriba usted al acosador. No ceda al chantaje. Y denuncie."
+        },
+        {
+          "titulo": "¿Dudas? Llame al 017",
+          "texto": "Es gratuito y confidencial. Y si quiere revisar los ajustes del móvil de sus hijos, ¿hablamos? Escríbanos por mensaje."
+        }
+      ],
+      "caption": "«Podrías ser modelo.» Un mensaje así por TikTok puede hacer mucha ilusión a una adolescente. Y puede no venir de ninguna agencia.\n\nINCIBE ha contado un caso real atendido en el 017: a una menor le llegó una oferta de una supuesta agencia de modelos por TikTok y después la llevaron a Snapchat. Este engaño puede servir para captar a menores y pedirles imágenes inapropiadas.\n\nQué puede hacer usted:\n✅ Hable de ello en casa antes de que ocurra.\n✅ Acuerden una regla: ninguna oferta se contesta sin enseñársela a un adulto.\n✅ Si ya ha pasado, calma y sin culpar. Guarde los mensajes, no conteste al acosador y denuncie.\n✅ El 017 de INCIBE es gratuito y confidencial.\n\nEnvíeselo a otra familia con hijos adolescentes.\n\n¿Hablamos? Escríbanos por mensaje.\n\nFuente: INCIBE, 23 de diciembre de 2026.\n\n#InteraSec #Asturias #Familias #Adolescentes #TikTok #SeguridadDigital #017",
+      "estado": "pendiente"
+    },
+    {
+      "id": "2026-12-27-pm-2",
+      "creada": "2026-12-27T17:17:40Z",
+      "serie": "resulta",
+      "formato": "reel",
+      "titulo": "Resulta que Linux tuvo una puerta trasera un año, con la clave escondida en un mensaje de error",
+      "gancho": "Un mensaje de error escondía una puerta trasera. Llevaba ahí un año.",
+      "resumen": "El 24 de diciembre se hizo público que anacron, un pequeño programa de Linux que lanza tareas programadas, llevaba desde diciembre de 2025 una puerta trasera en las versiones distribuidas por Debian y derivados. Permitía ejecutar un archivo secreto con control total del equipo. Lo encontró un investigador de Google revisando paquetes, y ya está corregido. OJO al editar: no decir «todos los Linux» ni «le han hackeado». Las versiones estables de Debian (12 y 13) y las LTS de Ubuntu no están afectadas; sí Ubuntu 26.10. No se conoce al autor ni hay ataques confirmados.",
+      "datos_clave": [
+        "CVE-2026-159651, comunicado en la lista oss-security el 24-12-2026 por Charlie Schaezlein (Google, según The Hacker News)",
+        "Presente «desde diciembre de 2025»; versiones 2.3-46 a 2.3-53 de anacron",
+        "Ejecuta como administrador un archivo de 4 KB que coincida con una huella secreta; nadie sabe qué contenía ese archivo",
+        "La huella iba oculta dentro de un mensaje de error (Tenable y The Hacker News)",
+        "Corregido en Debian 2.3-53.1 y en Ubuntu 26.10 con 2.3-50ubuntu1.1",
+        "No afectados: Debian 12 y 13; Ubuntu 24.04 LTS y 26.04 LTS",
+        "En general exige acceso previo al equipo; no hay explotación conocida, aunque no se puede descartar"
+      ],
+      "fuentes": [
+        {
+          "titulo": "oss-security: «backdoor in upstream anacron since Dec 2025» (respuesta de Debian, con el aviso original citado)",
+          "url": "https://www.openwall.com/lists/oss-security/2026/12/24/20",
+          "fecha": "2026-12-24"
+        },
+        {
+          "titulo": "Debian Security Tracker: CVE-2026-159651 (se indica la fecha de consulta)",
+          "url": "https://security-tracker.debian.org/tracker/CVE-2026-159651",
+          "fecha": "2026-12-27"
+        },
+        {
+          "titulo": "Tenable: preguntas frecuentes sobre la puerta trasera de anacron (se indica la fecha de consulta)",
+          "url": "https://www.tenable.com/blog/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor",
+          "fecha": "2026-12-27"
+        },
+        {
+          "titulo": "The Hacker News: Google Uncovers Linux Backdoor Hidden in Anacron",
+          "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+          "fecha": "2026-12-25"
+        }
+      ],
+      "guion": [
+        "Un mensaje de error escondía una puerta trasera. Llevaba ahí un año.",
+        "Estaba en un pequeño programa de algunas versiones de Linux.",
+        "Quien tuviera el archivo secreto podía controlar el equipo entero.",
+        "¿Qué archivo? Nadie lo sabe. Y tampoco quién lo hizo.",
+        "Lo encontró un investigador de Google, revisando programas.",
+        "Ya está corregido. Pero solo si usted actualiza.",
+        "¿Tiene un equipo con Ubuntu 26.10? Actualícelo hoy.",
+        "¿No sabe qué lleva su servidor? Pregúntelo. ¿Hablamos?"
+      ],
+      "caption": "Resulta que un pequeño programa de Linux llevaba un año con una puerta trasera. Y la clave estaba escondida… en un mensaje de error. 🐧\n\nEl programa se llama anacron y sirve para lanzar tareas programadas. Alguien coló en él un código que permitía tomar el control del equipo con un archivo secreto. Se hizo público el 24 de diciembre y ya está corregido. No se sabe quién fue, y no hay ataques conocidos.\n\n¿Le afecta?\n✅ Ubuntu 26.10 y las versiones de prueba de Debian: actualice.\n✅ Debian 12 y 13, y Ubuntu 24.04 y 26.04 LTS: no están afectados.\n✅ ¿No sabe qué sistema lleva su servidor? Pregúnteselo a su informático. Es una buena pregunta para empezar el año.\n\n¿Hablamos? Escríbanos por mensaje.\n\nFuentes: oss-security y Debian (CVE-2026-159651).\n\n#InteraSec #Asturias #Linux #Ubuntu #Ciberseguridad #Curiosidades #Actualizaciones",
+      "estado": "pendiente"
+    },
+    {
+      "id": "2026-12-27-pm-3",
+      "creada": "2026-12-27T17:17:40Z",
+      "serie": "enganan",
+      "formato": "reel",
+      "titulo": "Le regalan un piano de 20.000 €. Solo tiene que pagar 4.000 € de transporte",
+      "gancho": "Le regalan un piano de 20.000 euros. Y es una estafa.",
+      "resumen": "Caso real del 017 de INCIBE: una asociación artística recibió un correo de la supuesta viuda de un músico conocido que quería donarles un piano de cola. Después les pedían 4.000 € de transporte, y rechazaron que fueran a recogerlo en persona. No es noticia de estos dos días (INCIBE lo publicó el 3 de noviembre), pero no estaba cubierto, está confirmado en la fuente y encaja con asociaciones, bandas y escuelas de música. Se diferencia de la lotería falsa en que aquí el cebo es una donación.",
+      "datos_clave": [
+        "INCIBE, caso real del 017, publicado el 03-11-2026",
+        "Correo de una mujer que decía que su marido, artista conocido y recién fallecido, quería donar un piano de cola valorado en 20.000 €",
+        "Pedían 4.000 € de transporte a través de la web de una empresa externa",
+        "La asociación propuso recogerlo en persona y el remitente se negó sin dar explicaciones claras",
+        "INCIBE no dice que se llegara a pagar: es un intento de fraude",
+        "El 017 atiende todos los días, de 8:00 a 23:00"
+      ],
+      "fuentes": [
+        {
+          "titulo": "INCIBE: Intento de fraude a una asociación con la supuesta donación de un piano",
+          "url": "https://www.incibe.es/linea-de-ayuda-en-ciberseguridad/casos-reales/intento-de-fraude-una-asociacion-con-la-supuesta-donacion-de-un-piano",
+          "fecha": "2026-11-03"
+        }
+      ],
+      "guion": [
+        "Le regalan un piano de 20.000 euros. Y es una estafa.",
+        "Le pasó a una asociación artística.",
+        "Un correo de una viuda: su marido, músico, quería donarles su piano de cola.",
+        "Solo había que pagar el transporte: 4.000 euros.",
+        "«Vamos nosotros a recogerlo.» Y dijeron que no.",
+        "Ahí estaba la trampa: no había piano.",
+        "Si para recibir un regalo tiene que pagar antes, no es un regalo.",
+        "¿Dudas? Llame gratis al 017.",
+        "Envíeselo a su asociación."
+      ],
+      "caption": "🎹 Un piano de cola de 20.000 € gratis. Solo hay que pagar el transporte: 4.000 €.\n\nEs un caso real que ha contado INCIBE. Una asociación artística recibió un correo de la supuesta viuda de un músico conocido, que quería donarles su piano. Cuando propusieron ir a recogerlo en persona, les dijeron que no, sin explicar por qué.\n\nEl piano cambia, el truco no: mañana puede ser un ordenador, un mueble o una herencia.\n\n✅ No pague por adelantado para recibir un regalo.\n✅ Ofrezca recogerlo usted. Si se niegan, desconfíe.\n✅ Compruebe quién escribe por otra vía, no contestando al correo.\n✅ Guarde los mensajes y, si ha pagado, avise a su banco y denuncie.\n✅ ¿Dudas? 017 de INCIBE, gratuito, todos los días de 8 a 23 h.\n\nEnvíeselo a quien lleve las cuentas de su asociación, su banda o su club.\n\n¿Hablamos? Escríbanos por mensaje.\n\nFuente: INCIBE, 3 de noviembre de 2026.\n\n#InteraSec #Asturias #Estafas #Asociaciones #Musica #INCIBE #017",
+      "estado": "pendiente"
+    },
     {
       "id": "2026-12-26-pm-1",
       "creada": "2026-12-26T17:02:29Z",
