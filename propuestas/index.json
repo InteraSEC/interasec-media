@@ -1,6 +1,148 @@
 {
-  "actualizado": "2026-12-27T17:17:40Z",
+  "actualizado": "2026-12-28T17:07:58Z",
   "items": [
+    {
+      "id": "2026-12-28-pm-1",
+      "creada": "2026-12-28T17:07:58Z",
+      "serie": "empresa",
+      "formato": "carrusel",
+      "titulo": "¿Controla las impresiones con PaperCut? El fabricante confirma ataques: ciérrelo a internet y actualice",
+      "gancho": "El programa que controla su impresora puede ser la puerta de entrada.",
+      "resumen": "PaperCut, un programa para gestionar impresoras y fotocopiadoras, avisó el 24 de diciembre de ataques dirigidos contra servidores PaperCut NG y MF accesibles desde internet. Las versiones que lo corrigen (26.0.8 y 25.0.15) estaban anunciadas para el 29 de diciembre a las 00:00, hora peninsular. ANTES DE PUBLICAR: compruebe en la web de PaperCut que ya han salido, porque al redactar esto aún no se habían publicado, ni tampoco los códigos CVE. Interesa solo a quien use este programa; por eso la última parte vale para cualquier oficina con fotocopiadora en red.",
+      "datos_clave": [
+        "PaperCut, aviso del 24-12-2026: conoce ataques dirigidos contra servidores NG/MF accesibles desde internet",
+        "Versiones con la corrección: 26.0.8 y 25.0.15, programadas para el 28-12-2026 a las 23:00 UTC (29-12, 00:00 en la Península)",
+        "La 26.0.7 y la 25.0.14 no bastan; la 24 y anteriores no tendrán parche y hay que pasar a la 26",
+        "No afecta a PaperCut Hive, Pocket, Mobility Print ni Print Deploy",
+        "Mientras tanto: bloquear el acceso desde internet, también a través de proxy inverso. Cambiar el puerto no sirve",
+        "Señales de intrusión: administradores desconocidos, archivos extraños en server/lib-ext, server.log borrado o modificado, reinicios sin explicación",
+        "Sin CVE publicados a 28-12-2026 por la tarde"
+      ],
+      "fuentes": [
+        {
+          "titulo": "PaperCut: Advance notice, NG/MF security update scheduled for 29 December 2026",
+          "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/",
+          "fecha": "2026-12-24"
+        },
+        {
+          "titulo": "Tenable: preguntas frecuentes sobre los fallos de PaperCut NG/MF (actualizado el 25-12)",
+          "url": "https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities",
+          "fecha": "2026-12-24"
+        }
+      ],
+      "diapositivas": [
+        {
+          "titulo": "El programa que controla su impresora",
+          "texto": "puede ser la puerta de entrada a su empresa."
+        },
+        {
+          "titulo": "Qué ha pasado",
+          "texto": "PaperCut sirve para controlar quién imprime y cuánto. El fabricante ha confirmado ataques contra servidores PaperCut NG y MF que se ven desde internet."
+        },
+        {
+          "titulo": "1. Pregunte si lo tiene",
+          "texto": "Puede que lo instalara quien le lleva las fotocopiadoras. Pregúntele a esa empresa o a su informático."
+        },
+        {
+          "titulo": "2. Ciérrelo a internet",
+          "texto": "El servidor de impresión no debería abrirse desde fuera. Si alguien lo necesita a distancia, por VPN. Cambiar el puerto no sirve."
+        },
+        {
+          "titulo": "3. Actualice",
+          "texto": "Las versiones que lo corrigen son la 26.0.8 y la 25.0.15. Si tiene la 24 o una anterior, no habrá parche: hay que pasar a la 26."
+        },
+        {
+          "titulo": "4. Mire si ya han entrado",
+          "texto": "Administradores que nadie reconoce, reinicios sin explicación o registros borrados. Si ve algo así, no lo toque y llame a su informático."
+        },
+        {
+          "titulo": "¿No usa PaperCut?",
+          "texto": "Compruebe igualmente que su fotocopiadora no se puede abrir desde internet. ¿Hablamos? Escríbanos por mensaje."
+        }
+      ],
+      "caption": "🖨️ El programa que controla su impresora puede ser la puerta de entrada a su empresa.\n\nPaperCut, un programa para gestionar impresoras y fotocopiadoras, ha confirmado ataques contra servidores de sus versiones NG y MF accesibles desde internet.\n\nSi lo usa, o no está seguro:\n✅ Pregunte a su informático o a la empresa que le lleva las fotocopiadoras.\n✅ Cierre el acceso desde internet. Si hace falta entrar desde fuera, por VPN.\n✅ Actualice a la 26.0.8 o a la 25.0.15. La 24 y anteriores no tendrán parche.\n✅ Revise si hay administradores que nadie reconoce.\n\nPaperCut Hive, Pocket, Mobility Print y Print Deploy no están afectados, según el fabricante.\n\nGuárdelo y envíeselo a quien lleve la informática de su empresa.\n\n¿Hablamos? Escríbanos por mensaje.\n\nFuente: PaperCut, aviso del 24 de diciembre de 2026.\n\n#InteraSec #Asturias #Pymes #Ciberseguridad #PaperCut #Impresoras #Actualizaciones",
+      "estado": "pendiente"
+    },
+    {
+      "id": "2026-12-28-pm-2",
+      "creada": "2026-12-28T17:07:58Z",
+      "serie": "resulta",
+      "formato": "reel",
+      "titulo": "Resulta que un pago a un estafador a veces se puede frenar, aunque ya haya salido del país",
+      "gancho": "Pagaron 42 millones a un estafador. Y recuperaron casi todo.",
+      "resumen": "INTERPOL publicó el 21 de diciembre los resultados de la operación HAECHI VII, con España entre los 48 participantes. Uno de los casos: una empresa de Singapur pagó a un falso proveedor y se recuperaron cerca de 13 millones de dólares gracias a I-GRIP, su sistema para frenar pagos entre países. El reel cuenta el caso más claro de ese sistema, el de 2024, porque tiene la cronología completa. En el banco ya está la factura con el IBAN cambiado; aquí el ángulo es otro: qué hacer cuando ya se ha pagado. No prometa que el dinero siempre vuelve: son casos excepcionales.",
+      "datos_clave": [
+        "Caso de 2024 (INTERPOL, 06-08-2024): una empresa de Singapur transfirió 42,3 millones de dólares el 19 de julio a un falso proveedor",
+        "El correo venía de una dirección casi igual a la auténtica",
+        "Lo descubrió y denunció el 23 de julio; se retuvieron 39 millones y después se recuperaron más de 2 millones",
+        "I-GRIP funciona desde 2022 y usa la red policial de INTERPOL, de 196 países",
+        "HAECHI VII (21-12-2026, datos provisionales): 5.760 sospechosos identificados, unos 142 millones de dólares incautados y unas 163.000 cuentas bloqueadas",
+        "España figura en la lista de 48 participantes",
+        "La lista de pasos (banco, denuncia, 017) es consejo de InteraSec, no texto de INTERPOL"
+      ],
+      "fuentes": [
+        {
+          "titulo": "INTERPOL: International effort to tackle financial crime seizes USD 142 million in assets",
+          "url": "https://www.interpol.int/en/News-and-Events/News/2026/International-effort-to-tackle-financial-crime-seizes-USD-142-million-in-assets",
+          "fecha": "2026-12-21"
+        },
+        {
+          "titulo": "INTERPOL: Police recover over USD 40 million from international email scam",
+          "url": "https://www.interpol.int/en/News-and-Events/News/2024/Police-recover-over-USD-40-million-from-international-email-scam",
+          "fecha": "2024-08-06"
+        }
+      ],
+      "guion": [
+        "Pagaron 42 millones a un estafador. Y recuperaron casi todo.",
+        "Una empresa de Singapur recibió un correo de su proveedor.",
+        "La dirección era casi igual. Casi.",
+        "Cuatro días después descubrieron el engaño y denunciaron.",
+        "La policía avisó a INTERPOL, que tiene un sistema para frenar pagos entre países.",
+        "Retuvieron 39 millones de dólares.",
+        "No siempre sale bien. Pero cada hora cuenta.",
+        "¿Ha pagado a quien no era? Llame a su banco y denuncie ya.",
+        "Guárdelo. Ojalá no lo necesite."
+      ],
+      "caption": "💸 Resulta que un pago a un estafador a veces se puede frenar, aunque ya haya salido del país.\n\nEn 2024, una empresa de Singapur transfirió 42,3 millones de dólares a un falso proveedor. El correo venía de una dirección casi idéntica a la buena. Lo descubrieron cuatro días después, denunciaron y se retuvieron 39 millones antes de que desaparecieran.\n\nFue posible gracias a I-GRIP, un sistema de INTERPOL para frenar pagos fraudulentos entre países. No siempre funciona, y por eso importa no perder tiempo.\n\nSi su empresa ha pagado a quien no era:\n1️⃣ Llame a su banco y pida que intenten anular o retener la transferencia.\n2️⃣ Denuncie ante la Policía Nacional o la Guardia Civil, con el justificante y los correos.\n3️⃣ No borre nada.\n4️⃣ ¿Dudas? 017 de INCIBE, gratuito.\n\nY antes de pagar a una cuenta nueva, llame al proveedor al teléfono de siempre, no al que venga en el correo.\n\nGuárdelo y envíeselo a quien haga los pagos en su empresa.\n\n¿Hablamos? Escríbanos por mensaje.\n\nFuente: INTERPOL, 6 de agosto de 2024 y 21 de diciembre de 2026.\n\n#InteraSec #Asturias #Pymes #Estafas #INTERPOL #Transferencias #Ciberseguridad",
+      "estado": "pendiente"
+    },
+    {
+      "id": "2026-12-28-pm-3",
+      "creada": "2026-12-28T17:07:58Z",
+      "serie": "enganan",
+      "formato": "reel",
+      "titulo": "Buscó en Google el teléfono de su aerolínea y le contestó un estafador",
+      "gancho": "Buscó el teléfono de su aerolínea. Le contestó un estafador.",
+      "resumen": "Caso real del 017 de INCIBE: una mujer quería cambiar un vuelo, buscó el teléfono en Google y llamó a un número falso con prefijo 91. Le hicieron instalar una app de control remoto, y un cambio de 51 € acabó en un cargo de 510 €. NO es noticia de estos días: INCIBE lo publicó el 2 de enero de 2024. Lo proponemos porque encaja con los viajes de Navidad, está confirmado en la fuente y no estaba cubierto: en las otras estafas telefónicas del banco le llaman a usted; aquí llama usted.",
+      "datos_clave": [
+        "INCIBE, caso real del 017, publicado el 02-01-2024",
+        "El número aparecía en el buscador, con prefijo 91, como si fuera de una aerolínea española",
+        "Le hicieron instalar una app que daba control remoto de la pantalla",
+        "El cambio costaba 51 €; con la excusa de un fallo técnico le hicieron añadir un cero: 510 €",
+        "También le pidieron foto del DNI y un segundo pago por «impuestos», al que se negó",
+        "Consejo de INCIBE: buscar los datos de contacto solo en la web oficial"
+      ],
+      "fuentes": [
+        {
+          "titulo": "INCIBE: Suplantación del teléfono de una compañía aérea en un buscador para realizar fraude",
+          "url": "https://www.incibe.es/linea-de-ayuda-en-ciberseguridad/casos-reales/suplantacion-del-telefono-de-una-compania-aerea-en-un-buscador-para-realizar-fraude",
+          "fecha": "2024-01-02"
+        }
+      ],
+      "guion": [
+        "Buscó el teléfono de su aerolínea. Le contestó un estafador.",
+        "Quería cambiar un vuelo y lo buscó en Google.",
+        "Salía un número con prefijo 91. Parecía el bueno.",
+        "«Instale esta aplicación y se lo cambiamos: 51 euros.»",
+        "«Hay un fallo. Añada un cero.»",
+        "Le cobraron 510.",
+        "La aplicación les dejaba controlar su pantalla.",
+        "El teléfono, siempre desde la web oficial.",
+        "Envíeselo a quien viaje estos días."
+      ],
+      "caption": "✈️ Buscó en Google el teléfono de su aerolínea. Le contestó un estafador.\n\nEs un caso real que contó INCIBE. Una mujer quería cambiar un vuelo y llamó al número que encontró en el buscador. Le hicieron instalar una aplicación que daba control de su pantalla. El cambio costaba 51 €, pero «por un fallo técnico» tenía que añadir un cero. Le cobraron 510 €. Después le pidieron más, y ahí colgó.\n\nAquí no le llaman a usted: llama usted. Por eso cuesta más desconfiar.\n\n✅ Busque el teléfono en la web o la app oficial de la compañía, o en su reserva.\n✅ No instale nada que le pidan por teléfono.\n✅ No envíe fotos de su DNI.\n✅ Si ya ha pagado, llame a su banco, anule la tarjeta, guarde las pruebas y denuncie.\n✅ ¿Dudas? 017 de INCIBE, gratuito.\n\nEnvíeselo a quien viaje estos días.\n\n¿Hablamos? Escríbanos por mensaje.\n\nFuente: INCIBE, caso real publicado el 2 de enero de 2024.\n\n#InteraSec #Asturias #Estafas #Viajes #Vuelos #INCIBE #017",
+      "estado": "pendiente"
+    },
     {
       "id": "2026-12-27-pm-1",
       "creada": "2026-12-27T17:17:40Z",
