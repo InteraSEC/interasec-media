@@ -1,6 +1,116 @@
 {
-  "actualizado": "2026-12-28T17:07:58Z",
+  "actualizado": "2026-12-29T17:11:28Z",
   "items": [
+    {
+      "id": "2026-12-29-pm-1",
+      "creada": "2026-12-29T17:11:28Z",
+      "serie": "suyos",
+      "formato": "reel",
+      "titulo": "Llamaron a la puerta de su madre y firmó una compra: por norma general, tiene 30 días para echarse atrás",
+      "gancho": "Su madre abrió la puerta. Y firmó un colchón que no quería.",
+      "resumen": "La Policía Nacional avisa en Navarra de un aumento de estafas y ventas agresivas a personas mayores: falsos comerciales o técnicos que entran en casa y presionan para firmar. Lo que pocas familias saben es que la ley amplía de 14 a 30 días naturales el plazo para desistir cuando la venta nace de una visita a domicilio no solicitada. Nota para revisión: no se ha localizado la nota oficial de la Policía, solo su aviso recogido por un medio; los plazos sí están contrastados con el BOE y con Consumo. La escena de la madre es un ejemplo ficticio.",
+      "datos_clave": [
+        "Aviso de la Policía Nacional en Navarra, publicado el 29/12/2026 (sin cifras de casos)",
+        "Productos citados en el aviso: libros, enciclopedias, colchones y productos de salud",
+        "Plazo general para desistir: 14 días naturales; 30 si la visita a domicilio no fue solicitada (art. 102)",
+        "En compras de bienes el plazo cuenta desde la entrega; en servicios, desde la firma (art. 104)",
+        "Si no le informaron de este derecho, el plazo se alarga hasta 12 meses más (art. 105)",
+        "Hay excepciones, como productos a medida o precintados por higiene ya abiertos"
+      ],
+      "fuentes": [
+        {
+          "titulo": "BOE: Real Decreto Legislativo 1/2007, Ley General para la Defensa de los Consumidores y Usuarios (texto consolidado), arts. 102, 104, 105 y 107",
+          "url": "https://boe.es/buscar/epub/2007/BOE-A-2007-20555-consolidado.epub",
+          "fecha": "2007-11-30"
+        },
+        {
+          "titulo": "Ministerio de Consumo, Centro Europeo del Consumidor: folleto sobre el derecho de desistimiento",
+          "url": "https://portal-cec.consumo.gob.es/sites/default/files/documentos/FOLLETO_DERECHO_DESISTIMIENTO_JULIO_2026.pdf",
+          "fecha": "2026-07-01"
+        },
+        {
+          "titulo": "Navarra Información: la Policía Nacional detecta un aumento de estafas, coacciones y ventas agresivas a personas mayores",
+          "url": "https://www.navarrainformacion.es/2026/12/29/la-policia-nacional-detecta-un-aumento-de-estafas-coacciones-y-ventas-agresivas-dirigidas-a-personas-mayores-en-navarra/",
+          "fecha": "2026-12-29"
+        }
+      ],
+      "guion": [
+        "Su madre abrió la puerta. Y firmó un colchón que no quería.",
+        "La Policía Nacional avisa en Navarra: suben las ventas agresivas a mayores.",
+        "Entran como comerciales o técnicos y meten prisa para firmar.",
+        "Pero firmar no siempre es definitivo.",
+        "Si nadie pidió esa visita, la ley da treinta días para echarse atrás.",
+        "Hágalo por escrito y guarde una prueba.",
+        "Hay excepciones: revise el contrato cuanto antes.",
+        "Y una regla en casa: en la puerta no se firma nada."
+      ],
+      "caption": "Su madre abrió la puerta y acabó firmando una compra que no quería (ejemplo ficticio).\n\nLa Policía Nacional ha avisado en Navarra de un aumento de estafas y ventas agresivas a personas mayores. Se presentan como comerciales o técnicos, entran en casa y presionan para firmar.\n\nLo que conviene saber:\n📅 Si la visita no fue solicitada, el plazo para desistir es, por norma general, de 30 días naturales. En el resto de casos, 14.\n📦 En la compra de un producto cuenta desde que lo recibe. En un servicio, desde que firma.\n✍️ Comuníquelo por escrito y guarde una prueba del envío.\n⚠️ Hay excepciones, como los productos a medida o los precintados por higiene ya abiertos.\n\nY para evitarlo: no deje entrar a nadie sin acreditarse, no firme en el momento y no dé datos bancarios en la puerta. Si cree que es una estafa, avise a su banco y denuncie.\n\nFuentes: Ley de Consumidores (BOE), Ministerio de Consumo y aviso de la Policía Nacional recogido por Navarra Información.\n\nCompártalo con su familia. ¿Hablamos? Escríbanos por mensaje.\n\n#InteraSec #Asturias #ProtejaALosSuyos #Mayores #Estafas #Consumo",
+      "estado": "pendiente"
+    },
+    {
+      "id": "2026-12-29-pm-2",
+      "creada": "2026-12-29T17:11:28Z",
+      "serie": "resulta",
+      "formato": "carrusel",
+      "titulo": "Resulta que Kodak vuelve a fabricar microfilm, y los ciberataques son parte del motivo",
+      "gancho": "Kodak vuelve a fabricar microfilm. En 2026.",
+      "resumen": "Kodak anunció el 8 de diciembre que recupera el microfilm para conservar documentos importantes y combinar copia analógica y digital frente a ciberataques y pérdidas de datos. La lección para una pyme no es comprar microfilm: es tener algo que no dependa de la red, como una copia desconectada y el plan de emergencia impreso, tal y como recomienda la agencia estadounidense CISA.",
+      "datos_clave": [
+        "Anuncio de Kodak: 8 de diciembre de 2026",
+        "Duración declarada por el fabricante: 500 años, si se procesa y guarda con criterios de archivo",
+        "Disponible en todo el mundo a partir de 2027, a través de la firma británica Genus",
+        "CISA recomienda copias de seguridad cifradas y sin conexión, y probarlas con regularidad",
+        "CISA recomienda tener el plan de respuesta a incidentes también en papel"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Kodak: Kodak Revives Microfilm for Long-Term Records Preservation",
+          "url": "https://investor.kodak.com/news-releases/news-release-details/kodak-revives-microfilm-long-term-records-preservation",
+          "fecha": "2026-12-08"
+        },
+        {
+          "titulo": "CISA: #StopRansomware Guide",
+          "url": "https://www.cisa.gov/stopransomware/ransomware-guide",
+          "fecha": "2023-10-01"
+        }
+      ],
+      "diapositivas": [
+        {
+          "titulo": "Kodak vuelve a fabricar microfilm. En 2026.",
+          "texto": "Y los ciberataques son parte del motivo."
+        },
+        {
+          "titulo": "¿Qué es?",
+          "texto": "Película con documentos fotografiados en tamaño diminuto. Se leen con luz y aumento."
+        },
+        {
+          "titulo": "¿Por qué ahora?",
+          "texto": "Kodak propone combinar archivo digital y analógico para protegerse mejor de ciberataques y pérdidas de datos."
+        },
+        {
+          "titulo": "500 años",
+          "texto": "Es lo que dura según Kodak, si se procesa y se guarda en condiciones de archivo. Sin actualizaciones ni consumo eléctrico constante."
+        },
+        {
+          "titulo": "Usted no necesita microfilm",
+          "texto": "Necesita la misma idea: algo que siga ahí cuando la red no esté."
+        },
+        {
+          "titulo": "1. Una copia desconectada",
+          "texto": "Muchos programas de secuestro buscan las copias accesibles para borrarlas o cifrarlas. Guarde una cifrada y sin conexión, y pruébela."
+        },
+        {
+          "titulo": "2. Una hoja impresa",
+          "texto": "A quién llamar, qué apagar y en qué orden. Si el plan solo está en el servidor, puede perderlo con él."
+        },
+        {
+          "titulo": "¿Su plan está en papel?",
+          "texto": "¿Hablamos? Escríbanos por mensaje."
+        }
+      ],
+      "caption": "Resulta que Kodak vuelve a fabricar microfilm 🎞️\n\nLo anunció el 8 de diciembre y llegará al mercado a partir de 2027. Según el fabricante, dura 500 años si se procesa y se guarda en condiciones de archivo. Y propone combinarlo con el archivo digital para protegerse mejor de ciberataques y pérdidas de datos.\n\nSu empresa no necesita microfilm. Pero la idea sí le sirve: tener algo que no dependa de la red.\n\n✅ Una copia de seguridad cifrada y desconectada, que se pruebe con regularidad.\n✅ El plan de emergencia impreso: a quién llamar, qué apagar y en qué orden.\n\nSon dos recomendaciones de CISA, la agencia de ciberseguridad de Estados Unidos.\n\nFuentes: Kodak y CISA.\n\n¿Hablamos? Escríbanos por mensaje.\n\n#InteraSec #Asturias #ResultaQue #CopiasDeSeguridad #Pymes #Ciberseguridad",
+      "estado": "pendiente"
+    },
     {
       "id": "2026-12-28-pm-1",
       "creada": "2026-12-28T17:07:58Z",
