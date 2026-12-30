@@ -1,6 +1,171 @@
 {
-  "actualizado": "2026-12-29T17:11:28Z",
+  "actualizado": "2026-12-30T16:56:09Z",
   "items": [
+    {
+      "id": "2026-12-30-pm-1",
+      "creada": "2026-12-30T16:56:09Z",
+      "serie": "enganan",
+      "formato": "reel",
+      "titulo": "Una carta de Hacienda con su dirección correcta también puede ser falsa: cómo comprobarla con el código CSV",
+      "gancho": "Esta carta de Hacienda lleva su dirección. Y puede ser falsa.",
+      "resumen": "La Agencia Tributaria informó el 29 de diciembre de nuevos accesos no autorizados, detectados el 26, que esta vez mostraron también el domicilio fiscal y la fecha de nacimiento. Por eso avisa de posibles cartas falsas que reclamen deudas o pidan datos bancarios. La propuesta del 19/12 trataba los SMS y correos con su nombre; aquí el ángulo es otro: la carta en el buzón y cómo cotejar su código CSV. Nota para revisión: Hacienda advierte del riesgo, no dice que ya se hayan detectado cartas falsas. El consejo de no usar el enlace o QR de la carta es de InteraSec.",
+      "datos_clave": [
+        "Accesos detectados el 26/12/2026 y comunicados el 29/12/2026",
+        "Se mostraron nombre, apellidos, domicilio fiscal y fecha de nacimiento",
+        "Accedieron con certificados electrónicos cualificados válidos; Hacienda bloqueó los formularios afectados",
+        "Hacienda no indica cuántas personas están afectadas",
+        "El CSV tiene 16 caracteres y suele estar al pie o al principio del documento",
+        "Al cotejarlo, la Sede muestra el documento original para comparar el contenido"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Agencia Tributaria: actualización del aviso de 17 de diciembre sobre accesos no autorizados en la Sede electrónica",
+          "url": "https://sede.agenciatributaria.gob.es/Sede/todas-noticias/2026/diciembre/29/actualizacion-aviso-17-diciembre-sobre-electronica.html",
+          "fecha": "2026-12-29"
+        },
+        {
+          "titulo": "Agencia Tributaria: Cotejo de documentos mediante código seguro de verificación CSV",
+          "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/otros-servicios-ayuda-tecnica/cotejo-documentos-mediante-codigo-seguro-verificacion.html",
+          "fecha": "2026-09-14"
+        }
+      ],
+      "guion": [
+        "Esta carta de Hacienda lleva su dirección. Y puede ser falsa.",
+        "Alguien ha consultado domicilios y fechas de nacimiento en la web de Hacienda.",
+        "Y Hacienda avisa: desconfíe de cartas que reclamen deudas o pidan su cuenta.",
+        "¿Cómo comprobarla?",
+        "Busque el código CSV: dieciséis caracteres.",
+        "Escríbalo usted en la Sede electrónica.",
+        "Saldrá el documento original. Compárelo.",
+        "¿No coincide o no aparece? No pague.",
+        "Guárdelo para cuando llegue la carta."
+      ],
+      "caption": "Que una carta lleve su nombre y su dirección no demuestra que sea de Hacienda.\n\nLa Agencia Tributaria ha informado de nuevos accesos no autorizados a su Sede electrónica, detectados el 26 de diciembre. Se mostraron nombres, domicilios fiscales y fechas de nacimiento. No ha dicho cuántas personas están afectadas.\n\nPor eso pide desconfiar de cartas que reclamen deudas, pidan datos bancarios para una devolución o soliciten información personal.\n\nCómo comprobar una carta:\n1️⃣ Busque el código seguro de verificación (CSV). Son 16 caracteres y suele estar al pie o al principio.\n2️⃣ Entre en la Sede electrónica escribiendo usted la dirección: sede.agenciatributaria.gob.es. No use el enlace ni el QR de la carta.\n3️⃣ Introduzca el código en «Cotejo de documentos» y compare el contenido.\n4️⃣ Si no aparece, no coincide o la carta no lleva código, no pague ni dé datos hasta confirmarlo con Hacienda.\n\nTampoco tire la carta sin mirar: si es auténtica, puede tener un plazo.\n\n¿Dudas? 017 de INCIBE, gratuito.\n\nFuente: Agencia Tributaria, 29/12/2026.\n\n¿Hablamos? Escríbanos por mensaje.\n\n#InteraSec #Asturias #AsíLeEngañan #Hacienda #Estafas #Ciberseguridad",
+      "estado": "pendiente"
+    },
+    {
+      "id": "2026-12-30-pm-2",
+      "creada": "2026-12-30T16:56:09Z",
+      "serie": "empresa",
+      "formato": "carrusel",
+      "titulo": "El certificado digital de su empresa firma por usted: quién tiene copia y cómo protegerlo",
+      "gancho": "¿Quién más tiene el certificado digital de su empresa?",
+      "resumen": "En los accesos no autorizados a la Sede de Hacienda del 4 al 9 de diciembre se usaron certificados válidos de colaboradores sociales que, según la Agencia Tributaria, podrían haber sido sustraídos. Es la ocasión para que la pyme revise el suyo: la FNMT recomienda encarecidamente no entregarlo a terceros, y Hacienda explica cómo ponerle contraseña de uso. Nota para revisión: no conviene culpar a las gestorías; pueden actuar en nombre del cliente con su propio certificado. El inventario de copias y no guardarlo en correo o carpetas compartidas son consejos de InteraSec.",
+      "datos_clave": [
+        "Accesos del 4 al 9 de diciembre de 2026 con certificados válidos de colaboradores sociales, que podrían haber sido sustraídos (AEAT, 17/12/2026)",
+        "Nuevos accesos detectados el 26 de diciembre, también con certificados válidos (AEAT, 29/12/2026); no se precisa de quién eran",
+        "FNMT: el certificado es personal e intransferible y el firmante responde de las operaciones hechas con él",
+        "En los de representante, firmante y entidad representada son responsables de la custodia",
+        "Se puede exigir una contraseña en cada uso eligiendo nivel de seguridad «Alto» al importarlo en Windows (Edge y Chrome)",
+        "Revocación telefónica FNMT 24x7: 917 406 848 y 913 878 337; pide el código de solicitud"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Agencia Tributaria: Consulta no autorizada de nombres y apellidos a partir del NIF en la Sede electrónica",
+          "url": "https://sede.agenciatributaria.gob.es/Sede/todas-noticias/2026/diciembre/17/consulta-no-autorizada-nombres-apellidos-electronica.html",
+          "fecha": "2026-12-17"
+        },
+        {
+          "titulo": "Agencia Tributaria: actualización del aviso de 17 de diciembre sobre accesos no autorizados en la Sede electrónica",
+          "url": "https://sede.agenciatributaria.gob.es/Sede/todas-noticias/2026/diciembre/29/actualizacion-aviso-17-diciembre-sobre-electronica.html",
+          "fecha": "2026-12-29"
+        },
+        {
+          "titulo": "FNMT: 1714 - Recomendaciones sobre la custodia de los certificados (página sin fecha; se indica la de consulta)",
+          "url": "https://www.sede.fnmt.gob.es/preguntas-frecuentes/problemas-y-dudas/-/asset_publisher/fVZppcBHj0oa/content/1714-recomendaciones-sobre-la-custodia-de-los-certificados",
+          "fecha": "2026-12-30"
+        },
+        {
+          "titulo": "FNMT: Anular certificado de representante (página sin fecha; se indica la de consulta)",
+          "url": "https://www.sede.fnmt.gob.es/certificados/certificado-de-representante/anular",
+          "fecha": "2026-12-30"
+        },
+        {
+          "titulo": "Agencia Tributaria: Cómo establecer una contraseña para el uso de su certificado electrónico",
+          "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/firma-digital-sistema-clave-pin-tecnica/establecer-contrasena-uso-certificado-electronico.html",
+          "fecha": "2026-10-13"
+        },
+        {
+          "titulo": "Agencia Tributaria: Preguntas frecuentes sobre colaboración social",
+          "url": "https://sede.agenciatributaria.gob.es/Sede/colaborar-agencia-tributaria/colaboracion-social-presentacion-declaraciones/preguntas-frecuentes-sobre-colaboracion-social.html",
+          "fecha": "2023-06-19"
+        }
+      ],
+      "diapositivas": [
+        {
+          "titulo": "¿Quién más tiene el certificado digital de su empresa?",
+          "texto": "Quien lo tenga puede firmar como si fuera usted."
+        },
+        {
+          "titulo": "Acaba de pasar",
+          "texto": "En diciembre alguien consultó datos en la web de Hacienda con certificados válidos. Según la Agencia, podrían ser robados."
+        },
+        {
+          "titulo": "1. Haga la lista",
+          "texto": "¿En qué ordenadores está instalado? ¿Hay copias en un correo, un USB o una carpeta compartida? Borre las que sobren."
+        },
+        {
+          "titulo": "2. No lo entregue",
+          "texto": "La FNMT recomienda no dárselo a terceros: usted responde de lo que se haga con él. Pregunte a su asesoría si puede actuar con el suyo."
+        },
+        {
+          "titulo": "3. Póngale contraseña",
+          "texto": "Al importarlo en Windows, active la protección de la clave y elija nivel «Alto». Se la pedirá en cada uso."
+        },
+        {
+          "titulo": "4. ¿Cree que lo han copiado?",
+          "texto": "Anúlelo cuanto antes. Si es de la FNMT, por internet o por teléfono, las 24 horas: 917 406 848."
+        },
+        {
+          "titulo": "Guarde hoy el código de solicitud",
+          "texto": "Se lo pedirán para anularlo por teléfono. Téngalo fuera del ordenador."
+        },
+        {
+          "titulo": "¿Sabe cuántas copias hay del suyo?",
+          "texto": "¿Hablamos? Escríbanos por mensaje."
+        }
+      ],
+      "caption": "¿Quién más tiene el certificado digital de su empresa? 🔑\n\nEn diciembre, alguien hizo consultas masivas no autorizadas en la web de Hacienda usando certificados electrónicos válidos de colaboradores sociales. Según la Agencia Tributaria, podrían haber sido sustraídos.\n\nEl suyo merece el mismo cuidado que la firma del banco:\n\n✅ Sepa en qué equipos está y borre las copias que sobren.\n✅ No lo entregue a terceros. La FNMT lo recomienda encarecidamente: usted responde de lo que se haga con él.\n✅ Pregunte a su asesoría si puede presentar sus trámites con su propio certificado, como colaborador social.\n✅ Póngale una contraseña que se pida en cada uso.\n✅ Si cree que alguien lo ha copiado, anúlelo cuanto antes. Los de la FNMT tienen teléfono de 24 horas: 917 406 848. Necesitará el código de solicitud.\n\nGuarde esta publicación y revíselo esta semana.\n\nFuentes: Agencia Tributaria (17 y 29/12/2026) y FNMT.\n\n¿Hablamos? Escríbanos por mensaje.\n\n#InteraSec #Asturias #SuEmpresa #Pymes #CertificadoDigital #Autónomos #Ciberseguridad",
+      "estado": "pendiente"
+    },
+    {
+      "id": "2026-12-30-pm-3",
+      "creada": "2026-12-30T16:56:09Z",
+      "serie": "resulta",
+      "formato": "reel",
+      "titulo": "Resulta que han hackeado a quienes escriben las normas de la web, y entraron por su propio corrector",
+      "gancho": "Han hackeado a quienes escriben las normas de la web.",
+      "resumen": "El W3C, la organización que publica los estándares de la web, sufrió una intrusión los días 19 y 20 de diciembre. Entraron por un fallo en su validador público de HTML y pasaron 32 horas moviéndose por otros sistemas internos. Se llevaron o pudieron leer contraseñas en forma de hash, buzones y bases de datos. La lección para una pyme: que un servicio abierto a internet no pueda llegar al resto de la red. Nota para revisión: el W3C publicará un informe más completo; compruebe si hay novedades antes de publicar.",
+      "datos_clave": [
+        "Intrusión del 19 y 20 de diciembre de 2026",
+        "Entrada: vulnerabilidad en Nu HTML Checker, el validador de HTML público (GHSA-h42g-x9f9-rgvr)",
+        "32 horas moviéndose a otros sistemas con claves y contraseñas internas",
+        "Lo descubrieron por una alerta sobre un token de acceso que nadie del W3C había creado",
+        "Expuesto: contraseñas en forma de hash, bases de datos internas y correo de parte del personal y la junta",
+        "Los estándares publicados no se modificaron y no hay constancia de mal uso de los datos",
+        "El 26 de diciembre hallaron una segunda intrusión, de menor alcance",
+        "El W3C no indica cuántas cuentas están afectadas; restableció todas las contraseñas"
+      ],
+      "fuentes": [
+        {
+          "titulo": "W3C: Security incident of 19-20 December 2026",
+          "url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/",
+          "fecha": "2026-12-26"
+        }
+      ],
+      "guion": [
+        "Han hackeado a quienes escriben las normas de la web.",
+        "Es el W3C: publica los estándares con los que se hacen las webs.",
+        "¿Por dónde entraron? Por su propio corrector de páginas web.",
+        "Un solo servicio abierto al público.",
+        "Desde ahí, 32 horas paseando por la red interna.",
+        "Les delató una alerta: un acceso que nadie había creado.",
+        "En su empresa: lo que da a internet, separado del resto.",
+        "¿Hablamos? Escríbanos por mensaje."
+      ],
+      "caption": "Resulta que han hackeado a quienes escriben las normas de la web 🌐\n\nEl W3C es la organización que publica los estándares con los que se hacen las páginas web. El 19 de diciembre alguien aprovechó un fallo en su validador de HTML, la herramienta pública que revisa si una web está bien escrita.\n\nDesde ese único servicio pasó a otros sistemas internos durante 32 horas. Quedaron expuestos correos, bases de datos y contraseñas (en forma de hash, no en texto claro). Los estándares publicados no se tocaron y, por ahora, no hay constancia de que se hayan usado los datos.\n\nEl propio W3C lo explica: un solo servicio público podía llegar a demasiadas partes de su red.\n\nTres ideas para su empresa:\n✅ Separe lo que da a internet (web, cámaras, wifi de clientes) del resto de la red.\n✅ No use la misma contraseña de administrador en todas partes.\n✅ Active avisos de accesos nuevos. A ellos les descubrió el ataque una alerta.\n\nY si tiene cuenta en el W3C, cambie la contraseña, también donde la haya repetido.\n\nFuente: W3C, diciembre de 2026.\n\n¿Hablamos? Escríbanos por mensaje.\n\n#InteraSec #Asturias #ResultaQue #Ciberseguridad #Pymes #Redes #W3C",
+      "estado": "pendiente"
+    },
     {
       "id": "2026-12-29-pm-1",
       "creada": "2026-12-29T17:11:28Z",
