@@ -1,6 +1,152 @@
 {
-  "actualizado": "2026-12-30T16:56:09Z",
+  "actualizado": "2026-12-31T17:02:15Z",
   "items": [
+    {
+      "id": "2026-12-31-pm-1",
+      "creada": "2026-12-31T17:02:15Z",
+      "serie": "enganan",
+      "formato": "reel",
+      "titulo": "«Google Chrome necesita una actualización»: el aviso falso que pide la contraseña de su Mac",
+      "gancho": "Su Mac le pide la contraseña para actualizar Chrome. Y no es Chrome.",
+      "resumen": "Jamf Threat Labs describió el 29 de diciembre un programa malicioso para Mac, RPG Stealer, que se hace pasar por el actualizador de Chrome. Entra cuando la víctima pega un comando en Terminal; después muestra avisos falsos de Chrome y pide la contraseña del equipo. Nota para revisión: Jamf no indica número de víctimas ni casos en España. Los consejos de qué hacer si ya se escribió la contraseña son de InteraSec.",
+      "datos_clave": [
+        "Publicado por Jamf Threat Labs el 29/12/2026",
+        "Entra con un comando que la propia víctima pega en Terminal",
+        "Muestra los avisos «Google Chrome needs a security update» y «Google Chrome needs to be updated» (en inglés)",
+        "Comprueba si la contraseña del Mac es correcta y, si no, la vuelve a pedir",
+        "Roba contraseñas y cookies del navegador, el llavero, carteras de criptomonedas y archivos",
+        "Iba firmado con un certificado de desarrollador de Apple válido, que después fue revocado"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Jamf Threat Labs: RPG Stealer, signed macOS stealer and RAT posing as a Chrome updater",
+          "url": "https://www.jamf.com/blog/rpg-stealer-signed-macos-stealer/",
+          "fecha": "2026-12-29"
+        },
+        {
+          "titulo": "Ayuda de Google Chrome: Actualizar Google Chrome (página sin fecha; se indica la de consulta)",
+          "url": "https://support.google.com/chrome/answer/95414?hl=es",
+          "fecha": "2026-12-31"
+        }
+      ],
+      "guion": [
+        "Su Mac le pide la contraseña para actualizar Chrome. Y no es Chrome.",
+        "Es un programa que roba contraseñas.",
+        "¿Cómo entra? Una web le pide copiar una línea y pegarla en Terminal.",
+        "Usted la pega. Y ya está dentro.",
+        "Luego imita a Chrome y le pide la clave del Mac.",
+        "Chrome normalmente se actualiza solo.",
+        "¿Dudas? Mírelo en Ayuda, Información de Google Chrome.",
+        "Y nunca pegue en Terminal algo que no entiende."
+      ],
+      "caption": "«En Mac no hay virus.» Ojalá. 🍏\n\nLa empresa de seguridad Jamf ha analizado un programa malicioso para Mac que se hace pasar por el actualizador de Google Chrome. Muestra un aviso de actualización, le pide la contraseña del equipo y comprueba si es la correcta.\n\nCon ella puede llevarse contraseñas guardadas, sesiones abiertas, archivos y carteras de criptomonedas.\n\nCómo evitarlo:\n1️⃣ No pegue en Terminal comandos que le dé una web, aunque diga que es para «arreglar» algo o demostrar que no es un robot.\n2️⃣ Chrome normalmente se actualiza solo, al cerrarlo y volver a abrirlo.\n3️⃣ Para comprobarlo: tres puntos > Ayuda > Información de Google Chrome.\n4️⃣ Si le salta una ventana pidiendo la contraseña y usted no ha iniciado nada, cancele.\n\n¿Ya la escribió? Desconecte el Mac de internet y, desde otro dispositivo, cambie sus contraseñas y cierre las sesiones abiertas, empezando por el correo y el banco. Si necesita ayuda, 017 de INCIBE.\n\nFuentes: Jamf Threat Labs (29/12/2026) y Ayuda de Google Chrome.\n\n¿Hablamos? Escríbanos por mensaje.\n\n#InteraSec #Asturias #AsíLeEngañan #Mac #Chrome #Estafas #Ciberseguridad",
+      "estado": "pendiente"
+    },
+    {
+      "id": "2026-12-31-pm-2",
+      "creada": "2026-12-31T17:02:15Z",
+      "serie": "empresa",
+      "formato": "carrusel",
+      "titulo": "«Soy de informática»: el falso técnico que escribe a sus empleados por Microsoft Teams",
+      "gancho": "«Soy de informática. Acepte y se lo arreglo.» No es su informático.",
+      "resumen": "Microsoft describe ataques en los que alguien de fuera escribe o llama por Teams como si fuera el soporte técnico y consigue que el empleado le dé el control del equipo. El tema vuelve a estar en la prensa especializada esta semana por una nueva campaña de falso soporte. Nota para revisión: las cifras de esa campaña no se incluyen porque no se pudo abrir el informe original. Se diferencia de «Le llaman de soporte técnico» (particulares) en que aquí el canal es el chat de la empresa y hay un ajuste concreto que revisar. La palabra clave y el cartel con el teléfono son la adaptación de InteraSec.",
+      "datos_clave": [
+        "El atacante escribe o llama desde una cuenta externa a la empresa",
+        "Usa excusas como una actualización de seguridad, el filtro de spam o la verificación de la cuenta",
+        "Pide aceptar el control de la pantalla en Teams o abrir Asistencia rápida e introducir un código",
+        "Desde ese equipo puede intentar llegar a otros de la red",
+        "Teams muestra avisos de cuenta externa y opciones de aceptar o bloquear",
+        "De fábrica, Teams permite el contacto con todos los dominios externos; se cambia en Usuarios > Acceso externo"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Microsoft Security Blog: Impersonating IT support, how threat actors turn a remote session into enterprise-wide access",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/09/02/impersonating-it-support-threat-actors-turn-remote-session-into-enterprise-wide-access/",
+          "fecha": "2026-09-02"
+        },
+        {
+          "titulo": "Microsoft Learn: Manage external meetings and chat (acceso externo en Teams)",
+          "url": "https://learn.microsoft.com/en-us/microsoftteams/manage-external-access",
+          "fecha": "2025-11-19"
+        }
+      ],
+      "diapositivas": [
+        {
+          "titulo": "«Soy de informática. Acepte y se lo arreglo.»",
+          "texto": "Le escribe por Teams. Y no es su informático."
+        },
+        {
+          "titulo": "Así empieza",
+          "texto": "Un mensaje o una llamada por Teams: una actualización, el filtro de spam, verificar su cuenta. Suena normal."
+        },
+        {
+          "titulo": "Lo que le pide",
+          "texto": "Que acepte el control de su pantalla. O que abra Asistencia rápida y escriba un código."
+        },
+        {
+          "titulo": "Lo que pasa después",
+          "texto": "Instala un programa malicioso y, desde ese ordenador, intenta llegar a los demás."
+        },
+        {
+          "titulo": "1. Mire quién escribe",
+          "texto": "Teams avisa cuando la cuenta es de fuera de la empresa. Si no la conoce, pulse Bloquear."
+        },
+        {
+          "titulo": "2. Cuelgue y llame usted",
+          "texto": "Al número de siempre de su informático. Acuerden también una palabra clave para las conexiones a distancia."
+        },
+        {
+          "titulo": "3. Cierre la puerta",
+          "texto": "De fábrica, Teams deja que le escriban desde otras empresas. Pida que se limite a las de confianza."
+        },
+        {
+          "titulo": "¿Sabría su equipo a quién llamar?",
+          "texto": "¿Hablamos? Escríbanos por mensaje."
+        }
+      ],
+      "caption": "«Hola, soy de informática. Acepte la conexión y se lo arreglo en un minuto.» 💻\n\nMicrosoft ha descrito ataques que empiezan exactamente así: alguien de fuera escribe o llama por Teams, se presenta como soporte técnico y pide el control del ordenador. Si el empleado acepta, instala un programa malicioso e intenta llegar al resto de la red.\n\nTres medidas para esta semana:\n\n✅ Regla para todos: nadie da acceso a su equipo por un mensaje o una llamada que no ha pedido. Se cuelga y se llama al número de siempre.\n✅ Palabra clave acordada con su informático para cada conexión a distancia.\n✅ Limite quién puede escribirles: Centro de administración de Teams > Usuarios > Acceso externo. De fábrica están permitidos todos los dominios externos. Antes de cambiarlo, apunte con qué clientes y proveedores hablan por ahí.\n\n¿Alguien ya aceptó? Desconecte ese equipo de la red y avise a su informático enseguida. Y que nadie tema contarlo: cuanto antes se sepa, mejor.\n\nGuárdelo y compártalo con su equipo.\n\nFuentes: Microsoft Security Blog (02/09/2026) y Microsoft Learn.\n\n¿Hablamos? Escríbanos por mensaje.\n\n#InteraSec #Asturias #SuEmpresa #Pymes #MicrosoftTeams #Ciberseguridad",
+      "estado": "pendiente"
+    },
+    {
+      "id": "2026-12-31-pm-3",
+      "creada": "2026-12-31T17:02:15Z",
+      "serie": "resulta",
+      "formato": "reel",
+      "titulo": "Resulta que WhatsApp ya se protege de ordenadores que todavía no pueden leer sus mensajes",
+      "gancho": "Alguien puede guardar hoy sus mensajes cifrados. Para leerlos dentro de unos años.",
+      "resumen": "Meta anunció el 21 de diciembre que WhatsApp ha empezado a añadir protección poscuántica al cifrado de los chats individuales, en móvil y web. La idea es frenar a quien guarde hoy mensajes cifrados para descifrarlos en el futuro con un ordenador cuántico. Nota para revisión: no hay que dar a entender que hoy se estén leyendo los mensajes. El anuncio de Meta no menciona grupos ni copias de seguridad. Mantener la app actualizada es consejo de InteraSec; Meta no pide ninguna acción.",
+      "datos_clave": [
+        "Anunciado por Meta el 21/12/2026",
+        "Empieza por los chats individuales, en móvil y web",
+        "Más plataformas en el primer semestre de 2027",
+        "El riesgo se llama «store now, decrypt later»: guardar ahora, descifrar después",
+        "Es una protección híbrida: combina cifrado clásico y poscuántico, y aguanta mientras uno de los dos siga siendo seguro"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Engineering at Meta: Accelerating Meta's Migration to Post-Quantum Cryptography",
+          "url": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/",
+          "fecha": "2026-12-21"
+        },
+        {
+          "titulo": "Xataka: WhatsApp cambia el cifrado de sus mensajes por la amenaza cuántica",
+          "url": "https://www.xataka.com/aplicaciones/whatsapp-cambia-cifrado-sus-mensajes-para-amenaza-que-no-existe-ordenador-cuantico",
+          "fecha": "2026-12-27"
+        }
+      ],
+      "guion": [
+        "Alguien puede guardar hoy sus mensajes cifrados. Para leerlos dentro de unos años.",
+        "Hoy no puede abrirlos.",
+        "Pero un ordenador cuántico, en el futuro, quizá sí.",
+        "Se llama «guardar ahora, descifrar después».",
+        "Por eso WhatsApp ha empezado a poner un segundo cierre.",
+        "Para leerlos habría que romper los dos.",
+        "Empieza por los chats de dos personas.",
+        "¿Y usted? Solo tenga la aplicación al día."
+      ],
+      "caption": "Resulta que hay quien puede robar algo que todavía no sabe abrir. 🔐\n\nLa técnica se conoce como «guardar ahora, descifrar después»: alguien almacena hoy mensajes cifrados que no puede leer y espera a tener, dentro de unos años, un ordenador cuántico capaz de abrirlos.\n\nPara adelantarse, WhatsApp ha empezado a sumar una segunda protección a su cifrado, pensada para resistir a esos ordenadores. Quien quiera leer un mensaje tendría que romper las dos.\n\n📱 Empieza por los chats individuales, en móvil y web.\n📅 Llegará a más plataformas en el primer semestre de 2027.\n✅ No tiene que activar nada. Eso sí, mantenga la aplicación actualizada.\n\nTranquilidad: esto no significa que hoy alguien esté leyendo sus chats. Es ponerse el cinturón antes de arrancar.\n\n¿Lo sabía? Envíeselo a quien siempre pulsa «Recordar más tarde».\n\nFuente: Meta, 21/12/2026.\n\n¿Hablamos? Escríbanos por mensaje.\n\n#InteraSec #Asturias #ResultaQue #WhatsApp #Privacidad #Ciberseguridad",
+      "estado": "pendiente"
+    },
     {
       "id": "2026-12-30-pm-1",
       "creada": "2026-12-30T16:56:09Z",
