@@ -1,6 +1,156 @@
 {
-  "actualizado": "2026-12-31T17:02:15Z",
+  "actualizado": "2027-01-01T17:07:45Z",
   "items": [
+    {
+      "id": "2027-01-01-pm-1",
+      "creada": "2027-01-01T17:07:45Z",
+      "serie": "empresa",
+      "formato": "carrusel",
+      "titulo": "Engañaron a dos empleados de Zoho y copiaron datos de clientes: cómo evitar la factura falsa que puede venir después",
+      "gancho": "Engañaron a dos empleados. Y se llevaron los datos de sus clientes.",
+      "resumen": "Zoho, proveedor de programas de gestión para empresas, comunicó el 30 de diciembre que un atacante engañó a dos empleados, usó sus claves y copió registros de clientes: contactos, facturas y contratos. Sirve para explicar a una pyme por qué hay que comprobar cualquier cambio de cuenta bancaria, aunque el mensaje acierte con sus datos. Nota para revisión: Zoho no dice cuántos clientes hay afectados ni si los hay en España, y no consta que ya se hayan enviado facturas falsas. Se diferencia de «La factura parece la de siempre» en el caso real y en que el origen es el robo de datos a un proveedor. Los pasos de las diapositivas 5 a 7 combinan consejos de Zoho y de InteraSec.",
+      "datos_clave": [
+        "Aviso de Zoho publicado el 30/12/2026 y actualizado el 31/12/2026",
+        "Engañaron a dos empleados de Estados Unidos que trataban con clientes",
+        "Datos que pudieron quedar expuestos: nombre, cargo, correo, teléfono, empresa, dirección, facturas, pagos, renovaciones y contratos",
+        "No afectados, según Zoho: datos guardados en sus aplicaciones, números de tarjeta y de cuenta, ni contraseñas",
+        "Zoho pide ignorar cualquier petición de pagar en otra cuenta bancaria"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Zoho: Security incident involving some customers' information",
+          "url": "https://www.zoho.com/blog/general/security-notice.html",
+          "fecha": "2026-12-30"
+        }
+      ],
+      "diapositivas": [
+        {
+          "titulo": "Engañaron a dos empleados.",
+          "texto": "Y se llevaron los datos de sus clientes."
+        },
+        {
+          "titulo": "Qué ha pasado",
+          "texto": "Zoho, que hace programas de gestión para empresas, lo comunicó el 30 de diciembre: dos empleados entregaron sus claves a un atacante, engañados."
+        },
+        {
+          "titulo": "Qué se pudo llevar",
+          "texto": "Nombres, correos, teléfonos, facturas, renovaciones y contratos. Según Zoho, ni contraseñas ni números de tarjeta."
+        },
+        {
+          "titulo": "¿Y para qué sirve eso?",
+          "texto": "Para escribirle un correo muy creíble: su nombre, su contrato, su renovación. Y una cuenta bancaria nueva."
+        },
+        {
+          "titulo": "1. ¿Cambia la cuenta? Pare",
+          "texto": "Llame al proveedor al teléfono que usted ya tenía. Nunca al que viene en el mensaje."
+        },
+        {
+          "titulo": "2. Nadie necesita su código",
+          "texto": "Ni contraseñas ni códigos, por teléfono o por correo. Y no apruebe un inicio de sesión que no ha empezado usted."
+        },
+        {
+          "titulo": "3. Cuénteselo a quien paga",
+          "texto": "Quien lleva las facturas debe saberlo hoy. Y mejor si los cambios de cuenta los revisan dos personas."
+        },
+        {
+          "titulo": "¿Quién comprueba las facturas en su empresa?",
+          "texto": "¿Hablamos? Escríbanos por mensaje."
+        }
+      ],
+      "caption": "No rompieron nada. Engañaron a dos personas. 🎣\n\nZoho, un proveedor de programas de gestión para empresas, ha comunicado que un atacante consiguió las claves de dos empleados y copió registros de clientes: contactos, facturas, renovaciones y contratos. Según la compañía, no se vieron afectados los datos guardados en sus aplicaciones, ni las contraseñas, ni los números de tarjeta o de cuenta.\n\n¿Por qué le interesa aunque no use Zoho? Porque con datos así se puede preparar una factura falsa muy creíble. Que un mensaje acierte con su nombre y su contrato no demuestra que sea de su proveedor.\n\n✅ ¿Le piden pagar en otra cuenta? Llame al teléfono que ya tenía guardado.\n✅ No dé contraseñas ni códigos por teléfono o correo.\n✅ Avise hoy a quien paga las facturas.\n✅ Que dos personas revisen cada cambio de cuenta.\n\n¿Ya ha pagado? Llame a su banco de inmediato, guarde los mensajes y denuncie. En el 017 de INCIBE también le orientan.\n\nEnvíeselo a quien lleva las facturas en su empresa.\n\nFuente: Zoho, aviso del 30/12/2026, actualizado el 31/12/2026.\n\n¿Hablamos? Escríbanos por mensaje.\n\n#InteraSec #Asturias #SuEmpresa #Pymes #Facturas #Ciberseguridad",
+      "estado": "pendiente"
+    },
+    {
+      "id": "2027-01-01-pm-2",
+      "creada": "2027-01-01T17:07:45Z",
+      "serie": "resulta",
+      "formato": "reel",
+      "titulo": "Resulta que Linux arrastraba un fallo de hace 26 años, y lo ha encontrado una inteligencia artificial",
+      "gancho": "Este fallo llevaba 26 años escondido. Lo ha encontrado una IA.",
+      "resumen": "La empresa Wakefield explica que sus agentes de IA encontraron un fallo en glibc, una pieza básica de la mayoría de sistemas Linux. El origen está en un cambio de agosto de 1999. Permite que alguien que ya tiene una cuenta en el equipo pase a controlarlo por completo. Hay corrección desde el 8 de diciembre. Nota para revisión: no se puede aprovechar solo desde internet, hace falta tener ya acceso al equipo; conviene no exagerarlo. La fuente no habla de ataques reales. Se diferencia de la propuesta del 27/12 (puerta trasera puesta a propósito) en que esto es un descuido.",
+      "datos_clave": [
+        "CVE-2026-136270, gravedad alta (7,8 sobre 10 según Ubuntu)",
+        "El origen es un cambio de agosto de 1999; afecta a glibc 2.2 a 2.44",
+        "Lo encontraron agentes de IA de Wakefield, que avisó el 11/11/2026",
+        "Corregido el 8/12/2026",
+        "Hace falta tener ya acceso al equipo",
+        "Ubuntu: corregido en 22.04, 24.04, 26.04 y 26.10; la 20.04 figura como vulnerable (consulta del 01/01/2027)"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Wakefield: glibc local root bug, CVE-2026-136270 (fecha de actualización)",
+          "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+          "fecha": "2026-12-29"
+        },
+        {
+          "titulo": "Ubuntu Security: CVE-2026-136270",
+          "url": "https://ubuntu.com/security/CVE-2026-136270",
+          "fecha": "2026-12-08"
+        }
+      ],
+      "guion": [
+        "Este fallo llevaba 26 años escondido. Lo ha encontrado una IA.",
+        "Estaba en Linux, el sistema que usan muchísimos servidores.",
+        "Nació con un cambio de 1999.",
+        "Un usuario cualquiera del equipo podía acabar mandando en todo.",
+        "Eso sí: primero tenía que estar dentro.",
+        "Ya está corregido desde diciembre.",
+        "¿Tiene un servidor Linux en la empresa?",
+        "Pregunte hoy si está actualizado."
+      ],
+      "caption": "Resulta que un descuido de 1999 ha llegado hasta hoy. 🐧\n\nLa empresa Wakefield puso a sus agentes de inteligencia artificial a buscar fallos y encontraron uno en glibc, una pieza que usan la mayoría de sistemas Linux. Con él, alguien que ya tuviera una cuenta en el equipo podía pasar a controlarlo por completo.\n\nTranquilidad: por sí solo no permite entrar desde internet. Pero si alguien ya ha conseguido colarse con una cuenta sencilla, le pone el resto muy fácil.\n\n🔧 Hay corrección desde el 8 de diciembre de 2026.\n🖥️ Si su empresa tiene un servidor Linux, pregunte a quien lo mantiene: «¿Está instalada la actualización de glibc de diciembre?».\n📅 ¿Usa Ubuntu 20.04 o anterior? Ubuntu las marca como vulnerables. Es buen momento para planificar el cambio de versión.\n\nLa lección: que algo lleve años funcionando no significa que esté revisado.\n\n¿Qué hacía usted en 1999? Cuéntenoslo en comentarios.\n\nFuentes: Wakefield (29/12/2026) y Ubuntu Security (CVE-2026-136270).\n\n¿Hablamos? Escríbanos por mensaje.\n\n#InteraSec #Asturias #ResultaQue #Linux #InteligenciaArtificial #Ciberseguridad",
+      "estado": "pendiente"
+    },
+    {
+      "id": "2027-01-01-pm-3",
+      "creada": "2027-01-01T17:07:45Z",
+      "serie": "empresa",
+      "formato": "reel",
+      "titulo": "Pedía la huella para entrar al vestuario y a los aseos: la AEPD le puso 20.000 € de multa y la Audiencia Nacional la dejó en apercibimiento",
+      "gancho": "Ponga el dedo para ir al baño. 20.000 euros de multa.",
+      "resumen": "Una empresa obligaba a sus trabajadores a usar la huella para entrar y salir de los vestuarios, donde están los aseos. La AEPD la multó con 20.000 €. En febrero de 2026 la Audiencia Nacional mantuvo que había infracción, pero cambió la multa por un apercibimiento. El caso vuelve a la actualidad por un reportaje de Autónomos y Emprendedor del 29 de diciembre. Nota para revisión: la resolución de la AEPD se ha leído en la copia íntegra que publica un despacho; la sentencia no se pudo abrir y su contenido se toma de prensa jurídica, así que conviene comprobarla en el CENDOJ antes de publicar. No se debe decir que fichar con huella esté siempre prohibido. Las alternativas son propuesta de InteraSec. No se nombra a la empresa.",
+      "datos_clave": [
+        "Expediente de la AEPD PS/00010/2021: 20.000 € por infringir el artículo 5.1.c) del RGPD (minimización de datos)",
+        "Un lector en la entrada de la nave y tres en la zona de vestuarios y aseos",
+        "El registro indicaba la hora de entrada y de salida del vestuario",
+        "Audiencia Nacional, 11/02/2026: confirma la infracción y cambia la multa por un apercibimiento (según Confilegal)",
+        "En julio de 2026 se publicó que la Audiencia Nacional anuló por un defecto de forma la guía de la AEPD sobre biometría; eso no da vía libre a la huella (según Confilegal)"
+      ],
+      "fuentes": [
+        {
+          "titulo": "AEPD: resolución PS/00010/2021 (copia en la web de Bufete Alemany; documento sin fecha visible, se indica la que sugiere su código)",
+          "url": "https://bufete-alemany.com/PDF/ps-00010-2021.pdf",
+          "fecha": "2021-10-26"
+        },
+        {
+          "titulo": "Confilegal: la Audiencia Nacional anula la sanción de la AEPD a una empresa que utilizaba datos biométricos",
+          "url": "https://confilegal.com/20260405-la-an-anula-la-sancion-de-la-aepd-a-una-empresa-que-utilizaba-datos-biometricos-para-el-acceso-a-sus-instalaciones/amp/",
+          "fecha": "2026-04-05"
+        },
+        {
+          "titulo": "Confilegal: la Audiencia Nacional tumba la guía de la AEPD sobre biometría, pero el fichaje con huella sigue sin vía libre",
+          "url": "https://confilegal.com/20260721-la-an-tumba-la-guia-de-la-aepd-sobre-el-uso-de-sistemas-biometricos-en-las-empresas-pero-el-fichaje-con-huella-sigue-sin-tener-via-libre/",
+          "fecha": "2026-07-21"
+        },
+        {
+          "titulo": "Autónomos y Emprendedor: Protección de Datos multa cada vez más a autónomos y pymes",
+          "url": "https://www.autonomosyemprendedor.es/pymes/proteccion-datos-multa-cada-vez-mas-autonomos-pymes-jueces-corrigen-algunas-sanciones/20261229172553057533.html",
+          "fecha": "2026-12-29"
+        }
+      ],
+      "guion": [
+        "Ponga el dedo para ir al baño. 20.000 euros de multa.",
+        "Una empresa pedía la huella para entrar al vestuario y a los aseos.",
+        "Y guardaba la hora de entrada y de salida.",
+        "Protección de Datos la multó.",
+        "En 2026, un tribunal la dejó en advertencia.",
+        "Pero lo confirmó: la huella sobraba.",
+        "Una contraseña se cambia. Su huella, no.",
+        "¿Usa huella en su empresa? Revíselo."
+      ],
+      "caption": "¿Huella para entrar al vestuario? A esta empresa le salió mal. 👆\n\nUna empresa pedía la huella a sus trabajadores para entrar y salir de la zona de vestuarios y aseos, y el sistema registraba la hora. La Agencia Española de Protección de Datos la multó con 20.000 €: había formas menos invasivas de controlar el paso.\n\nEn febrero de 2026, la Audiencia Nacional cambió la multa por un apercibimiento, entre otras cosas porque la empresa colaboró y desactivó los lectores. Pero mantuvo que había infracción.\n\n¿Está prohibida siempre la huella? No es tan simple. Es un dato especialmente protegido y hay que poder justificar que es necesaria.\n\nSi la usa en su empresa, pregúntese:\n1️⃣ ¿Serviría una tarjeta, un código o una llave?\n2️⃣ ¿Tengo por escrito por qué la necesito?\n3️⃣ ¿Sabe mi plantilla qué se guarda y cuánto tiempo?\n4️⃣ ¿Quién puede ver esos registros?\n\nSi duda en alguna, consulte a su asesor de protección de datos antes de seguir usándola.\n\nFuentes: AEPD, PS/00010/2021; Confilegal (05/04/2026 y 21/07/2026).\n\n¿Hablamos? Escríbanos por mensaje.\n\n#InteraSec #Asturias #SuEmpresa #Pymes #RGPD #ProtecciónDeDatos",
+      "estado": "pendiente"
+    },
     {
       "id": "2026-12-31-pm-1",
       "creada": "2026-12-31T17:02:15Z",
@@ -4028,42 +4178,6 @@
         }
       ],
       "caption": "Abre su borrador de la renta y aparecen ganancias en apuestas online que usted nunca hizo. 🎰\n\nCon una simple copia de su DNI, alguien puede abrir cuentas de apuestas a su nombre. En 2024 se registraron 7.712 denuncias por este tipo de suplantación (Ministerio de Consumo).\n\nSi le pasa:\n✅ Denuncie ante Policía o Guardia Civil.\n✅ Siga el protocolo PACS de la Dirección General de Ordenación del Juego.\n✅ Revise la CIRBE y renueve su DNI.\n\nY antes de enviar una copia del DNI, póngale una marca de agua con el uso concreto.\n\nDudas: 017 (INCIBE), gratuito.\n¿Hablamos? Escríbanos por mensaje.\n\n#Ciberseguridad #SuplantaciónDeIdentidad #Renta #Estafas #InteraSec #Asturias",
-      "estado": "pendiente"
-    },
-    {
-      "id": "2026-11-11-am-2",
-      "creada": "2026-11-11T07:55:14+00:00",
-      "serie": "suyos",
-      "formato": "reel",
-      "titulo": "Su hijo «invierte» por Bizum: el caso real que atendió INCIBE",
-      "gancho": "«Mamá, estoy invirtiendo: pongo 300 € y me devuelven 700.»",
-      "resumen": "INCIBE publicó el 20/10/2026 el caso de una madre que descubrió varios Bizum desde la cuenta de su hijo adolescente a una web de falsas inversiones en criptomonedas que mostraba ganancias pero no dejaba retirar el dinero. El menor llegó a pedir dinero a un compañero de clase. Reel para padres con señales y pasos.",
-      "datos_clave": [
-        "Caso real de la Línea de Ayuda en Ciberseguridad 017 de INCIBE, publicado el 20/10/2026",
-        "Pagos por Bizum desde la cuenta del menor; promesa de pagar 300 € para obtener 700 €",
-        "La web mostraba ganancias pero no permitía retirarlas",
-        "Para invertir legalmente hay que tener 18 años y usar entidades autorizadas (INCIBE)",
-        "017: gratuito y confidencial, de 8:00 a 23:00 todos los días"
-      ],
-      "fuentes": [
-        {
-          "titulo": "INCIBE – Un menor es engañado para hacer falsas inversiones en criptomonedas",
-          "url": "https://www.incibe.es/linea-de-ayuda-en-ciberseguridad/casos-reales/un-menor-es-enganado-para-hacer-falsas-inversiones-en-criptomonedas",
-          "fecha": "2026-10-20"
-        }
-      ],
-      "guion": [
-        "«Mamá, estoy invirtiendo: pongo 300 € y me devuelven 700.»",
-        "Es un caso real que atendió el 017 de INCIBE.",
-        "Un adolescente enviaba Bizum a una web de criptomonedas.",
-        "La web mostraba ganancias, pero no dejaba sacar el dinero.",
-        "Llegó a pedir dinero a un compañero de clase.",
-        "Si pasa en casa: pare los pagos y guarde capturas y movimientos.",
-        "Denuncie y hable con su banco.",
-        "Y explíquele que nadie regala dinero: para invertir hay que tener 18 años.",
-        "Dudas: 017, gratis y confidencial."
-      ],
-      "caption": "«Pongo 300 € y me devuelven 700.» Así empezó el caso de un adolescente que envió varios Bizum a una falsa plataforma de inversión en criptomonedas. La web enseñaba ganancias, pero nunca dejaba retirarlas. (Caso real atendido por el 017 de INCIBE.)\n\nSi le ocurre a su hijo o hija:\n✅ Detenga cualquier nuevo pago.\n✅ Guarde capturas, mensajes y movimientos de Bizum.\n✅ Denuncie y avise a su banco.\n✅ Hable con él sin culpas: promesas de dinero rápido = estafa.\n\nRecuerde: para invertir legalmente hay que tener 18 años y usar entidades autorizadas.\n\nDudas: 017, gratuito y confidencial.\n¿Hablamos? Escríbanos por mensaje.\n\n#Ciberseguridad #Familia #Menores #Estafas #Bizum #InteraSec #Asturias",
       "estado": "pendiente"
     }
   ]
